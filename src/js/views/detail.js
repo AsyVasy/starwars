@@ -3,6 +3,7 @@ import { resolve, get, keyOf } from '../data';
 import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr, regionFr, unknown } from '../i18n';
 import GALAXY from '../../data/galaxy.json';
 import LINKS from '../../data/links.json';
+import LEGO from '../../data/lego.json';
 import { visual, hydrate, chip, href, card, imageOf, imageSource } from '../components';
 
 
@@ -34,6 +35,24 @@ function screenBlock(db, e) {
 		${films.length ? `<div class="rel"><h3>Films <small>${films.length}</small></h3><div class="chips">${films.join('')}</div></div>` : ''}
 		${series.length ? `<div class="rel"><h3>Séries <small>${series.length}</small></h3><ul class="series-list">${series.join('')}</ul></div>` : ''}
 		<p class="source">Source : <a href="${wikiUrl(l.wiki)}" target="_blank" rel="noopener">Wookieepedia, « ${esc(l.wiki)} » ↗</a>. Apparitions directes, y compris hologrammes, visions et flash-back ; les simples mentions ne sont pas comptées.</p>
+	</section>`;
+}
+
+/** Sets ou minifigs LEGO liés, d'après Rebrickable. */
+function legoBlock(e) {
+	const l = LEGO.lego[e._key];
+	if (!l) return '';
+	const what = l.kind === 'sets' ? 'set' : 'minifig';
+	const items = l.items.map(
+		(i) => `<a class="lego-item" href="${esc(i.url)}" target="_blank" rel="noopener">
+			<span class="lego-img"><img src="${esc(i.img)}" alt="" loading="lazy" decoding="async"></span>
+			<span class="lego-name">${esc(i.name)}</span>
+			<span class="lego-meta">${i.year ? `${i.year} · ` : ''}n° ${esc(i.num.replace(/-1$/, ''))}</span>
+		</a>`
+	);
+	return `<section class="panel wide"><h2 class="panel-title">En LEGO <small>${l.count} ${what}${l.count > 1 ? 's' : ''}</small></h2>
+		<div class="lego-grid">${items.join('')}</div>
+		<p class="source">${l.count > l.items.length ? `<a href="${esc(l.search)}" target="_blank" rel="noopener">Voir les ${l.count} ${what}s sur Rebrickable ↗</a> · ` : ''}Source : <a href="https://rebrickable.com" target="_blank" rel="noopener">Rebrickable</a>.</p>
 	</section>`;
 }
 
@@ -189,6 +208,7 @@ export default function detail(root, db, { type, id }) {
 			${relBlock(db, e)}
 			${type === 'people' ? companions(db, e) : ''}
 			${screenBlock(db, e)}
+			${legoBlock(e)}
 			${type === 'films' ? newcomers(db, e) : ''}
 		</div>
 		<nav class="pager">

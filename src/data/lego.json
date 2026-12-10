@@ -1,0 +1,4734 @@
+{
+	"source": "Rebrickable (rebrickable.com)",
+	"lego": {
+		"starships/2": {
+			"kind": "sets",
+			"count": 7,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Tantive%20IV&theme=158",
+			"items": [
+				{
+					"num": "75376-1",
+					"name": "Tantive IV",
+					"year": 2024,
+					"parts": 654,
+					"img": "https://cdn.rebrickable.com/media/sets/75376-1/136889.jpg",
+					"url": "https://rebrickable.com/sets/75376-1/tantive-iv/"
+				},
+				{
+					"num": "75387-1",
+					"name": "Boarding the Tantive IV",
+					"year": 2024,
+					"parts": 502,
+					"img": "https://cdn.rebrickable.com/media/sets/75387-1/136904.jpg",
+					"url": "https://rebrickable.com/sets/75387-1/boarding-the-tantive-iv/"
+				},
+				{
+					"num": "75244-1",
+					"name": "Tantive IV",
+					"year": 2019,
+					"parts": 1768,
+					"img": "https://cdn.rebrickable.com/media/sets/75244-1/22409.jpg",
+					"url": "https://rebrickable.com/sets/75244-1/tantive-iv/"
+				},
+				{
+					"num": "6382975-1",
+					"name": "Tantive IV",
+					"year": 2019,
+					"parts": 56,
+					"img": "https://cdn.rebrickable.com/media/sets/6382975-1/95241.jpg",
+					"url": "https://rebrickable.com/sets/6382975-1/tantive-iv/"
+				},
+				{
+					"num": "75011-1",
+					"name": "Tantive IV & Planet Alderaan",
+					"year": 2013,
+					"parts": 102,
+					"img": "https://cdn.rebrickable.com/media/sets/75011-1/17316.jpg",
+					"url": "https://rebrickable.com/sets/75011-1/tantive-iv-planet-alderaan/"
+				},
+				{
+					"num": "10198-1",
+					"name": "Tantive IV",
+					"year": 2009,
+					"parts": 1408,
+					"img": "https://cdn.rebrickable.com/media/sets/10198-1/17195.jpg",
+					"url": "https://rebrickable.com/sets/10198-1/tantive-iv/"
+				},
+				{
+					"num": "10019-1",
+					"name": "Rebel Blockade Runner",
+					"year": 2001,
+					"parts": 1748,
+					"img": "https://cdn.rebrickable.com/media/sets/10019-1/14107.jpg",
+					"url": "https://rebrickable.com/sets/10019-1/rebel-blockade-runner/"
+				}
+			]
+		},
+		"starships/3": {
+			"kind": "sets",
+			"count": 6,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Imperial%20Star%20Destroyer&theme=158",
+			"items": [
+				{
+					"num": "75394-1",
+					"name": "Imperial Star Destroyer",
+					"year": 2024,
+					"parts": 1555,
+					"img": "https://cdn.rebrickable.com/media/sets/75394-1/140420.jpg",
+					"url": "https://rebrickable.com/sets/75394-1/imperial-star-destroyer/"
+				},
+				{
+					"num": "75252-1",
+					"name": "Imperial Star Destroyer",
+					"year": 2019,
+					"parts": 4784,
+					"img": "https://cdn.rebrickable.com/media/sets/75252-1/22674.jpg",
+					"url": "https://rebrickable.com/sets/75252-1/imperial-star-destroyer/"
+				},
+				{
+					"num": "75055-1",
+					"name": "Imperial Star Destroyer",
+					"year": 2014,
+					"parts": 1360,
+					"img": "https://cdn.rebrickable.com/media/sets/75055-1/2229.jpg",
+					"url": "https://rebrickable.com/sets/75055-1/imperial-star-destroyer/"
+				},
+				{
+					"num": "8099-1",
+					"name": "Midi-Scale Imperial Star Destroyer",
+					"year": 2010,
+					"parts": 423,
+					"img": "https://cdn.rebrickable.com/media/sets/8099-1/5518.jpg",
+					"url": "https://rebrickable.com/sets/8099-1/midi-scale-imperial-star-destroyer/"
+				},
+				{
+					"num": "6211-1",
+					"name": "Imperial Star Destroyer",
+					"year": 2006,
+					"parts": 1385,
+					"img": "https://cdn.rebrickable.com/media/sets/6211-1/123997.jpg",
+					"url": "https://rebrickable.com/sets/6211-1/imperial-star-destroyer/"
+				},
+				{
+					"num": "10030-1",
+					"name": "Imperial Star Destroyer",
+					"year": 2002,
+					"parts": 3116,
+					"img": "https://cdn.rebrickable.com/media/sets/10030-1/120211.jpg",
+					"url": "https://rebrickable.com/sets/10030-1/imperial-star-destroyer/"
+				}
+			]
+		},
+		"starships/5": {
+			"kind": "sets",
+			"count": 2,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Imperial%20Landing%20Craft&theme=158",
+			"items": [
+				{
+					"num": "75221-1",
+					"name": "Imperial Landing Craft",
+					"year": 2018,
+					"parts": 636,
+					"img": "https://cdn.rebrickable.com/media/sets/75221-1/4625.jpg",
+					"url": "https://rebrickable.com/sets/75221-1/imperial-landing-craft/"
+				},
+				{
+					"num": "7659-1",
+					"name": "Imperial Landing Craft",
+					"year": 2007,
+					"parts": 471,
+					"img": "https://cdn.rebrickable.com/media/sets/7659-1/123948.jpg",
+					"url": "https://rebrickable.com/sets/7659-1/imperial-landing-craft/"
+				}
+			]
+		},
+		"starships/9": {
+			"kind": "sets",
+			"count": 8,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Death%20Star&theme=158",
+			"items": [
+				{
+					"num": "75419-1",
+					"name": "Death Star",
+					"year": 2025,
+					"parts": 9031,
+					"img": "https://cdn.rebrickable.com/media/sets/75419-1/160973.jpg",
+					"url": "https://rebrickable.com/sets/75419-1/death-star/"
+				},
+				{
+					"num": "75339-1",
+					"name": "Death Star Trash Compactor Diorama",
+					"year": 2022,
+					"parts": 802,
+					"img": "https://cdn.rebrickable.com/media/sets/75339-1/100113.jpg",
+					"url": "https://rebrickable.com/sets/75339-1/death-star-trash-compactor-diorama/"
+				},
+				{
+					"num": "75329-1",
+					"name": "Death Star Trench Run Diorama",
+					"year": 2022,
+					"parts": 665,
+					"img": "https://cdn.rebrickable.com/media/sets/75329-1/100133.jpg",
+					"url": "https://rebrickable.com/sets/75329-1/death-star-trench-run-diorama/"
+				},
+				{
+					"num": "75229-1",
+					"name": "Death Star Escape",
+					"year": 2019,
+					"parts": 329,
+					"img": "https://cdn.rebrickable.com/media/sets/75229-1/16215.jpg",
+					"url": "https://rebrickable.com/sets/75229-1/death-star-escape/"
+				},
+				{
+					"num": "75246-1",
+					"name": "Death Star Cannon",
+					"year": 2019,
+					"parts": 159,
+					"img": "https://cdn.rebrickable.com/media/sets/75246-1/19253.jpg",
+					"url": "https://rebrickable.com/sets/75246-1/death-star-cannon/"
+				},
+				{
+					"num": "75159-1",
+					"name": "Death Star",
+					"year": 2016,
+					"parts": 4024,
+					"img": "https://cdn.rebrickable.com/media/sets/75159-1/34107.jpg",
+					"url": "https://rebrickable.com/sets/75159-1/death-star/"
+				},
+				{
+					"num": "9676-1",
+					"name": "TIE Interceptor & Death Star",
+					"year": 2012,
+					"parts": 65,
+					"img": "https://cdn.rebrickable.com/media/sets/9676-1/47555.jpg",
+					"url": "https://rebrickable.com/sets/9676-1/tie-interceptor-death-star/"
+				},
+				{
+					"num": "10188-1",
+					"name": "Death Star",
+					"year": 2008,
+					"parts": 3807,
+					"img": "https://cdn.rebrickable.com/media/sets/10188-1/52658.jpg",
+					"url": "https://rebrickable.com/sets/10188-1/death-star/"
+				}
+			]
+		},
+		"starships/10": {
+			"kind": "sets",
+			"count": 27,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Millennium%20Falcon&theme=158",
+			"items": [
+				{
+					"num": "75426-1",
+					"name": "Millennium Falcon",
+					"year": 2026,
+					"parts": 885,
+					"img": "https://cdn.rebrickable.com/media/sets/75426-1/167561.jpg",
+					"url": "https://rebrickable.com/sets/75426-1/millennium-falcon/"
+				},
+				{
+					"num": "30708-1",
+					"name": "Millennium Falcon Mini-Build",
+					"year": 2025,
+					"parts": 74,
+					"img": "https://cdn.rebrickable.com/media/sets/30708-1/154639.jpg",
+					"url": "https://rebrickable.com/sets/30708-1/millennium-falcon-mini-build/"
+				},
+				{
+					"num": "75375-1",
+					"name": "Millennium Falcon",
+					"year": 2024,
+					"parts": 921,
+					"img": "https://cdn.rebrickable.com/media/sets/75375-1/136884.jpg",
+					"url": "https://rebrickable.com/sets/75375-1/millennium-falcon/"
+				},
+				{
+					"num": "6523826-1",
+					"name": "Millennium Falcon",
+					"year": 2024,
+					"parts": 20,
+					"img": "https://cdn.rebrickable.com/media/sets/6523826-1/140392.jpg",
+					"url": "https://rebrickable.com/sets/6523826-1/millennium-falcon/"
+				},
+				{
+					"num": "40658-1",
+					"name": "Millennium Falcon Holiday Diorama",
+					"year": 2023,
+					"parts": 282,
+					"img": "https://cdn.rebrickable.com/media/sets/40658-1/127278.jpg",
+					"url": "https://rebrickable.com/sets/40658-1/millennium-falcon-holiday-diorama/"
+				},
+				{
+					"num": "912280-1",
+					"name": "Millennium Falcon",
+					"year": 2022,
+					"parts": 41,
+					"img": "https://cdn.rebrickable.com/media/sets/912280-1/134431.jpg",
+					"url": "https://rebrickable.com/sets/912280-1/millennium-falcon/"
+				},
+				{
+					"num": "75295-1",
+					"name": "Millennium Falcon Microfighter",
+					"year": 2021,
+					"parts": 101,
+					"img": "https://cdn.rebrickable.com/media/sets/75295-1/76123.jpg",
+					"url": "https://rebrickable.com/sets/75295-1/millennium-falcon-microfighter/"
+				},
+				{
+					"num": "75257-1",
+					"name": "Millennium Falcon",
+					"year": 2019,
+					"parts": 1328,
+					"img": "https://cdn.rebrickable.com/media/sets/75257-1/20033.jpg",
+					"url": "https://rebrickable.com/sets/75257-1/millennium-falcon/"
+				}
+			]
+		},
+		"starships/11": {
+			"kind": "sets",
+			"count": 12,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Y-wing&theme=158",
+			"items": [
+				{
+					"num": "912306-1",
+					"name": "Y-Wing",
+					"year": 2023,
+					"parts": 60,
+					"img": "https://cdn.rebrickable.com/media/sets/912306-1/134446.jpg",
+					"url": "https://rebrickable.com/sets/912306-1/y-wing/"
+				},
+				{
+					"num": "75181-1",
+					"name": "Y-Wing Starfighter",
+					"year": 2018,
+					"parts": 1967,
+					"img": "https://cdn.rebrickable.com/media/sets/75181-1/1461.jpg",
+					"url": "https://rebrickable.com/sets/75181-1/y-wing-starfighter/"
+				},
+				{
+					"num": "75172-1",
+					"name": "Y-Wing Starfighter",
+					"year": 2017,
+					"parts": 691,
+					"img": "https://cdn.rebrickable.com/media/sets/75172-1/14433.jpg",
+					"url": "https://rebrickable.com/sets/75172-1/y-wing-starfighter/"
+				},
+				{
+					"num": "75162-1",
+					"name": "Y-Wing Microfighter",
+					"year": 2017,
+					"parts": 90,
+					"img": "https://cdn.rebrickable.com/media/sets/75162-1/28035.jpg",
+					"url": "https://rebrickable.com/sets/75162-1/y-wing-microfighter/"
+				},
+				{
+					"num": "911730-1",
+					"name": "Y-Wing",
+					"year": 2017,
+					"parts": 60,
+					"img": "https://cdn.rebrickable.com/media/sets/911730-1/5157.jpg",
+					"url": "https://rebrickable.com/sets/911730-1/y-wing/"
+				},
+				{
+					"num": "9495-1",
+					"name": "Gold Leader's Y-wing Starfighter",
+					"year": 2012,
+					"parts": 458,
+					"img": "https://cdn.rebrickable.com/media/sets/9495-1/3885.jpg",
+					"url": "https://rebrickable.com/sets/9495-1/gold-leaders-y-wing-starfighter/"
+				},
+				{
+					"num": "8037-1",
+					"name": "Anakin's Y-wing Starfighter",
+					"year": 2009,
+					"parts": 570,
+					"img": "https://cdn.rebrickable.com/media/sets/8037-1/154514.jpg",
+					"url": "https://rebrickable.com/sets/8037-1/anakins-y-wing-starfighter/"
+				},
+				{
+					"num": "7658-1",
+					"name": "Y-wing Fighter",
+					"year": 2007,
+					"parts": 454,
+					"img": "https://cdn.rebrickable.com/media/sets/7658-1/123953.jpg",
+					"url": "https://rebrickable.com/sets/7658-1/y-wing-fighter/"
+				}
+			]
+		},
+		"starships/12": {
+			"kind": "sets",
+			"count": 28,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=X-wing&theme=158",
+			"items": [
+				{
+					"num": "75423-1",
+					"name": "Luke's Red Five X-wing",
+					"year": 2026,
+					"parts": 581,
+					"img": "https://cdn.rebrickable.com/media/sets/75423-1/166595.jpg",
+					"url": "https://rebrickable.com/sets/75423-1/lukes-red-five-x-wing/"
+				},
+				{
+					"num": "6520657-1",
+					"name": "X-Wing",
+					"year": 2024,
+					"parts": 60,
+					"img": "https://cdn.rebrickable.com/media/sets/6520657-1/140408.jpg",
+					"url": "https://rebrickable.com/sets/6520657-1/x-wing/"
+				},
+				{
+					"num": "75355-1",
+					"name": "X-Wing Starfighter",
+					"year": 2023,
+					"parts": 1949,
+					"img": "https://cdn.rebrickable.com/media/sets/75355-1/119795.jpg",
+					"url": "https://rebrickable.com/sets/75355-1/x-wing-starfighter/"
+				},
+				{
+					"num": "30654-1",
+					"name": "X-Wing Starfighter",
+					"year": 2023,
+					"parts": 87,
+					"img": "https://cdn.rebrickable.com/media/sets/30654-1/131996.jpg",
+					"url": "https://rebrickable.com/sets/30654-1/x-wing-starfighter/"
+				},
+				{
+					"num": "912304-1",
+					"name": "X-Wing Fighter",
+					"year": 2023,
+					"parts": 57,
+					"img": "https://cdn.rebrickable.com/media/sets/912304-1/134444.jpg",
+					"url": "https://rebrickable.com/sets/912304-1/x-wing-fighter/"
+				},
+				{
+					"num": "75301-1",
+					"name": "Luke Skywalker's X-Wing Fighter",
+					"year": 2021,
+					"parts": 474,
+					"img": "https://cdn.rebrickable.com/media/sets/75301-1/76110.jpg",
+					"url": "https://rebrickable.com/sets/75301-1/luke-skywalkers-x-wing-fighter/"
+				},
+				{
+					"num": "75235-1",
+					"name": "X-Wing Starfighter Trench Run",
+					"year": 2019,
+					"parts": 132,
+					"img": "https://cdn.rebrickable.com/media/sets/75235-1/16210.jpg",
+					"url": "https://rebrickable.com/sets/75235-1/x-wing-starfighter-trench-run/"
+				},
+				{
+					"num": "XWING-1",
+					"name": "Mini X-Wing Fighter",
+					"year": 2019,
+					"parts": 60,
+					"img": "https://cdn.rebrickable.com/media/sets/xwing-1/17179.jpg",
+					"url": "https://rebrickable.com/sets/XWING-1/mini-x-wing-fighter/"
+				}
+			]
+		},
+		"starships/13": {
+			"kind": "sets",
+			"count": 10,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=TIE%20Advanced&theme=158",
+			"items": [
+				{
+					"num": "30727-1",
+					"name": "TIE Advanced Mini-Build",
+					"year": 2026,
+					"parts": 68,
+					"img": "https://cdn.rebrickable.com/media/sets/30727-1/166536.jpg",
+					"url": "https://rebrickable.com/sets/30727-1/tie-advanced-mini-build/"
+				},
+				{
+					"num": "912311-1",
+					"name": "TIE Advanced",
+					"year": 2023,
+					"parts": 29,
+					"img": "https://cdn.rebrickable.com/media/sets/912311-1/134451.jpg",
+					"url": "https://rebrickable.com/sets/912311-1/tie-advanced/"
+				},
+				{
+					"num": "911722-1",
+					"name": "TIE Advanced",
+					"year": 2017,
+					"parts": 26,
+					"img": "https://cdn.rebrickable.com/media/sets/911722-1/13282.jpg",
+					"url": "https://rebrickable.com/sets/911722-1/tie-advanced/"
+				},
+				{
+					"num": "75150-1",
+					"name": "Vader's TIE Advanced vs. A-Wing Starfighter",
+					"year": 2016,
+					"parts": 702,
+					"img": "https://cdn.rebrickable.com/media/sets/75150-1/6273.jpg",
+					"url": "https://rebrickable.com/sets/75150-1/vaders-tie-advanced-vs-a-wing-starfighter/"
+				},
+				{
+					"num": "75128-1",
+					"name": "TIE Advanced Prototype",
+					"year": 2016,
+					"parts": 93,
+					"img": "https://cdn.rebrickable.com/media/sets/75128-1/33253.jpg",
+					"url": "https://rebrickable.com/sets/75128-1/tie-advanced-prototype/"
+				},
+				{
+					"num": "75082-1",
+					"name": "TIE Advanced Prototype",
+					"year": 2015,
+					"parts": 355,
+					"img": "https://cdn.rebrickable.com/media/sets/75082-1/15233.jpg",
+					"url": "https://rebrickable.com/sets/75082-1/tie-advanced-prototype/"
+				},
+				{
+					"num": "30275-1",
+					"name": "TIE Advanced Prototype",
+					"year": 2015,
+					"parts": 47,
+					"img": "https://cdn.rebrickable.com/media/sets/30275-1/110.jpg",
+					"url": "https://rebrickable.com/sets/30275-1/tie-advanced-prototype/"
+				},
+				{
+					"num": "8017-1",
+					"name": "Darth Vader's TIE Fighter",
+					"year": 2009,
+					"parts": 257,
+					"img": "https://cdn.rebrickable.com/media/sets/8017-1/12082.jpg",
+					"url": "https://rebrickable.com/sets/8017-1/darth-vaders-tie-fighter/"
+				}
+			]
+		},
+		"starships/15": {
+			"kind": "sets",
+			"count": 3,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Executor&theme=158",
+			"items": [
+				{
+					"num": "75457-1",
+					"name": "Executor Super Star Destroyer",
+					"year": 2026,
+					"parts": 6130,
+					"img": "https://cdn.rebrickable.com/media/sets/75457-1/180221.jpg",
+					"url": "https://rebrickable.com/sets/75457-1/executor-super-star-destroyer/"
+				},
+				{
+					"num": "75356-1",
+					"name": "Executor Super Star Destroyer",
+					"year": 2023,
+					"parts": 630,
+					"img": "https://cdn.rebrickable.com/media/sets/75356-1/129771.jpg",
+					"url": "https://rebrickable.com/sets/75356-1/executor-super-star-destroyer/"
+				},
+				{
+					"num": "10221-1",
+					"name": "Super Star Destroyer",
+					"year": 2011,
+					"parts": 3152,
+					"img": "https://cdn.rebrickable.com/media/sets/10221-1/7435.jpg",
+					"url": "https://rebrickable.com/sets/10221-1/super-star-destroyer/"
+				}
+			]
+		},
+		"starships/21": {
+			"kind": "sets",
+			"count": 15,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Slave%20I&theme=158",
+			"items": [
+				{
+					"num": "75344-1",
+					"name": "Boba Fett's Starship Microfighter",
+					"year": 2023,
+					"parts": 85,
+					"img": "https://cdn.rebrickable.com/media/sets/75344-1/130253.jpg",
+					"url": "https://rebrickable.com/sets/75344-1/boba-fetts-starship-microfighter/"
+				},
+				{
+					"num": "75312-1",
+					"name": "Boba Fett's Starship",
+					"year": 2021,
+					"parts": 593,
+					"img": "https://cdn.rebrickable.com/media/sets/75312-1/89531.jpg",
+					"url": "https://rebrickable.com/sets/75312-1/boba-fetts-starship/"
+				},
+				{
+					"num": "75243-1",
+					"name": "Slave I - 20th Anniversary Edition",
+					"year": 2019,
+					"parts": 1007,
+					"img": "https://cdn.rebrickable.com/media/sets/75243-1/17565.jpg",
+					"url": "https://rebrickable.com/sets/75243-1/slave-i-20th-anniversary-edition/"
+				},
+				{
+					"num": "911945-1",
+					"name": "Slave I",
+					"year": 2019,
+					"parts": 31,
+					"img": "https://cdn.rebrickable.com/media/sets/911945-1/134381.jpg",
+					"url": "https://rebrickable.com/sets/911945-1/slave-i/"
+				},
+				{
+					"num": "75060-1",
+					"name": "Slave I",
+					"year": 2015,
+					"parts": 1996,
+					"img": "https://cdn.rebrickable.com/media/sets/75060-1/400.jpg",
+					"url": "https://rebrickable.com/sets/75060-1/slave-i/"
+				},
+				{
+					"num": "CELEBVI-1",
+					"name": "Boba Fett's Mini Slave I",
+					"year": 2012,
+					"parts": 81,
+					"img": "https://cdn.rebrickable.com/media/sets/celebvi-1/16220.jpg",
+					"url": "https://rebrickable.com/sets/CELEBVI-1/boba-fetts-mini-slave-i/"
+				},
+				{
+					"num": "20019-1",
+					"name": "Slave I",
+					"year": 2011,
+					"parts": 76,
+					"img": "https://cdn.rebrickable.com/media/sets/20019-1/4117.jpg",
+					"url": "https://rebrickable.com/sets/20019-1/slave-i/"
+				},
+				{
+					"num": "8097-1",
+					"name": "Slave I",
+					"year": 2010,
+					"parts": 563,
+					"img": "https://cdn.rebrickable.com/media/sets/8097-1/14376.jpg",
+					"url": "https://rebrickable.com/sets/8097-1/slave-i/"
+				}
+			]
+		},
+		"starships/22": {
+			"kind": "sets",
+			"count": 13,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Imperial%20Shuttle&theme=158",
+			"items": [
+				{
+					"num": "912406-1",
+					"name": "Imperial Shuttle",
+					"year": 2024,
+					"parts": 46,
+					"img": "https://cdn.rebrickable.com/media/sets/912406-1/143044.jpg",
+					"url": "https://rebrickable.com/sets/912406-1/imperial-shuttle/"
+				},
+				{
+					"num": "75302-1",
+					"name": "Imperial Shuttle",
+					"year": 2021,
+					"parts": 660,
+					"img": "https://cdn.rebrickable.com/media/sets/75302-1/81308.jpg",
+					"url": "https://rebrickable.com/sets/75302-1/imperial-shuttle/"
+				},
+				{
+					"num": "30388-1",
+					"name": "Imperial Shuttle",
+					"year": 2021,
+					"parts": 85,
+					"img": "https://cdn.rebrickable.com/media/sets/30388-1/78179.jpg",
+					"url": "https://rebrickable.com/sets/30388-1/imperial-shuttle/"
+				},
+				{
+					"num": "911833-1",
+					"name": "Imperial Shuttle",
+					"year": 2018,
+					"parts": 36,
+					"img": "https://cdn.rebrickable.com/media/sets/911833-1/134376.jpg",
+					"url": "https://rebrickable.com/sets/911833-1/imperial-shuttle/"
+				},
+				{
+					"num": "911832-1",
+					"name": "Imperial Shuttle Pilot",
+					"year": 2018,
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/911832-1/11327.jpg",
+					"url": "https://rebrickable.com/sets/911832-1/imperial-shuttle-pilot/"
+				},
+				{
+					"num": "75163-1",
+					"name": "Krennic's Imperial Shuttle Microfighter",
+					"year": 2017,
+					"parts": 77,
+					"img": "https://cdn.rebrickable.com/media/sets/75163-1/1395.jpg",
+					"url": "https://rebrickable.com/sets/75163-1/krennics-imperial-shuttle-microfighter/"
+				},
+				{
+					"num": "75156-1",
+					"name": "Krennic's Imperial Shuttle",
+					"year": 2016,
+					"parts": 863,
+					"img": "https://cdn.rebrickable.com/media/sets/75156-1/205.jpg",
+					"url": "https://rebrickable.com/sets/75156-1/krennics-imperial-shuttle/"
+				},
+				{
+					"num": "75094-1",
+					"name": "Imperial Shuttle Tydirium",
+					"year": 2015,
+					"parts": 937,
+					"img": "https://cdn.rebrickable.com/media/sets/75094-1/15303.jpg",
+					"url": "https://rebrickable.com/sets/75094-1/imperial-shuttle-tydirium/"
+				}
+			]
+		},
+		"starships/23": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Nebulon&theme=158",
+			"items": [
+				{
+					"num": "77904-1",
+					"name": "Nebulon-B Frigate",
+					"year": 2020,
+					"parts": 459,
+					"img": "https://cdn.rebrickable.com/media/sets/77904-1/80957.jpg",
+					"url": "https://rebrickable.com/sets/77904-1/nebulon-b-frigate/"
+				}
+			]
+		},
+		"starships/27": {
+			"kind": "sets",
+			"count": 2,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Home%20One&theme=158",
+			"items": [
+				{
+					"num": "75405-1",
+					"name": "Home One Starcruiser",
+					"year": 2025,
+					"parts": 559,
+					"img": "https://cdn.rebrickable.com/media/sets/75405-1/148910.jpg",
+					"url": "https://rebrickable.com/sets/75405-1/home-one-starcruiser/"
+				},
+				{
+					"num": "7754-1",
+					"name": "Home One Mon Calamari Star Cruiser - Limited Edition",
+					"year": 2009,
+					"parts": 789,
+					"img": "https://cdn.rebrickable.com/media/sets/7754-1/75104.jpg",
+					"url": "https://rebrickable.com/sets/7754-1/home-one-mon-calamari-star-cruiser-limited-edition/"
+				}
+			]
+		},
+		"starships/28": {
+			"kind": "sets",
+			"count": 13,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=A-wing&theme=158",
+			"items": [
+				{
+					"num": "75427-1",
+					"name": "Throne Room Duel & A-Wing",
+					"year": 2026,
+					"parts": 962,
+					"img": "https://cdn.rebrickable.com/media/sets/75427-1/166616.jpg",
+					"url": "https://rebrickable.com/sets/75427-1/throne-room-duel-a-wing/"
+				},
+				{
+					"num": "75275-1",
+					"name": "A-Wing Starfighter",
+					"year": 2020,
+					"parts": 1672,
+					"img": "https://cdn.rebrickable.com/media/sets/75275-1/58298.jpg",
+					"url": "https://rebrickable.com/sets/75275-1/a-wing-starfighter/"
+				},
+				{
+					"num": "912060-1",
+					"name": "A-Wing",
+					"year": 2020,
+					"parts": 44,
+					"img": "https://cdn.rebrickable.com/media/sets/912060-1/134394.jpg",
+					"url": "https://rebrickable.com/sets/912060-1/a-wing/"
+				},
+				{
+					"num": "75247-1",
+					"name": "Rebel A-Wing Starfighter",
+					"year": 2019,
+					"parts": 62,
+					"img": "https://cdn.rebrickable.com/media/sets/75247-1/10967.jpg",
+					"url": "https://rebrickable.com/sets/75247-1/rebel-a-wing-starfighter/"
+				},
+				{
+					"num": "75196-1",
+					"name": "A-Wing vs. TIE Silencer Microfighters",
+					"year": 2018,
+					"parts": 188,
+					"img": "https://cdn.rebrickable.com/media/sets/75196-1/471.jpg",
+					"url": "https://rebrickable.com/sets/75196-1/a-wing-vs-tie-silencer-microfighters/"
+				},
+				{
+					"num": "75175-1",
+					"name": "A-Wing Starfighter",
+					"year": 2017,
+					"parts": 358,
+					"img": "https://cdn.rebrickable.com/media/sets/75175-1/14327.jpg",
+					"url": "https://rebrickable.com/sets/75175-1/a-wing-starfighter/"
+				},
+				{
+					"num": "911724-1",
+					"name": "A-Wing",
+					"year": 2017,
+					"parts": 47,
+					"img": "https://cdn.rebrickable.com/media/sets/911724-1/13284.jpg",
+					"url": "https://rebrickable.com/sets/911724-1/a-wing/"
+				},
+				{
+					"num": "75150-1",
+					"name": "Vader's TIE Advanced vs. A-Wing Starfighter",
+					"year": 2016,
+					"parts": 702,
+					"img": "https://cdn.rebrickable.com/media/sets/75150-1/6273.jpg",
+					"url": "https://rebrickable.com/sets/75150-1/vaders-tie-advanced-vs-a-wing-starfighter/"
+				}
+			]
+		},
+		"starships/29": {
+			"kind": "sets",
+			"count": 6,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=B-wing&theme=158",
+			"items": [
+				{
+					"num": "911950-1",
+					"name": "B-Wing",
+					"year": 2019,
+					"parts": 52,
+					"img": "https://cdn.rebrickable.com/media/sets/911950-1/134386.jpg",
+					"url": "https://rebrickable.com/sets/911950-1/b-wing/"
+				},
+				{
+					"num": "75050-1",
+					"name": "B-Wing",
+					"year": 2014,
+					"parts": 448,
+					"img": "https://cdn.rebrickable.com/media/sets/75050-1/7639.jpg",
+					"url": "https://rebrickable.com/sets/75050-1/b-wing/"
+				},
+				{
+					"num": "75010-1",
+					"name": "B-wing Starfighter & Planet Endor",
+					"year": 2013,
+					"parts": 83,
+					"img": "https://cdn.rebrickable.com/media/sets/75010-1/12300.jpg",
+					"url": "https://rebrickable.com/sets/75010-1/b-wing-starfighter-planet-endor/"
+				},
+				{
+					"num": "10227-1",
+					"name": "B-wing Starfighter",
+					"year": 2012,
+					"parts": 1487,
+					"img": "https://cdn.rebrickable.com/media/sets/10227-1/17473.jpg",
+					"url": "https://rebrickable.com/sets/10227-1/b-wing-starfighter/"
+				},
+				{
+					"num": "6208-1",
+					"name": "B-wing Fighter",
+					"year": 2006,
+					"parts": 440,
+					"img": "https://cdn.rebrickable.com/media/sets/6208-1/532.jpg",
+					"url": "https://rebrickable.com/sets/6208-1/b-wing-fighter/"
+				},
+				{
+					"num": "7180-1",
+					"name": "B-wing at Rebel Control Center",
+					"year": 2000,
+					"parts": 346,
+					"img": "https://cdn.rebrickable.com/media/sets/7180-1/119921.jpg",
+					"url": "https://rebrickable.com/sets/7180-1/b-wing-at-rebel-control-center/"
+				}
+			]
+		},
+		"starships/31": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Republic%20Cruiser&theme=158",
+			"items": [
+				{
+					"num": "7665-1",
+					"name": "Republic Cruiser (Limited Edition - with R2-R7)",
+					"year": 2007,
+					"parts": 919,
+					"img": "https://cdn.rebrickable.com/media/sets/7665-1/12492.jpg",
+					"url": "https://rebrickable.com/sets/7665-1/republic-cruiser-limited-edition-with-r2-r7/"
+				}
+			]
+		},
+		"starships/39": {
+			"kind": "sets",
+			"count": 8,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Naboo%20Starfighter&theme=158",
+			"items": [
+				{
+					"num": "75223-1",
+					"name": "Naboo Starfighter Microfighter",
+					"year": 2019,
+					"parts": 62,
+					"img": "https://cdn.rebrickable.com/media/sets/75223-1/9765.jpg",
+					"url": "https://rebrickable.com/sets/75223-1/naboo-starfighter-microfighter/"
+				},
+				{
+					"num": "30383-1",
+					"name": "Naboo Starfighter",
+					"year": 2019,
+					"parts": 48,
+					"img": "https://cdn.rebrickable.com/media/sets/30383-1/11192.jpg",
+					"url": "https://rebrickable.com/sets/30383-1/naboo-starfighter/"
+				},
+				{
+					"num": "911609-1",
+					"name": "Naboo Starfighter",
+					"year": 2016,
+					"parts": 34,
+					"img": "https://cdn.rebrickable.com/media/sets/911609-1/7335.jpg",
+					"url": "https://rebrickable.com/sets/911609-1/naboo-starfighter/"
+				},
+				{
+					"num": "75092-1",
+					"name": "Naboo Starfighter",
+					"year": 2015,
+					"parts": 442,
+					"img": "https://cdn.rebrickable.com/media/sets/75092-1/16098.jpg",
+					"url": "https://rebrickable.com/sets/75092-1/naboo-starfighter/"
+				},
+				{
+					"num": "9674-1",
+					"name": "Naboo Starfighter & Naboo",
+					"year": 2012,
+					"parts": 56,
+					"img": "https://cdn.rebrickable.com/media/sets/9674-1/47061.jpg",
+					"url": "https://rebrickable.com/sets/9674-1/naboo-starfighter-naboo/"
+				},
+				{
+					"num": "7877-1",
+					"name": "Naboo Starfighter",
+					"year": 2011,
+					"parts": 318,
+					"img": "https://cdn.rebrickable.com/media/sets/7877-1/49173.jpg",
+					"url": "https://rebrickable.com/sets/7877-1/naboo-starfighter/"
+				},
+				{
+					"num": "7660-1",
+					"name": "Naboo N-1 Starfighter and Vulture Droid",
+					"year": 2007,
+					"parts": 280,
+					"img": "https://cdn.rebrickable.com/media/sets/7660-1/124090.jpg",
+					"url": "https://rebrickable.com/sets/7660-1/naboo-n-1-starfighter-and-vulture-droid/"
+				},
+				{
+					"num": "10026-1",
+					"name": "Naboo Starfighter",
+					"year": 2002,
+					"parts": 188,
+					"img": "https://cdn.rebrickable.com/media/sets/10026-1/101020.jpg",
+					"url": "https://rebrickable.com/sets/10026-1/naboo-starfighter/"
+				}
+			]
+		},
+		"starships/41": {
+			"kind": "sets",
+			"count": 9,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Sith%20Infiltrator&theme=158",
+			"items": [
+				{
+					"num": "75383-1",
+					"name": "Darth Maul's Sith Infiltrator",
+					"year": 2024,
+					"parts": 640,
+					"img": "https://cdn.rebrickable.com/media/sets/75383-1/138972.jpg",
+					"url": "https://rebrickable.com/sets/75383-1/darth-mauls-sith-infiltrator/"
+				},
+				{
+					"num": "912058-1",
+					"name": "Darth Maul's Sith Infiltrator",
+					"year": 2020,
+					"parts": 34,
+					"img": "https://cdn.rebrickable.com/media/sets/912058-1/134392.jpg",
+					"url": "https://rebrickable.com/sets/912058-1/darth-mauls-sith-infiltrator/"
+				},
+				{
+					"num": "75224-1",
+					"name": "Sith Infiltrator Microfighter",
+					"year": 2019,
+					"parts": 92,
+					"img": "https://cdn.rebrickable.com/media/sets/75224-1/10966.jpg",
+					"url": "https://rebrickable.com/sets/75224-1/sith-infiltrator-microfighter/"
+				},
+				{
+					"num": "75096-1",
+					"name": "Sith Infiltrator",
+					"year": 2015,
+					"parts": 662,
+					"img": "https://cdn.rebrickable.com/media/sets/75096-1/10504.jpg",
+					"url": "https://rebrickable.com/sets/75096-1/sith-infiltrator/"
+				},
+				{
+					"num": "COMCON019-1",
+					"name": "Darth Maul's Mini Sith Infiltrator",
+					"year": 2012,
+					"parts": 84,
+					"img": "https://cdn.rebrickable.com/media/sets/comcon019-1/8005.jpg",
+					"url": "https://rebrickable.com/sets/COMCON019-1/darth-mauls-mini-sith-infiltrator/"
+				},
+				{
+					"num": "7961-1",
+					"name": "Darth Maul's Sith Infiltrator",
+					"year": 2011,
+					"parts": 479,
+					"img": "https://cdn.rebrickable.com/media/sets/7961-1/49528.jpg",
+					"url": "https://rebrickable.com/sets/7961-1/darth-mauls-sith-infiltrator/"
+				},
+				{
+					"num": "7663-1",
+					"name": "Sith Infiltrator",
+					"year": 2007,
+					"parts": 310,
+					"img": "https://cdn.rebrickable.com/media/sets/7663-1/124049.jpg",
+					"url": "https://rebrickable.com/sets/7663-1/sith-infiltrator/"
+				},
+				{
+					"num": "4493-1",
+					"name": "Sith Infiltrator - Mini",
+					"year": 2004,
+					"parts": 55,
+					"img": "https://cdn.rebrickable.com/media/sets/4493-1/121349.jpg",
+					"url": "https://rebrickable.com/sets/4493-1/sith-infiltrator-mini/"
+				}
+			]
+		},
+		"starships/48": {
+			"kind": "sets",
+			"count": 22,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Jedi%20Starfighter&theme=158",
+			"items": [
+				{
+					"num": "75400-1",
+					"name": "Plo Koon's Jedi Starfighter Microfighter",
+					"year": 2025,
+					"parts": 89,
+					"img": "https://cdn.rebrickable.com/media/sets/75400-1/155664.jpg",
+					"url": "https://rebrickable.com/sets/75400-1/plo-koons-jedi-starfighter-microfighter/"
+				},
+				{
+					"num": "75360-1",
+					"name": "Yoda's Jedi Starfighter",
+					"year": 2023,
+					"parts": 253,
+					"img": "https://cdn.rebrickable.com/media/sets/75360-1/123571.jpg",
+					"url": "https://rebrickable.com/sets/75360-1/yodas-jedi-starfighter/"
+				},
+				{
+					"num": "912312-1",
+					"name": "Yoda's Jedi Starfighter",
+					"year": 2023,
+					"parts": 36,
+					"img": "https://cdn.rebrickable.com/media/sets/912312-1/134452.jpg",
+					"url": "https://rebrickable.com/sets/912312-1/yodas-jedi-starfighter/"
+				},
+				{
+					"num": "75333-1",
+					"name": "Obi-Wan Kenobi's Jedi Starfighter",
+					"year": 2022,
+					"parts": 282,
+					"img": "https://cdn.rebrickable.com/media/sets/75333-1/103049.jpg",
+					"url": "https://rebrickable.com/sets/75333-1/obi-wan-kenobis-jedi-starfighter/"
+				},
+				{
+					"num": "912172-1",
+					"name": "Jedi Starfighter",
+					"year": 2021,
+					"parts": 29,
+					"img": "https://cdn.rebrickable.com/media/sets/912172-1/134423.jpg",
+					"url": "https://rebrickable.com/sets/912172-1/jedi-starfighter/"
+				},
+				{
+					"num": "75214-1",
+					"name": "Anakin's Jedi Starfighter",
+					"year": 2018,
+					"parts": 247,
+					"img": "https://cdn.rebrickable.com/media/sets/75214-1/4606.jpg",
+					"url": "https://rebrickable.com/sets/75214-1/anakins-jedi-starfighter/"
+				},
+				{
+					"num": "75191-1",
+					"name": "Jedi Starfighter with Hyperdrive",
+					"year": 2017,
+					"parts": 832,
+					"img": "https://cdn.rebrickable.com/media/sets/75191-1/93608.jpg",
+					"url": "https://rebrickable.com/sets/75191-1/jedi-starfighter-with-hyperdrive/"
+				},
+				{
+					"num": "75168-1",
+					"name": "Yoda's Jedi Starfighter",
+					"year": 2017,
+					"parts": 262,
+					"img": "https://cdn.rebrickable.com/media/sets/75168-1/4001.jpg",
+					"url": "https://rebrickable.com/sets/75168-1/yodas-jedi-starfighter/"
+				}
+			]
+		},
+		"starships/58": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Solar%20Sailer&theme=158",
+			"items": [
+				{
+					"num": "7752-1",
+					"name": "Count Dooku's Solar Sailer",
+					"year": 2009,
+					"parts": 385,
+					"img": "https://cdn.rebrickable.com/media/sets/7752-1/81762.jpg",
+					"url": "https://rebrickable.com/sets/7752-1/count-dookus-solar-sailer/"
+				}
+			]
+		},
+		"starships/61": {
+			"kind": "sets",
+			"count": 2,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Palpatine's%20Shuttle&theme=158",
+			"items": [
+				{
+					"num": "911617-1",
+					"name": "Palpatine's Shuttle",
+					"year": 2016,
+					"parts": 37,
+					"img": "https://cdn.rebrickable.com/media/sets/911617-1/752.jpg",
+					"url": "https://rebrickable.com/sets/911617-1/palpatines-shuttle/"
+				},
+				{
+					"num": "8096-1",
+					"name": "Emperor Palpatine's Shuttle",
+					"year": 2010,
+					"parts": 592,
+					"img": "https://cdn.rebrickable.com/media/sets/8096-1/12713.jpg",
+					"url": "https://rebrickable.com/sets/8096-1/emperor-palpatines-shuttle/"
+				}
+			]
+		},
+		"starships/63": {
+			"kind": "sets",
+			"count": 5,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Venator&theme=158",
+			"items": [
+				{
+					"num": "75441-1",
+					"name": "Venator-Class Attack Cruiser",
+					"year": 2026,
+					"parts": 643,
+					"img": "https://cdn.rebrickable.com/media/sets/75441-1/163877.jpg",
+					"url": "https://rebrickable.com/sets/75441-1/venator-class-attack-cruiser/"
+				},
+				{
+					"num": "75367-1",
+					"name": "Venator-Class Republic Attack Cruiser",
+					"year": 2023,
+					"parts": 5381,
+					"img": "https://cdn.rebrickable.com/media/sets/75367-1/127838.jpg",
+					"url": "https://rebrickable.com/sets/75367-1/venator-class-republic-attack-cruiser/"
+				},
+				{
+					"num": "30053-1",
+					"name": "Republic Attack Cruiser - Mini",
+					"year": 2011,
+					"parts": 41,
+					"img": "https://cdn.rebrickable.com/media/sets/30053-1/5804.jpg",
+					"url": "https://rebrickable.com/sets/30053-1/republic-attack-cruiser-mini/"
+				},
+				{
+					"num": "8039-1",
+					"name": "Venator-Class Republic Attack Cruiser",
+					"year": 2009,
+					"parts": 1170,
+					"img": "https://cdn.rebrickable.com/media/sets/8039-1/51944.jpg",
+					"url": "https://rebrickable.com/sets/8039-1/venator-class-republic-attack-cruiser/"
+				},
+				{
+					"num": "20007-1",
+					"name": "Republic Attack Cruiser",
+					"year": 2009,
+					"parts": 84,
+					"img": "https://cdn.rebrickable.com/media/sets/20007-1/5508.jpg",
+					"url": "https://rebrickable.com/sets/20007-1/republic-attack-cruiser/"
+				}
+			]
+		},
+		"starships/65": {
+			"kind": "sets",
+			"count": 7,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Jedi%20Interceptor&theme=158",
+			"items": [
+				{
+					"num": "75401-1",
+					"name": "Ahsoka's Jedi Interceptor",
+					"year": 2025,
+					"parts": 290,
+					"img": "https://cdn.rebrickable.com/media/sets/75401-1/148962.jpg",
+					"url": "https://rebrickable.com/sets/75401-1/ahsokas-jedi-interceptor/"
+				},
+				{
+					"num": "75281-1",
+					"name": "Anakin's Jedi Interceptor",
+					"year": 2020,
+					"parts": 248,
+					"img": "https://cdn.rebrickable.com/media/sets/75281-1/67325.jpg",
+					"url": "https://rebrickable.com/sets/75281-1/anakins-jedi-interceptor/"
+				},
+				{
+					"num": "912066-1",
+					"name": "Jedi Interceptor",
+					"year": 2020,
+					"parts": 33,
+					"img": "https://cdn.rebrickable.com/media/sets/912066-1/134400.jpg",
+					"url": "https://rebrickable.com/sets/912066-1/jedi-interceptor/"
+				},
+				{
+					"num": "911952-1",
+					"name": "Jedi Interceptor",
+					"year": 2019,
+					"parts": 30,
+					"img": "https://cdn.rebrickable.com/media/sets/911952-1/134455.jpg",
+					"url": "https://rebrickable.com/sets/911952-1/jedi-interceptor/"
+				},
+				{
+					"num": "75135-1",
+					"name": "Obi-Wan's Jedi Interceptor",
+					"year": 2016,
+					"parts": 215,
+					"img": "https://cdn.rebrickable.com/media/sets/75135-1/34115.jpg",
+					"url": "https://rebrickable.com/sets/75135-1/obi-wans-jedi-interceptor/"
+				},
+				{
+					"num": "75038-1",
+					"name": "Jedi Interceptor",
+					"year": 2014,
+					"parts": 223,
+					"img": "https://cdn.rebrickable.com/media/sets/75038-1/7175.jpg",
+					"url": "https://rebrickable.com/sets/75038-1/jedi-interceptor/"
+				},
+				{
+					"num": "9494-1",
+					"name": "Anakin's Jedi Interceptor",
+					"year": 2012,
+					"parts": 300,
+					"img": "https://cdn.rebrickable.com/media/sets/9494-1/2934.jpg",
+					"url": "https://rebrickable.com/sets/9494-1/anakins-jedi-interceptor/"
+				}
+			]
+		},
+		"starships/66": {
+			"kind": "sets",
+			"count": 7,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=ARC-170&theme=158",
+			"items": [
+				{
+					"num": "75402-1",
+					"name": "ARC-170 Starfighter",
+					"year": 2025,
+					"parts": 497,
+					"img": "https://cdn.rebrickable.com/media/sets/75402-1/148933.jpg",
+					"url": "https://rebrickable.com/sets/75402-1/arc-170-starfighter/"
+				},
+				{
+					"num": "75072-1",
+					"name": "ARC-170 Starfighter",
+					"year": 2015,
+					"parts": 95,
+					"img": "https://cdn.rebrickable.com/media/sets/75072-1/7150.jpg",
+					"url": "https://rebrickable.com/sets/75072-1/arc-170-starfighter/"
+				},
+				{
+					"num": "30247-1",
+					"name": "ARC-170 Starfighter",
+					"year": 2014,
+					"parts": 54,
+					"img": "https://cdn.rebrickable.com/media/sets/30247-1/250.jpg",
+					"url": "https://rebrickable.com/sets/30247-1/arc-170-starfighter/"
+				},
+				{
+					"num": "8088-1",
+					"name": "ARC-170 Starfighter",
+					"year": 2010,
+					"parts": 396,
+					"img": "https://cdn.rebrickable.com/media/sets/8088-1/4025.jpg",
+					"url": "https://rebrickable.com/sets/8088-1/arc-170-starfighter/"
+				},
+				{
+					"num": "7259-1",
+					"name": "ARC-170 Starfighter",
+					"year": 2005,
+					"parts": 400,
+					"img": "https://cdn.rebrickable.com/media/sets/7259-1/56154.jpg",
+					"url": "https://rebrickable.com/sets/7259-1/arc-170-starfighter/"
+				},
+				{
+					"num": "6967-1",
+					"name": "ARC-170 Starfighter - Mini",
+					"year": 2005,
+					"parts": 42,
+					"img": "https://cdn.rebrickable.com/media/sets/6967-1/11558.jpg",
+					"url": "https://rebrickable.com/sets/6967-1/arc-170-starfighter-mini/"
+				},
+				{
+					"num": "6967-2",
+					"name": "ARC-170 Starfighter - Mini - Korean Duracell Promo Package with 8 AA Batteries",
+					"year": 2005,
+					"parts": 42,
+					"img": "https://cdn.rebrickable.com/media/sets/6967-2/574.jpg",
+					"url": "https://rebrickable.com/sets/6967-2/arc-170-starfighter-mini-korean-duracell-promo-package-with-8-aa-batteries/"
+				}
+			]
+		},
+		"starships/74": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Grievous%E2%80%99%20Starfighter&theme=158",
+			"items": [
+				{
+					"num": "8095-1",
+					"name": "General Grievous' Starfighter",
+					"year": 2010,
+					"parts": 454,
+					"img": "https://cdn.rebrickable.com/media/sets/8095-1/9121.jpg",
+					"url": "https://rebrickable.com/sets/8095-1/general-grievous-starfighter/"
+				}
+			]
+		},
+		"starships/75": {
+			"kind": "sets",
+			"count": 4,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=V-wing&theme=158",
+			"items": [
+				{
+					"num": "912170-1",
+					"name": "V-Wing",
+					"year": 2021,
+					"parts": 45,
+					"img": "https://cdn.rebrickable.com/media/sets/912170-1/134404.jpg",
+					"url": "https://rebrickable.com/sets/912170-1/v-wing/"
+				},
+				{
+					"num": "75039-1",
+					"name": "V-Wing Starfighter",
+					"year": 2014,
+					"parts": 201,
+					"img": "https://cdn.rebrickable.com/media/sets/75039-1/7214.jpg",
+					"url": "https://rebrickable.com/sets/75039-1/v-wing-starfighter/"
+				},
+				{
+					"num": "7915-1",
+					"name": "Imperial V-wing Starfighter",
+					"year": 2011,
+					"parts": 139,
+					"img": "https://cdn.rebrickable.com/media/sets/7915-1/49563.jpg",
+					"url": "https://rebrickable.com/sets/7915-1/imperial-v-wing-starfighter/"
+				},
+				{
+					"num": "6205-1",
+					"name": "V-wing Fighter",
+					"year": 2006,
+					"parts": 118,
+					"img": "https://cdn.rebrickable.com/media/sets/6205-1/124002.jpg",
+					"url": "https://rebrickable.com/sets/6205-1/v-wing-fighter/"
+				}
+			]
+		},
+		"vehicles/4": {
+			"kind": "sets",
+			"count": 6,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Sandcrawler&theme=158",
+			"items": [
+				{
+					"num": "75453-1",
+					"name": "Offworld Sandcrawler and Mudhorn",
+					"year": 2026,
+					"parts": 1684,
+					"img": "https://cdn.rebrickable.com/media/sets/75453-1/174512.jpg",
+					"url": "https://rebrickable.com/sets/75453-1/offworld-sandcrawler-and-mudhorn/"
+				},
+				{
+					"num": "L0002243-1",
+					"name": "Sandcrawler",
+					"year": 2026,
+					"parts": 74,
+					"img": "https://cdn.rebrickable.com/media/sets/l0002243-1/185435.jpg",
+					"url": "https://rebrickable.com/sets/L0002243-1/sandcrawler/"
+				},
+				{
+					"num": "75220-1",
+					"name": "Sandcrawler",
+					"year": 2018,
+					"parts": 1239,
+					"img": "https://cdn.rebrickable.com/media/sets/75220-1/3788.jpg",
+					"url": "https://rebrickable.com/sets/75220-1/sandcrawler/"
+				},
+				{
+					"num": "911725-1",
+					"name": "Sandcrawler",
+					"year": 2017,
+					"parts": 50,
+					"img": "https://cdn.rebrickable.com/media/sets/911725-1/121.jpg",
+					"url": "https://rebrickable.com/sets/911725-1/sandcrawler/"
+				},
+				{
+					"num": "75059-1",
+					"name": "Sandcrawler",
+					"year": 2014,
+					"parts": 3296,
+					"img": "https://cdn.rebrickable.com/media/sets/75059-1/824.jpg",
+					"url": "https://rebrickable.com/sets/75059-1/sandcrawler/"
+				},
+				{
+					"num": "10144-1",
+					"name": "Sandcrawler",
+					"year": 2005,
+					"parts": 1681,
+					"img": "https://cdn.rebrickable.com/media/sets/10144-1/120259.jpg",
+					"url": "https://rebrickable.com/sets/10144-1/sandcrawler/"
+				}
+			]
+		},
+		"vehicles/6": {
+			"kind": "sets",
+			"count": 3,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Skyhopper&theme=158",
+			"items": [
+				{
+					"num": "75265-1",
+					"name": "T-16 Skyhopper vs. Bantha Microfighters",
+					"year": 2020,
+					"parts": 198,
+					"img": "https://cdn.rebrickable.com/media/sets/75265-1/17848.jpg",
+					"url": "https://rebrickable.com/sets/75265-1/t-16-skyhopper-vs-bantha-microfighters/"
+				},
+				{
+					"num": "75081-1",
+					"name": "T-16 Skyhopper",
+					"year": 2015,
+					"parts": 247,
+					"img": "https://cdn.rebrickable.com/media/sets/75081-1/7177.jpg",
+					"url": "https://rebrickable.com/sets/75081-1/t-16-skyhopper/"
+				},
+				{
+					"num": "4477-1",
+					"name": "T-16 Skyhopper",
+					"year": 2003,
+					"parts": 94,
+					"img": "https://cdn.rebrickable.com/media/sets/4477-1/120963.jpg",
+					"url": "https://rebrickable.com/sets/4477-1/t-16-skyhopper/"
+				}
+			]
+		},
+		"vehicles/7": {
+			"kind": "sets",
+			"count": 11,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Landspeeder&theme=158",
+			"items": [
+				{
+					"num": "75420-1",
+					"name": "Luke's Landspeeder",
+					"year": 2026,
+					"parts": 215,
+					"img": "https://cdn.rebrickable.com/media/sets/75420-1/167545.jpg",
+					"url": "https://rebrickable.com/sets/75420-1/lukes-landspeeder/"
+				},
+				{
+					"num": "6626047-1",
+					"name": "Landspeeder",
+					"year": 2026,
+					"parts": 55,
+					"img": "https://cdn.rebrickable.com/media/sets/6626047-1/173672.jpg",
+					"url": "https://rebrickable.com/sets/6626047-1/landspeeder/"
+				},
+				{
+					"num": "75341-1",
+					"name": "Luke Skywalker's Landspeeder",
+					"year": 2022,
+					"parts": 1890,
+					"img": "https://cdn.rebrickable.com/media/sets/75341-1/147895.jpg",
+					"url": "https://rebrickable.com/sets/75341-1/luke-skywalkers-landspeeder/"
+				},
+				{
+					"num": "75271-1",
+					"name": "Luke Skywalker's Landspeeder",
+					"year": 2020,
+					"parts": 236,
+					"img": "https://cdn.rebrickable.com/media/sets/75271-1/17649.jpg",
+					"url": "https://rebrickable.com/sets/75271-1/luke-skywalkers-landspeeder/"
+				},
+				{
+					"num": "75210-1",
+					"name": "Moloch's Landspeeder",
+					"year": 2018,
+					"parts": 464,
+					"img": "https://cdn.rebrickable.com/media/sets/75210-1/5552.jpg",
+					"url": "https://rebrickable.com/sets/75210-1/molochs-landspeeder/"
+				},
+				{
+					"num": "75209-1",
+					"name": "Han Solo's Landspeeder",
+					"year": 2018,
+					"parts": 345,
+					"img": "https://cdn.rebrickable.com/media/sets/75209-1/24170.jpg",
+					"url": "https://rebrickable.com/sets/75209-1/han-solos-landspeeder/"
+				},
+				{
+					"num": "75173-1",
+					"name": "Luke's Landspeeder",
+					"year": 2017,
+					"parts": 149,
+					"img": "https://cdn.rebrickable.com/media/sets/75173-1/28477.jpg",
+					"url": "https://rebrickable.com/sets/75173-1/lukes-landspeeder/"
+				},
+				{
+					"num": "911608-1",
+					"name": "Landspeeder",
+					"year": 2016,
+					"parts": 37,
+					"img": "https://cdn.rebrickable.com/media/sets/911608-1/15972.jpg",
+					"url": "https://rebrickable.com/sets/911608-1/landspeeder/"
+				}
+			]
+		},
+		"vehicles/8": {
+			"kind": "sets",
+			"count": 17,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=TIE%20Fighter&theme=158",
+			"items": [
+				{
+					"num": "40771-1",
+					"name": "TIE Fighter with Imperial Hangar Rack",
+					"year": 2025,
+					"parts": 236,
+					"img": "https://cdn.rebrickable.com/media/sets/40771-1/160966.jpg",
+					"url": "https://rebrickable.com/sets/40771-1/tie-fighter-with-imperial-hangar-rack/"
+				},
+				{
+					"num": "75300-1",
+					"name": "Imperial TIE Fighter",
+					"year": 2021,
+					"parts": 432,
+					"img": "https://cdn.rebrickable.com/media/sets/75300-1/76116.jpg",
+					"url": "https://rebrickable.com/sets/75300-1/imperial-tie-fighter/"
+				},
+				{
+					"num": "75237-1",
+					"name": "TIE Fighter Attack",
+					"year": 2019,
+					"parts": 77,
+					"img": "https://cdn.rebrickable.com/media/sets/75237-1/11055.jpg",
+					"url": "https://rebrickable.com/sets/75237-1/tie-fighter-attack/"
+				},
+				{
+					"num": "75211-1",
+					"name": "Imperial TIE Fighter",
+					"year": 2018,
+					"parts": 519,
+					"img": "https://cdn.rebrickable.com/media/sets/75211-1/5557.jpg",
+					"url": "https://rebrickable.com/sets/75211-1/imperial-tie-fighter/"
+				},
+				{
+					"num": "30381-1",
+					"name": "Imperial TIE Fighter",
+					"year": 2018,
+					"parts": 42,
+					"img": "https://cdn.rebrickable.com/media/sets/30381-1/2560.jpg",
+					"url": "https://rebrickable.com/sets/30381-1/imperial-tie-fighter/"
+				},
+				{
+					"num": "75095-1",
+					"name": "TIE Fighter",
+					"year": 2015,
+					"parts": 1685,
+					"img": "https://cdn.rebrickable.com/media/sets/75095-1/2684.jpg",
+					"url": "https://rebrickable.com/sets/75095-1/tie-fighter/"
+				},
+				{
+					"num": "911510-1",
+					"name": "Star Destroyer & TIE Fighter",
+					"year": 2015,
+					"parts": 21,
+					"img": "https://cdn.rebrickable.com/media/sets/911510-1/17294.jpg",
+					"url": "https://rebrickable.com/sets/911510-1/star-destroyer-tie-fighter/"
+				},
+				{
+					"num": "CELEB2015TF-1",
+					"name": "Mini TIE Fighter",
+					"year": 2015,
+					"parts": 15,
+					"img": "https://cdn.rebrickable.com/media/sets/celeb2015tf-1/90454.jpg",
+					"url": "https://rebrickable.com/sets/CELEB2015TF-1/mini-tie-fighter/"
+				}
+			]
+		},
+		"vehicles/14": {
+			"kind": "sets",
+			"count": 16,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Snowspeeder&theme=158",
+			"items": [
+				{
+					"num": "75414-1",
+					"name": "The Force Burner Snowspeeder",
+					"year": 2025,
+					"parts": 349,
+					"img": "https://cdn.rebrickable.com/media/sets/75414-1/158301.jpg",
+					"url": "https://rebrickable.com/sets/75414-1/the-force-burner-snowspeeder/"
+				},
+				{
+					"num": "75268-1",
+					"name": "Snowspeeder",
+					"year": 2020,
+					"parts": 91,
+					"img": "https://cdn.rebrickable.com/media/sets/75268-1/17865.jpg",
+					"url": "https://rebrickable.com/sets/75268-1/snowspeeder/"
+				},
+				{
+					"num": "912055-1",
+					"name": "Snowspeeder",
+					"year": 2020,
+					"parts": 28,
+					"img": "https://cdn.rebrickable.com/media/sets/912055-1/134390.jpg",
+					"url": "https://rebrickable.com/sets/912055-1/snowspeeder/"
+				},
+				{
+					"num": "75259-1",
+					"name": "Snowspeeder - 20th Anniversary Edition",
+					"year": 2019,
+					"parts": 309,
+					"img": "https://cdn.rebrickable.com/media/sets/75259-1/12389.jpg",
+					"url": "https://rebrickable.com/sets/75259-1/snowspeeder-20th-anniversary-edition/"
+				},
+				{
+					"num": "30384-1",
+					"name": "Snowspeeder",
+					"year": 2019,
+					"parts": 49,
+					"img": "https://cdn.rebrickable.com/media/sets/30384-1/13219.jpg",
+					"url": "https://rebrickable.com/sets/30384-1/snowspeeder/"
+				},
+				{
+					"num": "75144-1",
+					"name": "Snowspeeder",
+					"year": 2017,
+					"parts": 1703,
+					"img": "https://cdn.rebrickable.com/media/sets/75144-1/689.jpg",
+					"url": "https://rebrickable.com/sets/75144-1/snowspeeder/"
+				},
+				{
+					"num": "75074-1",
+					"name": "Snowspeeder",
+					"year": 2015,
+					"parts": 97,
+					"img": "https://cdn.rebrickable.com/media/sets/75074-1/3994.jpg",
+					"url": "https://rebrickable.com/sets/75074-1/snowspeeder/"
+				},
+				{
+					"num": "911506-1",
+					"name": "Snowspeeder",
+					"year": 2015,
+					"parts": 19,
+					"img": "https://cdn.rebrickable.com/media/sets/911506-1/7203.jpg",
+					"url": "https://rebrickable.com/sets/911506-1/snowspeeder/"
+				}
+			]
+		},
+		"vehicles/16": {
+			"kind": "sets",
+			"count": 5,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=TIE%20Bomber&theme=158",
+			"items": [
+				{
+					"num": "75347-1",
+					"name": "TIE Bomber",
+					"year": 2023,
+					"parts": 625,
+					"img": "https://cdn.rebrickable.com/media/sets/75347-1/130221.jpg",
+					"url": "https://rebrickable.com/sets/75347-1/tie-bomber/"
+				},
+				{
+					"num": "912171-1",
+					"name": "TIE Bomber",
+					"year": 2021,
+					"parts": 28,
+					"img": "https://cdn.rebrickable.com/media/sets/912171-1/134422.jpg",
+					"url": "https://rebrickable.com/sets/912171-1/tie-bomber/"
+				},
+				{
+					"num": "911613-1",
+					"name": "TIE Bomber",
+					"year": 2016,
+					"parts": 26,
+					"img": "https://cdn.rebrickable.com/media/sets/911613-1/305.jpg",
+					"url": "https://rebrickable.com/sets/911613-1/tie-bomber/"
+				},
+				{
+					"num": "75008-1",
+					"name": "TIE Bomber & Asteroid Field",
+					"year": 2013,
+					"parts": 60,
+					"img": "https://cdn.rebrickable.com/media/sets/75008-1/44045.jpg",
+					"url": "https://rebrickable.com/sets/75008-1/tie-bomber-asteroid-field/"
+				},
+				{
+					"num": "4479-1",
+					"name": "TIE Bomber",
+					"year": 2003,
+					"parts": 229,
+					"img": "https://cdn.rebrickable.com/media/sets/4479-1/121353.jpg",
+					"url": "https://rebrickable.com/sets/4479-1/tie-bomber/"
+				}
+			]
+		},
+		"vehicles/18": {
+			"kind": "sets",
+			"count": 17,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=AT-AT&theme=158",
+			"items": [
+				{
+					"num": "75454-1",
+					"name": "Imperial Remnant AT-AT with INT-4",
+					"year": 2026,
+					"parts": 1453,
+					"img": "https://cdn.rebrickable.com/media/sets/75454-1/174530.jpg",
+					"url": "https://rebrickable.com/sets/75454-1/imperial-remnant-at-at-with-int-4/"
+				},
+				{
+					"num": "75440-1",
+					"name": "AT-AT",
+					"year": 2026,
+					"parts": 525,
+					"img": "https://cdn.rebrickable.com/media/sets/75440-1/163880.jpg",
+					"url": "https://rebrickable.com/sets/75440-1/at-at/"
+				},
+				{
+					"num": "40806-1",
+					"name": "Gingerbread AT-AT Walker",
+					"year": 2025,
+					"parts": 697,
+					"img": "https://cdn.rebrickable.com/media/sets/40806-1/160767.jpg",
+					"url": "https://rebrickable.com/sets/40806-1/gingerbread-at-at-walker/"
+				},
+				{
+					"num": "912282-1",
+					"name": "AT-AT",
+					"year": 2022,
+					"parts": 52,
+					"img": "https://cdn.rebrickable.com/media/sets/912282-1/134432.jpg",
+					"url": "https://rebrickable.com/sets/912282-1/at-at/"
+				},
+				{
+					"num": "75313-1",
+					"name": "AT-AT",
+					"year": 2021,
+					"parts": 6785,
+					"img": "https://cdn.rebrickable.com/media/sets/75313-1/94568.jpg",
+					"url": "https://rebrickable.com/sets/75313-1/at-at/"
+				},
+				{
+					"num": "75298-1",
+					"name": "AT-AT vs. Tauntaun Microfighters",
+					"year": 2021,
+					"parts": 205,
+					"img": "https://cdn.rebrickable.com/media/sets/75298-1/81629.jpg",
+					"url": "https://rebrickable.com/sets/75298-1/at-at-vs-tauntaun-microfighters/"
+				},
+				{
+					"num": "75288-1",
+					"name": "AT-AT",
+					"year": 2020,
+					"parts": 1267,
+					"img": "https://cdn.rebrickable.com/media/sets/75288-1/70066.jpg",
+					"url": "https://rebrickable.com/sets/75288-1/at-at/"
+				},
+				{
+					"num": "912061-1",
+					"name": "AT-AT",
+					"year": 2020,
+					"parts": 51,
+					"img": "https://cdn.rebrickable.com/media/sets/912061-1/134395.jpg",
+					"url": "https://rebrickable.com/sets/912061-1/at-at/"
+				}
+			]
+		},
+		"vehicles/19": {
+			"kind": "sets",
+			"count": 13,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=AT-ST&theme=158",
+			"items": [
+				{
+					"num": "75424-1",
+					"name": "AT-ST Attack on Endor",
+					"year": 2026,
+					"parts": 347,
+					"img": "https://cdn.rebrickable.com/media/sets/75424-1/167597.jpg",
+					"url": "https://rebrickable.com/sets/75424-1/at-st-attack-on-endor/"
+				},
+				{
+					"num": "75417-1",
+					"name": "AT-ST Walker",
+					"year": 2025,
+					"parts": 1513,
+					"img": "https://cdn.rebrickable.com/media/sets/75417-1/158623.jpg",
+					"url": "https://rebrickable.com/sets/75417-1/at-st-walker/"
+				},
+				{
+					"num": "75322-1",
+					"name": "Hoth AT-ST",
+					"year": 2022,
+					"parts": 586,
+					"img": "https://cdn.rebrickable.com/media/sets/75322-1/94927.jpg",
+					"url": "https://rebrickable.com/sets/75322-1/hoth-at-st/"
+				},
+				{
+					"num": "75332-1",
+					"name": "AT-ST",
+					"year": 2022,
+					"parts": 87,
+					"img": "https://cdn.rebrickable.com/media/sets/75332-1/106814.jpg",
+					"url": "https://rebrickable.com/sets/75332-1/at-st/"
+				},
+				{
+					"num": "30495-1",
+					"name": "AT-ST",
+					"year": 2022,
+					"parts": 79,
+					"img": "https://cdn.rebrickable.com/media/sets/30495-1/141326.jpg",
+					"url": "https://rebrickable.com/sets/30495-1/at-st/"
+				},
+				{
+					"num": "911837-1",
+					"name": "AT-ST",
+					"year": 2018,
+					"parts": 48,
+					"img": "https://cdn.rebrickable.com/media/sets/911837-1/15974.jpg",
+					"url": "https://rebrickable.com/sets/911837-1/at-st/"
+				},
+				{
+					"num": "75153-1",
+					"name": "AT-ST Walker",
+					"year": 2016,
+					"parts": 449,
+					"img": "https://cdn.rebrickable.com/media/sets/75153-1/12269.jpg",
+					"url": "https://rebrickable.com/sets/75153-1/at-st-walker/"
+				},
+				{
+					"num": "9679-1",
+					"name": "AT-ST & Endor",
+					"year": 2012,
+					"parts": 65,
+					"img": "https://cdn.rebrickable.com/media/sets/9679-1/46458.jpg",
+					"url": "https://rebrickable.com/sets/9679-1/at-st-endor/"
+				}
+			]
+		},
+		"vehicles/20": {
+			"kind": "sets",
+			"count": 2,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Cloud%20Car&theme=158",
+			"items": [
+				{
+					"num": "9678-1",
+					"name": "Twin-pod Cloud Car & Bespin",
+					"year": 2012,
+					"parts": 78,
+					"img": "https://cdn.rebrickable.com/media/sets/9678-1/47488.jpg",
+					"url": "https://rebrickable.com/sets/9678-1/twin-pod-cloud-car-bespin/"
+				},
+				{
+					"num": "7119-1",
+					"name": "Twin-Pod Cloud Car",
+					"year": 2002,
+					"parts": 118,
+					"img": "https://cdn.rebrickable.com/media/sets/7119-1/119950.jpg",
+					"url": "https://rebrickable.com/sets/7119-1/twin-pod-cloud-car/"
+				}
+			]
+		},
+		"vehicles/24": {
+			"kind": "sets",
+			"count": 3,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Sail%20Barge&theme=158",
+			"items": [
+				{
+					"num": "75397-1",
+					"name": "Jabba's Sail Barge",
+					"year": 2024,
+					"parts": 3943,
+					"img": "https://cdn.rebrickable.com/media/sets/75397-1/145805.jpg",
+					"url": "https://rebrickable.com/sets/75397-1/jabbas-sail-barge/"
+				},
+				{
+					"num": "75020-1",
+					"name": "Jabba's Sail Barge",
+					"year": 2013,
+					"parts": 851,
+					"img": "https://cdn.rebrickable.com/media/sets/75020-1/4986.jpg",
+					"url": "https://rebrickable.com/sets/75020-1/jabbas-sail-barge/"
+				},
+				{
+					"num": "6210-1",
+					"name": "Jabba's Sail Barge",
+					"year": 2006,
+					"parts": 782,
+					"img": "https://cdn.rebrickable.com/media/sets/6210-1/123877.jpg",
+					"url": "https://rebrickable.com/sets/6210-1/jabbas-sail-barge/"
+				}
+			]
+		},
+		"vehicles/25": {
+			"kind": "sets",
+			"count": 4,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Desert%20Skiff&theme=158",
+			"items": [
+				{
+					"num": "75396-1",
+					"name": "Desert Skiff & Sarlacc Pit",
+					"year": 2024,
+					"parts": 565,
+					"img": "https://cdn.rebrickable.com/media/sets/75396-1/142249.jpg",
+					"url": "https://rebrickable.com/sets/75396-1/desert-skiff-sarlacc-pit/"
+				},
+				{
+					"num": "75174-1",
+					"name": "Desert Skiff Escape",
+					"year": 2017,
+					"parts": 284,
+					"img": "https://cdn.rebrickable.com/media/sets/75174-1/2395.jpg",
+					"url": "https://rebrickable.com/sets/75174-1/desert-skiff-escape/"
+				},
+				{
+					"num": "9496-1",
+					"name": "Desert Skiff",
+					"year": 2012,
+					"parts": 220,
+					"img": "https://cdn.rebrickable.com/media/sets/9496-1/11987.jpg",
+					"url": "https://rebrickable.com/sets/9496-1/desert-skiff/"
+				},
+				{
+					"num": "7104-1",
+					"name": "Desert Skiff",
+					"year": 2000,
+					"parts": 55,
+					"img": "https://cdn.rebrickable.com/media/sets/7104-1/119923.jpg",
+					"url": "https://rebrickable.com/sets/7104-1/desert-skiff/"
+				}
+			]
+		},
+		"vehicles/26": {
+			"kind": "sets",
+			"count": 11,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=TIE%20Interceptor&theme=158",
+			"items": [
+				{
+					"num": "75382-1",
+					"name": "TIE Interceptor",
+					"year": 2024,
+					"parts": 1931,
+					"img": "https://cdn.rebrickable.com/media/sets/75382-1/139264.jpg",
+					"url": "https://rebrickable.com/sets/75382-1/tie-interceptor/"
+				},
+				{
+					"num": "30685-1",
+					"name": "TIE Interceptor",
+					"year": 2024,
+					"parts": 48,
+					"img": "https://cdn.rebrickable.com/media/sets/30685-1/146330.jpg",
+					"url": "https://rebrickable.com/sets/30685-1/tie-interceptor/"
+				},
+				{
+					"num": "75348-1",
+					"name": "Mandalorian Fang Fighter vs. TIE Interceptor",
+					"year": 2023,
+					"parts": 957,
+					"img": "https://cdn.rebrickable.com/media/sets/75348-1/121127.jpg",
+					"url": "https://rebrickable.com/sets/75348-1/mandalorian-fang-fighter-vs-tie-interceptor/"
+				},
+				{
+					"num": "912067-1",
+					"name": "TIE Interceptor",
+					"year": 2020,
+					"parts": 42,
+					"img": "https://cdn.rebrickable.com/media/sets/912067-1/134401.jpg",
+					"url": "https://rebrickable.com/sets/912067-1/tie-interceptor/"
+				},
+				{
+					"num": "75242-1",
+					"name": "Black Ace TIE Interceptor",
+					"year": 2019,
+					"parts": 396,
+					"img": "https://cdn.rebrickable.com/media/sets/75242-1/21568.jpg",
+					"url": "https://rebrickable.com/sets/75242-1/black-ace-tie-interceptor/"
+				},
+				{
+					"num": "75031-1",
+					"name": "TIE Interceptor",
+					"year": 2014,
+					"parts": 92,
+					"img": "https://cdn.rebrickable.com/media/sets/75031-1/7484.jpg",
+					"url": "https://rebrickable.com/sets/75031-1/tie-interceptor/"
+				},
+				{
+					"num": "9676-1",
+					"name": "TIE Interceptor & Death Star",
+					"year": 2012,
+					"parts": 65,
+					"img": "https://cdn.rebrickable.com/media/sets/9676-1/47555.jpg",
+					"url": "https://rebrickable.com/sets/9676-1/tie-interceptor-death-star/"
+				},
+				{
+					"num": "6206-1",
+					"name": "TIE Interceptor",
+					"year": 2006,
+					"parts": 212,
+					"img": "https://cdn.rebrickable.com/media/sets/6206-1/123999.jpg",
+					"url": "https://rebrickable.com/sets/6206-1/tie-interceptor/"
+				}
+			]
+		},
+		"vehicles/30": {
+			"kind": "sets",
+			"count": 4,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Speeder%20Bike&theme=158",
+			"items": [
+				{
+					"num": "75532-1",
+					"name": "Scout Trooper & Speeder Bike",
+					"year": 2017,
+					"parts": 452,
+					"img": "https://cdn.rebrickable.com/media/sets/75532-1/194.jpg",
+					"url": "https://rebrickable.com/sets/75532-1/scout-trooper-speeder-bike/"
+				},
+				{
+					"num": "75090-1",
+					"name": "Ezra's Speeder Bike [Redesigned Version]",
+					"year": 2015,
+					"parts": 267,
+					"img": "https://cdn.rebrickable.com/media/sets/75090-1/999.jpg",
+					"url": "https://rebrickable.com/sets/75090-1/ezras-speeder-bike-redesigned-version/"
+				},
+				{
+					"num": "75090-2",
+					"name": "Ezra's Speeder Bike [Original Version]",
+					"year": 2015,
+					"parts": 253,
+					"img": "https://cdn.rebrickable.com/media/sets/75090-2/37996.jpg",
+					"url": "https://rebrickable.com/sets/75090-2/ezras-speeder-bike-original-version/"
+				},
+				{
+					"num": "30005-1",
+					"name": "Imperial Speeder Bike",
+					"year": 2009,
+					"parts": 33,
+					"img": "https://cdn.rebrickable.com/media/sets/30005-1/16814.jpg",
+					"url": "https://rebrickable.com/sets/30005-1/imperial-speeder-bike/"
+				}
+			]
+		},
+		"vehicles/33": {
+			"kind": "sets",
+			"count": 7,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Vulture%20Droid&theme=158",
+			"items": [
+				{
+					"num": "911723-1",
+					"name": "Vulture Droid",
+					"year": 2017,
+					"parts": 35,
+					"img": "https://cdn.rebrickable.com/media/sets/911723-1/5956.jpg",
+					"url": "https://rebrickable.com/sets/911723-1/vulture-droid/"
+				},
+				{
+					"num": "75073-1",
+					"name": "Vulture Droid",
+					"year": 2015,
+					"parts": 77,
+					"img": "https://cdn.rebrickable.com/media/sets/75073-1/6379.jpg",
+					"url": "https://rebrickable.com/sets/75073-1/vulture-droid/"
+				},
+				{
+					"num": "75041-1",
+					"name": "Vulture Droid",
+					"year": 2014,
+					"parts": 205,
+					"img": "https://cdn.rebrickable.com/media/sets/75041-1/6368.jpg",
+					"url": "https://rebrickable.com/sets/75041-1/vulture-droid/"
+				},
+				{
+					"num": "30055-1",
+					"name": "Vulture Droid",
+					"year": 2011,
+					"parts": 42,
+					"img": "https://cdn.rebrickable.com/media/sets/30055-1/17370.jpg",
+					"url": "https://rebrickable.com/sets/30055-1/vulture-droid/"
+				},
+				{
+					"num": "7751-1",
+					"name": "Ahsoka's Starfighter and Vulture Droid",
+					"year": 2009,
+					"parts": 291,
+					"img": "https://cdn.rebrickable.com/media/sets/7751-1/93706.jpg",
+					"url": "https://rebrickable.com/sets/7751-1/ahsokas-starfighter-and-vulture-droid/"
+				},
+				{
+					"num": "7660-1",
+					"name": "Naboo N-1 Starfighter and Vulture Droid",
+					"year": 2007,
+					"parts": 280,
+					"img": "https://cdn.rebrickable.com/media/sets/7660-1/124090.jpg",
+					"url": "https://rebrickable.com/sets/7660-1/naboo-n-1-starfighter-and-vulture-droid/"
+				},
+				{
+					"num": "7256-1",
+					"name": "Jedi Starfighter & Vulture Droid",
+					"year": 2005,
+					"parts": 203,
+					"img": "https://cdn.rebrickable.com/media/sets/7256-1/55312.jpg",
+					"url": "https://rebrickable.com/sets/7256-1/jedi-starfighter-vulture-droid/"
+				}
+			]
+		},
+		"vehicles/34": {
+			"kind": "sets",
+			"count": 7,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=MTT&theme=158",
+			"items": [
+				{
+					"num": "75435-1",
+					"name": "Battle of Felucia Separatist MTT",
+					"year": 2025,
+					"parts": 976,
+					"img": "https://cdn.rebrickable.com/media/sets/75435-1/158323.jpg",
+					"url": "https://rebrickable.com/sets/75435-1/battle-of-felucia-separatist-mtt/"
+				},
+				{
+					"num": "911616-1",
+					"name": "MTT",
+					"year": 2016,
+					"parts": 45,
+					"img": "https://cdn.rebrickable.com/media/sets/911616-1/13346.jpg",
+					"url": "https://rebrickable.com/sets/911616-1/mtt/"
+				},
+				{
+					"num": "75058-1",
+					"name": "MTT",
+					"year": 2014,
+					"parts": 954,
+					"img": "https://cdn.rebrickable.com/media/sets/75058-1/15297.jpg",
+					"url": "https://rebrickable.com/sets/75058-1/mtt/"
+				},
+				{
+					"num": "30059-1",
+					"name": "MTT",
+					"year": 2012,
+					"parts": 51,
+					"img": "https://cdn.rebrickable.com/media/sets/30059-1/4194.jpg",
+					"url": "https://rebrickable.com/sets/30059-1/mtt/"
+				},
+				{
+					"num": "7662-1",
+					"name": "Trade Federation MTT",
+					"year": 2007,
+					"parts": 1326,
+					"img": "https://cdn.rebrickable.com/media/sets/7662-1/144.jpg",
+					"url": "https://rebrickable.com/sets/7662-1/trade-federation-mtt/"
+				},
+				{
+					"num": "4491-1",
+					"name": "MTT",
+					"year": 2003,
+					"parts": 99,
+					"img": "https://cdn.rebrickable.com/media/sets/4491-1/121342.jpg",
+					"url": "https://rebrickable.com/sets/4491-1/mtt/"
+				},
+				{
+					"num": "7184-1",
+					"name": "Trade Federation MTT",
+					"year": 2000,
+					"parts": 466,
+					"img": "https://cdn.rebrickable.com/media/sets/7184-1/119952.jpg",
+					"url": "https://rebrickable.com/sets/7184-1/trade-federation-mtt/"
+				}
+			]
+		},
+		"vehicles/35": {
+			"kind": "sets",
+			"count": 8,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=AAT&theme=158",
+			"items": [
+				{
+					"num": "30680-1",
+					"name": "AAT",
+					"year": 2024,
+					"parts": 75,
+					"img": "https://cdn.rebrickable.com/media/sets/30680-1/154587.jpg",
+					"url": "https://rebrickable.com/sets/30680-1/aat/"
+				},
+				{
+					"num": "75283-1",
+					"name": "Armored Assault Tank (AAT)",
+					"year": 2020,
+					"parts": 286,
+					"img": "https://cdn.rebrickable.com/media/sets/75283-1/67386.jpg",
+					"url": "https://rebrickable.com/sets/75283-1/armored-assault-tank-aat/"
+				},
+				{
+					"num": "911611-1",
+					"name": "AAT",
+					"year": 2016,
+					"parts": 37,
+					"img": "https://cdn.rebrickable.com/media/sets/911611-1/8658.jpg",
+					"url": "https://rebrickable.com/sets/911611-1/aat/"
+				},
+				{
+					"num": "75080-1",
+					"name": "AAT",
+					"year": 2015,
+					"parts": 251,
+					"img": "https://cdn.rebrickable.com/media/sets/75080-1/16919.jpg",
+					"url": "https://rebrickable.com/sets/75080-1/aat/"
+				},
+				{
+					"num": "75029-1",
+					"name": "AAT",
+					"year": 2014,
+					"parts": 95,
+					"img": "https://cdn.rebrickable.com/media/sets/75029-1/9764.jpg",
+					"url": "https://rebrickable.com/sets/75029-1/aat/"
+				},
+				{
+					"num": "30052-1",
+					"name": "AAT",
+					"year": 2011,
+					"parts": 46,
+					"img": "https://cdn.rebrickable.com/media/sets/30052-1/5802.jpg",
+					"url": "https://rebrickable.com/sets/30052-1/aat/"
+				},
+				{
+					"num": "8018-1",
+					"name": "Armored Assault Tank (AAT)",
+					"year": 2009,
+					"parts": 407,
+					"img": "https://cdn.rebrickable.com/media/sets/8018-1/72102.jpg",
+					"url": "https://rebrickable.com/sets/8018-1/armored-assault-tank-aat/"
+				},
+				{
+					"num": "7155-1",
+					"name": "Trade Federation AAT",
+					"year": 2000,
+					"parts": 158,
+					"img": "https://cdn.rebrickable.com/media/sets/7155-1/119953.jpg",
+					"url": "https://rebrickable.com/sets/7155-1/trade-federation-aat/"
+				}
+			]
+		},
+		"vehicles/36": {
+			"kind": "sets",
+			"count": 3,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=STAP&theme=158",
+			"items": [
+				{
+					"num": "75428-1",
+					"name": "Battle Droid with STAP",
+					"year": 2025,
+					"parts": 1088,
+					"img": "https://cdn.rebrickable.com/media/sets/75428-1/155880.jpg",
+					"url": "https://rebrickable.com/sets/75428-1/battle-droid-with-stap/"
+				},
+				{
+					"num": "30058-1",
+					"name": "STAP",
+					"year": 2012,
+					"parts": 24,
+					"img": "https://cdn.rebrickable.com/media/sets/30058-1/9282.jpg",
+					"url": "https://rebrickable.com/sets/30058-1/stap/"
+				},
+				{
+					"num": "30004-1",
+					"name": "Battle Droid on STAP",
+					"year": 2009,
+					"parts": 28,
+					"img": "https://cdn.rebrickable.com/media/sets/30004-1/9430.jpg",
+					"url": "https://rebrickable.com/sets/30004-1/battle-droid-on-stap/"
+				}
+			]
+		},
+		"vehicles/38": {
+			"kind": "sets",
+			"count": 2,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Gungan%20Sub&theme=158",
+			"items": [
+				{
+					"num": "9499-1",
+					"name": "Gungan Sub",
+					"year": 2012,
+					"parts": 466,
+					"img": "https://cdn.rebrickable.com/media/sets/9499-1/852.jpg",
+					"url": "https://rebrickable.com/sets/9499-1/gungan-sub/"
+				},
+				{
+					"num": "7161-1",
+					"name": "Gungan Sub",
+					"year": 1999,
+					"parts": 379,
+					"img": "https://cdn.rebrickable.com/media/sets/7161-1/16093.jpg",
+					"url": "https://rebrickable.com/sets/7161-1/gungan-sub/"
+				}
+			]
+		},
+		"vehicles/44": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Swoop&theme=158",
+			"items": [
+				{
+					"num": "75215-1",
+					"name": "Cloud-Rider Swoop Bikes",
+					"year": 2018,
+					"parts": 355,
+					"img": "https://cdn.rebrickable.com/media/sets/75215-1/10522.jpg",
+					"url": "https://rebrickable.com/sets/75215-1/cloud-rider-swoop-bikes/"
+				}
+			]
+		},
+		"vehicles/45": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Zam%20Wesell&theme=158",
+			"items": [
+				{
+					"num": "7133-1",
+					"name": "Bounty Hunter Pursuit",
+					"year": 2002,
+					"parts": 254,
+					"img": "https://cdn.rebrickable.com/media/sets/7133-1/119925.jpg",
+					"url": "https://rebrickable.com/sets/7133-1/bounty-hunter-pursuit/"
+				}
+			]
+		},
+		"vehicles/50": {
+			"kind": "sets",
+			"count": 8,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Republic%20Gunship&theme=158",
+			"items": [
+				{
+					"num": "L0002236-1",
+					"name": "Republic Gunship",
+					"year": 2026,
+					"parts": 59,
+					"img": "https://cdn.rebrickable.com/media/sets/l0002236-1/175421.jpg",
+					"url": "https://rebrickable.com/sets/L0002236-1/republic-gunship/"
+				},
+				{
+					"num": "75309-1",
+					"name": "Republic Gunship",
+					"year": 2021,
+					"parts": 3292,
+					"img": "https://cdn.rebrickable.com/media/sets/75309-1/90319.jpg",
+					"url": "https://rebrickable.com/sets/75309-1/republic-gunship/"
+				},
+				{
+					"num": "912178-1",
+					"name": "Republic Gunship",
+					"year": 2021,
+					"parts": 51,
+					"img": "https://cdn.rebrickable.com/media/sets/912178-1/134429.jpg",
+					"url": "https://rebrickable.com/sets/912178-1/republic-gunship/"
+				},
+				{
+					"num": "75076-1",
+					"name": "Republic Gunship",
+					"year": 2015,
+					"parts": 105,
+					"img": "https://cdn.rebrickable.com/media/sets/75076-1/7153.jpg",
+					"url": "https://rebrickable.com/sets/75076-1/republic-gunship/"
+				},
+				{
+					"num": "75021-1",
+					"name": "Republic Gunship",
+					"year": 2013,
+					"parts": 1176,
+					"img": "https://cdn.rebrickable.com/media/sets/75021-1/17561.jpg",
+					"url": "https://rebrickable.com/sets/75021-1/republic-gunship/"
+				},
+				{
+					"num": "20010-1",
+					"name": "Republic Gunship",
+					"year": 2009,
+					"parts": 94,
+					"img": "https://cdn.rebrickable.com/media/sets/20010-1/120117.jpg",
+					"url": "https://rebrickable.com/sets/20010-1/republic-gunship/"
+				},
+				{
+					"num": "4490-1",
+					"name": "Republic Gunship",
+					"year": 2003,
+					"parts": 102,
+					"img": "https://cdn.rebrickable.com/media/sets/4490-1/121398.jpg",
+					"url": "https://rebrickable.com/sets/4490-1/republic-gunship/"
+				},
+				{
+					"num": "7163-1",
+					"name": "Republic Gunship",
+					"year": 2002,
+					"parts": 698,
+					"img": "https://cdn.rebrickable.com/media/sets/7163-1/4023.jpg",
+					"url": "https://rebrickable.com/sets/7163-1/republic-gunship/"
+				}
+			]
+		},
+		"vehicles/53": {
+			"kind": "sets",
+			"count": 9,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=AT-TE&theme=158",
+			"items": [
+				{
+					"num": "912308-1",
+					"name": "AT-TE",
+					"year": 2023,
+					"parts": 62,
+					"img": "https://cdn.rebrickable.com/media/sets/912308-1/134448.jpg",
+					"url": "https://rebrickable.com/sets/912308-1/at-te/"
+				},
+				{
+					"num": "75337-1",
+					"name": "AT-TE Walker",
+					"year": 2022,
+					"parts": 1082,
+					"img": "https://cdn.rebrickable.com/media/sets/75337-1/103975.jpg",
+					"url": "https://rebrickable.com/sets/75337-1/at-te-walker/"
+				},
+				{
+					"num": "75157-1",
+					"name": "Captain Rex's AT-TE",
+					"year": 2016,
+					"parts": 972,
+					"img": "https://cdn.rebrickable.com/media/sets/75157-1/13280.jpg",
+					"url": "https://rebrickable.com/sets/75157-1/captain-rexs-at-te/"
+				},
+				{
+					"num": "75019-1",
+					"name": "AT-TE",
+					"year": 2013,
+					"parts": 794,
+					"img": "https://cdn.rebrickable.com/media/sets/75019-1/13634.jpg",
+					"url": "https://rebrickable.com/sets/75019-1/at-te/"
+				},
+				{
+					"num": "COMCON010-1",
+					"name": "Mini Republic Dropship & AT-TE Brickmaster SDCC 09 Exclusive",
+					"year": 2009,
+					"parts": 108,
+					"img": "https://cdn.rebrickable.com/media/sets/comcon010-1/4108.jpg",
+					"url": "https://rebrickable.com/sets/COMCON010-1/mini-republic-dropship-at-te-brickmaster-sdcc-09-exclusive/"
+				},
+				{
+					"num": "20009-1",
+					"name": "AT-TE Walker",
+					"year": 2009,
+					"parts": 94,
+					"img": "https://cdn.rebrickable.com/media/sets/20009-1/120124.jpg",
+					"url": "https://rebrickable.com/sets/20009-1/at-te-walker/"
+				},
+				{
+					"num": "7675-1",
+					"name": "AT-TE Walker",
+					"year": 2008,
+					"parts": 810,
+					"img": "https://cdn.rebrickable.com/media/sets/7675-1/124089.jpg",
+					"url": "https://rebrickable.com/sets/7675-1/at-te-walker/"
+				},
+				{
+					"num": "4495-1",
+					"name": "AT-TE - Mini",
+					"year": 2004,
+					"parts": 63,
+					"img": "https://cdn.rebrickable.com/media/sets/4495-1/121345.jpg",
+					"url": "https://rebrickable.com/sets/4495-1/at-te-mini/"
+				}
+			]
+		},
+		"vehicles/57": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Geonosian%20Starfighter&theme=158",
+			"items": [
+				{
+					"num": "7959-1",
+					"name": "Geonosian Starfighter",
+					"year": 2011,
+					"parts": 163,
+					"img": "https://cdn.rebrickable.com/media/sets/7959-1/47727.jpg",
+					"url": "https://rebrickable.com/sets/7959-1/geonosian-starfighter/"
+				}
+			]
+		},
+		"vehicles/60": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Wheel%20Bike&theme=158",
+			"items": [
+				{
+					"num": "75040-1",
+					"name": "General Grievous' Wheel Bike",
+					"year": 2014,
+					"parts": 261,
+					"img": "https://cdn.rebrickable.com/media/sets/75040-1/16982.jpg",
+					"url": "https://rebrickable.com/sets/75040-1/general-grievous-wheel-bike/"
+				}
+			]
+		},
+		"vehicles/67": {
+			"kind": "sets",
+			"count": 3,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Tri-Fighter&theme=158",
+			"items": [
+				{
+					"num": "75044-1",
+					"name": "Droid Tri-Fighter",
+					"year": 2014,
+					"parts": 262,
+					"img": "https://cdn.rebrickable.com/media/sets/75044-1/5721.jpg",
+					"url": "https://rebrickable.com/sets/75044-1/droid-tri-fighter/"
+				},
+				{
+					"num": "8086-1",
+					"name": "Droid Tri-Fighter",
+					"year": 2010,
+					"parts": 268,
+					"img": "https://cdn.rebrickable.com/media/sets/8086-1/2516.jpg",
+					"url": "https://rebrickable.com/sets/8086-1/droid-tri-fighter/"
+				},
+				{
+					"num": "7252-1",
+					"name": "Droid Tri-Fighter",
+					"year": 2005,
+					"parts": 148,
+					"img": "https://cdn.rebrickable.com/media/sets/7252-1/93698.jpg",
+					"url": "https://rebrickable.com/sets/7252-1/droid-tri-fighter/"
+				}
+			]
+		},
+		"vehicles/69": {
+			"kind": "sets",
+			"count": 1,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Wookiee%20Catamaran&theme=158",
+			"items": [
+				{
+					"num": "7260-1",
+					"name": "Wookiee Catamaran",
+					"year": 2005,
+					"parts": 380,
+					"img": "https://cdn.rebrickable.com/media/sets/7260-1/119938.jpg",
+					"url": "https://rebrickable.com/sets/7260-1/wookiee-catamaran/"
+				}
+			]
+		},
+		"vehicles/71": {
+			"kind": "sets",
+			"count": 7,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Turbo%20Tank&theme=158",
+			"items": [
+				{
+					"num": "912176-1",
+					"name": "Clone Turbo Tank",
+					"year": 2021,
+					"parts": 57,
+					"img": "https://cdn.rebrickable.com/media/sets/912176-1/134427.jpg",
+					"url": "https://rebrickable.com/sets/912176-1/clone-turbo-tank/"
+				},
+				{
+					"num": "75151-1",
+					"name": "Clone Turbo Tank",
+					"year": 2016,
+					"parts": 903,
+					"img": "https://cdn.rebrickable.com/media/sets/75151-1/8065.jpg",
+					"url": "https://rebrickable.com/sets/75151-1/clone-turbo-tank/"
+				},
+				{
+					"num": "75028-1",
+					"name": "Clone Turbo Tank",
+					"year": 2014,
+					"parts": 96,
+					"img": "https://cdn.rebrickable.com/media/sets/75028-1/1640.jpg",
+					"url": "https://rebrickable.com/sets/75028-1/clone-turbo-tank/"
+				},
+				{
+					"num": "8098-1",
+					"name": "Clone Turbo Tank",
+					"year": 2010,
+					"parts": 1145,
+					"img": "https://cdn.rebrickable.com/media/sets/8098-1/5970.jpg",
+					"url": "https://rebrickable.com/sets/8098-1/clone-turbo-tank/"
+				},
+				{
+					"num": "20006-1",
+					"name": "Clone Turbo Tank",
+					"year": 2008,
+					"parts": 64,
+					"img": "https://cdn.rebrickable.com/media/sets/20006-1/233.jpg",
+					"url": "https://rebrickable.com/sets/20006-1/clone-turbo-tank/"
+				},
+				{
+					"num": "7261-2",
+					"name": "Clone Turbo Tank (with Non-Light-Up Mace Windu)",
+					"year": 2006,
+					"parts": 819,
+					"img": "https://cdn.rebrickable.com/media/sets/7261-2/119945.jpg",
+					"url": "https://rebrickable.com/sets/7261-2/clone-turbo-tank-with-non-light-up-mace-windu/"
+				},
+				{
+					"num": "7261-1",
+					"name": "Clone Turbo Tank [Light-Up Mace Windu]",
+					"year": 2005,
+					"parts": 810,
+					"img": "https://cdn.rebrickable.com/media/sets/7261-1/119944.jpg",
+					"url": "https://rebrickable.com/sets/7261-1/clone-turbo-tank-light-up-mace-windu/"
+				}
+			]
+		},
+		"vehicles/72": {
+			"kind": "sets",
+			"count": 2,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Tank%20Droid&theme=158",
+			"items": [
+				{
+					"num": "75015-1",
+					"name": "Corporate Alliance Tank Droid",
+					"year": 2013,
+					"parts": 271,
+					"img": "https://cdn.rebrickable.com/media/sets/75015-1/7011.jpg",
+					"url": "https://rebrickable.com/sets/75015-1/corporate-alliance-tank-droid/"
+				},
+				{
+					"num": "7748-1",
+					"name": "Corporate Alliance Tank Droid",
+					"year": 2009,
+					"parts": 216,
+					"img": "https://cdn.rebrickable.com/media/sets/7748-1/124098.jpg",
+					"url": "https://rebrickable.com/sets/7748-1/corporate-alliance-tank-droid/"
+				}
+			]
+		},
+		"vehicles/73": {
+			"kind": "sets",
+			"count": 4,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=Droid%20Gunship&theme=158",
+			"items": [
+				{
+					"num": "75233-1",
+					"name": "Droid Gunship",
+					"year": 2019,
+					"parts": 389,
+					"img": "https://cdn.rebrickable.com/media/sets/75233-1/16419.jpg",
+					"url": "https://rebrickable.com/sets/75233-1/droid-gunship/"
+				},
+				{
+					"num": "911729-1",
+					"name": "Droid Gunship",
+					"year": 2017,
+					"parts": 25,
+					"img": "https://cdn.rebrickable.com/media/sets/911729-1/5366.jpg",
+					"url": "https://rebrickable.com/sets/911729-1/droid-gunship/"
+				},
+				{
+					"num": "75042-1",
+					"name": "Droid Gunship",
+					"year": 2014,
+					"parts": 439,
+					"img": "https://cdn.rebrickable.com/media/sets/75042-1/167.jpg",
+					"url": "https://rebrickable.com/sets/75042-1/droid-gunship/"
+				},
+				{
+					"num": "7678-1",
+					"name": "Droid Gunship",
+					"year": 2008,
+					"parts": 329,
+					"img": "https://cdn.rebrickable.com/media/sets/7678-1/124046.jpg",
+					"url": "https://rebrickable.com/sets/7678-1/droid-gunship/"
+				}
+			]
+		},
+		"vehicles/76": {
+			"kind": "sets",
+			"count": 2,
+			"search": "https://rebrickable.com/search/?show_printed=on&include_in=sets&q=AT-RT&theme=158",
+			"items": [
+				{
+					"num": "75444-1",
+					"name": "AT-RT Attack",
+					"year": 2026,
+					"parts": 297,
+					"img": "https://cdn.rebrickable.com/media/sets/75444-1/168529.jpg",
+					"url": "https://rebrickable.com/sets/75444-1/at-rt-attack/"
+				},
+				{
+					"num": "75002-1",
+					"name": "AT-RT",
+					"year": 2013,
+					"parts": 222,
+					"img": "https://cdn.rebrickable.com/media/sets/75002-1/6129.jpg",
+					"url": "https://rebrickable.com/sets/75002-1/at-rt/"
+				}
+			]
+		},
+		"people/1": {
+			"kind": "minifigs",
+			"count": 60,
+			"search": "https://rebrickable.com/minifigs/?search=Luke%20Skywalker",
+			"items": [
+				{
+					"num": "fig-017503",
+					"name": "Luke Skywalker, White Robe (SMART Play)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017503/170181.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017503/luke-skywalker-white-robe-smart-play/"
+				},
+				{
+					"num": "fig-017488",
+					"name": "Luke Skywalker, Dagobah Outfit (SMART Play)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017488/170135.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017488/luke-skywalker-dagobah-outfit-smart-play/"
+				},
+				{
+					"num": "fig-017470",
+					"name": "Luke Skywalker, Orange Rebel Pilot Outift (SMART Play)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017470/170039.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017470/luke-skywalker-orange-rebel-pilot-outift-smart-play/"
+				},
+				{
+					"num": "fig-017457",
+					"name": "Luke Skywalker, Black Robes (SMART Play)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017457/173593.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017457/luke-skywalker-black-robes-smart-play/"
+				},
+				{
+					"num": "fig-016923",
+					"name": "Luke Skywalker, White Robe",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016923/161701.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016923/luke-skywalker-white-robe/"
+				},
+				{
+					"num": "fig-016915",
+					"name": "Luke Skywalker, Black Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016915/161698.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016915/luke-skywalker-black-outfit/"
+				},
+				{
+					"num": "fig-016896",
+					"name": "Luke Skywalker, Stormtrooper Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016896/161704.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016896/luke-skywalker-stormtrooper-outfit/"
+				},
+				{
+					"num": "fig-015305",
+					"name": "Luke Skywalker, Dark Bluish Gray Robes, Dark Tan Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015305/144416.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015305/luke-skywalker-dark-bluish-gray-robes-dark-tan-hair/"
+				}
+			]
+		},
+		"people/2": {
+			"kind": "minifigs",
+			"count": 12,
+			"search": "https://rebrickable.com/minifigs/?search=C-3PO",
+			"items": [
+				{
+					"num": "fig-017498",
+					"name": "C-3PO (SMART Play)",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017498/170185.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017498/c-3po-smart-play/"
+				},
+				{
+					"num": "fig-015339",
+					"name": "C-3PO, Bounty Hunter, Red Eyes",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015339/145749.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015339/c-3po-bounty-hunter-red-eyes/"
+				},
+				{
+					"num": "fig-012591",
+					"name": "C-3PO, Dual Molded Leg",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012591/107325.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012591/c-3po-dual-molded-leg/"
+				},
+				{
+					"num": "fig-012570",
+					"name": "C-3PO, Arm Print",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012570/161728.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012570/c-3po-arm-print/"
+				},
+				{
+					"num": "fig-010445",
+					"name": "C-3PO, Pearl Gold Body, Pearl Light Gold Hands",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-010445/141770.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-010445/c-3po-pearl-gold-body-pearl-light-gold-hands/"
+				},
+				{
+					"num": "fig-004046",
+					"name": "C-3PO, Pearl Gold, Colorful Wires, Printed Legs, Restraining Bolt",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004046/105368.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004046/c-3po-pearl-gold-colorful-wires-printed-legs-restraining-bolt/"
+				},
+				{
+					"num": "fig-003509",
+					"name": "C-3PO, Pearl Light Gold",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003509/58548.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003509/c-3po-pearl-light-gold/"
+				},
+				{
+					"num": "fig-002689",
+					"name": "C-3PO, Pearl Gold",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-002689/150917.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-002689/c-3po-pearl-gold/"
+				}
+			]
+		},
+		"people/3": {
+			"kind": "minifigs",
+			"count": 17,
+			"search": "https://rebrickable.com/minifigs/?search=R2-D2",
+			"items": [
+				{
+					"num": "fig-017489",
+					"name": "Astromech Droid, R2-D2, Flat Silver Dome, Mud Stains",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017489/170133.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017489/astromech-droid-r2-d2-flat-silver-dome-mud-stains/"
+				},
+				{
+					"num": "fig-017471",
+					"name": "Astromech Droid, R2-D2 (SMART Play)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017471/170037.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017471/astromech-droid-r2-d2-smart-play/"
+				},
+				{
+					"num": "fig-016710",
+					"name": "Astromech Droid, R2-D2, White 30367b Dome, 30361c Body",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016710/179457.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016710/astromech-droid-r2-d2-white-30367b-dome-30361c-body/"
+				},
+				{
+					"num": "fig-015584",
+					"name": "Astromech Droid, R2-D2, Dual Sided Printed Body, Serving Tray",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015584/147777.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015584/astromech-droid-r2-d2-dual-sided-printed-body-serving-tray/"
+				},
+				{
+					"num": "fig-012571",
+					"name": "Astromech Droid, R2-D2, Dual Sided Printed Body",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012571/161770.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012571/astromech-droid-r2-d2-dual-sided-printed-body/"
+				},
+				{
+					"num": "fig-012565",
+					"name": "Astromech Droid, R2-D2, Flat Silver Dome, Mud Stains, Dual Sided Printed Body",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012565/101228.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012565/astromech-droid-r2-d2-flat-silver-dome-mud-stains-dual-sided-printed-body/"
+				},
+				{
+					"num": "fig-010443",
+					"name": "Astromech Droid, R2-D2, Flat Silver Dome, Dark Blue Print with Lavender Dots",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-010443/81894.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-010443/astromech-droid-r2-d2-flat-silver-dome-dark-blue-print-with-lavender-dots/"
+				},
+				{
+					"num": "fig-004306",
+					"name": "Astromech Droid, R2-D2, Flat Silver Dome, Mud Stains",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004306/58971.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004306/astromech-droid-r2-d2-flat-silver-dome-mud-stains/"
+				}
+			]
+		},
+		"people/4": {
+			"kind": "minifigs",
+			"count": 27,
+			"search": "https://rebrickable.com/minifigs/?search=Darth%20Vader",
+			"items": [
+				{
+					"num": "fig-017459",
+					"name": "Darth Vader (SMART Play)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017459/170031.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017459/darth-vader-smart-play/"
+				},
+				{
+					"num": "fig-016875",
+					"name": "Darth Vader, Gingerbread",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016875/161504.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016875/darth-vader-gingerbread/"
+				},
+				{
+					"num": "fig-015006",
+					"name": "Darth Vader, Light Bluish Gray Skin, Scarred Right Cheek, Eyebrows",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015006/179267.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015006/darth-vader-light-bluish-gray-skin-scarred-right-cheek-eyebrows/"
+				},
+				{
+					"num": "fig-014190",
+					"name": "Darth Vader, White Skin, 50231 Cape, Robe Hem and Stripes on Legs",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014190/127922.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014190/darth-vader-white-skin-50231-cape-robe-hem-and-stripes-on-legs/"
+				},
+				{
+					"num": "fig-013445",
+					"name": "Darth Vader, White Skin, 19888 Cape",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-013445/122068.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-013445/darth-vader-white-skin-19888-cape/"
+				},
+				{
+					"num": "fig-012927",
+					"name": "Darth Vader, Young Anakin Face",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012927/111385.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012927/darth-vader-young-anakin-face/"
+				},
+				{
+					"num": "fig-011126",
+					"name": "Darth Vader, White Skin, 50231 Cape, Robe Hem and Stripes on Legs, Plain Arms",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-011126/105377.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-011126/darth-vader-white-skin-50231-cape-robe-hem-and-stripes-on-legs-plain-arms/"
+				},
+				{
+					"num": "fig-010304",
+					"name": "Darth Vader, White Skin, 50231 Cape, Robe Hem and Stripes on Legs, Printed Arms",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-010304/94864.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-010304/darth-vader-white-skin-50231-cape-robe-hem-and-stripes-on-legs-printed-arms/"
+				}
+			]
+		},
+		"people/5": {
+			"kind": "minifigs",
+			"count": 28,
+			"search": "https://rebrickable.com/minifigs/?search=Leia",
+			"items": [
+				{
+					"num": "fig-017468",
+					"name": "Princess Leia, White Robe (SMART Play)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017468/170042.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017468/princess-leia-white-robe-smart-play/"
+				},
+				{
+					"num": "fig-016894",
+					"name": "Princess Leia Organa, Ambassador Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016894/161743.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016894/princess-leia-organa-ambassador-outfit/"
+				},
+				{
+					"num": "fig-015579",
+					"name": "Princess Leia, Slave Outfit, Long Dark Brown Hair",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015579/147772.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015579/princess-leia-slave-outfit-long-dark-brown-hair/"
+				},
+				{
+					"num": "fig-015321",
+					"name": "Princess Leia, Young",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015321/182705.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015321/princess-leia-young/"
+				},
+				{
+					"num": "fig-014203",
+					"name": "Princess Leia, White Dress",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014203/127831.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014203/princess-leia-white-dress/"
+				},
+				{
+					"num": "fig-013743",
+					"name": "Princess Leia, Endor Outfit, Helmet",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-013743/122015.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-013743/princess-leia-endor-outfit-helmet/"
+				},
+				{
+					"num": "fig-004425",
+					"name": "Princess Leia, White Robe, Yellow Skin (3626c Head)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004425/104939.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004425/princess-leia-white-robe-yellow-skin-3626c-head/"
+				},
+				{
+					"num": "fig-004422",
+					"name": "Princess Leia, White Robe, Skirt",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004422/176449.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004422/princess-leia-white-robe-skirt/"
+				}
+			]
+		},
+		"people/6": {
+			"kind": "minifigs",
+			"count": 2,
+			"search": "https://rebrickable.com/minifigs/?search=Owen%20Lars",
+			"items": [
+				{
+					"num": "fig-004049",
+					"name": "Owen Lars with Printed Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004049/105369.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004049/owen-lars-with-printed-legs/"
+				},
+				{
+					"num": "fig-003907",
+					"name": "Owen Lars",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003907/176178.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003907/owen-lars/"
+				}
+			]
+		},
+		"people/7": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Beru",
+			"items": [
+				{
+					"num": "fig-012588",
+					"name": "Aunt Beru Lars",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012588/103151.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012588/aunt-beru-lars/"
+				}
+			]
+		},
+		"people/8": {
+			"kind": "minifigs",
+			"count": 5,
+			"search": "https://rebrickable.com/minifigs/?search=R5-D4",
+			"items": [
+				{
+					"num": "fig-015729",
+					"name": "Astromech Droid, R5-D4, Dark Blue Center Panel",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015729/159948.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015729/astromech-droid-r5-d4-dark-blue-center-panel/"
+				},
+				{
+					"num": "fig-003906",
+					"name": "Astromech Droid, R5-D4, Plain Dome",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003906/95285.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003906/astromech-droid-r5-d4-plain-dome/"
+				},
+				{
+					"num": "fig-003893",
+					"name": "Astromech Droid, R5-D8 / R5-D4",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003893/64979.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003893/astromech-droid-r5-d8-r5-d4/"
+				},
+				{
+					"num": "fig-003622",
+					"name": "Astromech Droid, R5-D4, Short Stripes, 30361c Body",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003622/68518.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003622/astromech-droid-r5-d4-short-stripes-30361c-body/"
+				},
+				{
+					"num": "fig-001595",
+					"name": "Astromech Droid, R5-D4, Short Stripes, 30361a Body",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-001595/112268.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-001595/astromech-droid-r5-d4-short-stripes-30361a-body/"
+				}
+			]
+		},
+		"people/9": {
+			"kind": "minifigs",
+			"count": 2,
+			"search": "https://rebrickable.com/minifigs/?search=Biggs%20Darklighter",
+			"items": [
+				{
+					"num": "fig-004318",
+					"name": "Biggs Darklighter, Helmet with Trans-Yellow Visor",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004318/59019.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004318/biggs-darklighter-helmet-with-trans-yellow-visor/"
+				},
+				{
+					"num": "fig-003626",
+					"name": "Biggs Darklighter, Yellow Skin",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003626/58710.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003626/biggs-darklighter-yellow-skin/"
+				}
+			]
+		},
+		"people/10": {
+			"kind": "minifigs",
+			"count": 38,
+			"search": "https://rebrickable.com/minifigs/?search=Obi-Wan%20Kenobi",
+			"items": [
+				{
+					"num": "fig-017509",
+					"name": "Obi-Wan Kenobi, Old (SMART Play)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017509/170206.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017509/obi-wan-kenobi-old-smart-play/"
+				},
+				{
+					"num": "fig-016903",
+					"name": "Obi-Wan Kenobi, Dark Brown Hood, Cloak",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016903/161718.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016903/obi-wan-kenobi-dark-brown-hood-cloak/"
+				},
+				{
+					"num": "fig-016605",
+					"name": "Obi-Wan Kenobi, Tan General Robes",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016605/161010.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016605/obi-wan-kenobi-tan-general-robes/"
+				},
+				{
+					"num": "fig-015289",
+					"name": "Obi-Wan Kenobi, Old, Tan Robes, Hair, White Pupils, Gray Beard, 3626cpr0638",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015289/150918.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015289/obi-wan-kenobi-old-tan-robes-hair-white-pupils-gray-beard-3626cpr0638/"
+				},
+				{
+					"num": "fig-015285",
+					"name": "Obi-Wan Kenobi, Padawan, Plain Legs (3626b Head)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015285/144520.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015285/obi-wan-kenobi-padawan-plain-legs-3626b-head/"
+				},
+				{
+					"num": "fig-013706",
+					"name": "Obi-Wan Kenobi, Reddish Brown Robe, Hood",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-013706/122405.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-013706/obi-wan-kenobi-reddish-brown-robe-hood/"
+				},
+				{
+					"num": "fig-012925",
+					"name": "Obi-Wan Kenobi, Dark Brown Robe, Long Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012925/111387.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012925/obi-wan-kenobi-dark-brown-robe-long-hair/"
+				},
+				{
+					"num": "fig-012924",
+					"name": "Obi-Wan Kenobi, Reddish Brown Robe, Long Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012924/107027.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012924/obi-wan-kenobi-reddish-brown-robe-long-hair/"
+				}
+			]
+		},
+		"people/11": {
+			"kind": "minifigs",
+			"count": 27,
+			"search": "https://rebrickable.com/minifigs/?search=Anakin%20Skywalker",
+			"items": [
+				{
+					"num": "fig-015722",
+					"name": "Anakin Skywalker, Dark Brown Robe",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015722/152054.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015722/anakin-skywalker-dark-brown-robe/"
+				},
+				{
+					"num": "fig-014990",
+					"name": "Anakin Skywalker, Child, Dark Tan Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014990/162671.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014990/anakin-skywalker-child-dark-tan-hair/"
+				},
+				{
+					"num": "fig-010293",
+					"name": "Anakin Skywalker, Pilot Uniform, Printed Headset, No Collar",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-010293/104938.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-010293/anakin-skywalker-pilot-uniform-printed-headset-no-collar/"
+				},
+				{
+					"num": "fig-007681",
+					"name": "Anakin Skywalker, Light-up Lightsaber [Complete Assembly]",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-007681/86168.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-007681/anakin-skywalker-light-up-lightsaber-complete-assembly/"
+				},
+				{
+					"num": "fig-004491",
+					"name": "Anakin Skywalker, Transformation, Yellow Eyes, Black Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004491/59096.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004491/anakin-skywalker-transformation-yellow-eyes-black-legs/"
+				},
+				{
+					"num": "fig-004265",
+					"name": "Anakin Skywalker, Transformation, White Pupils",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004265/58939.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004265/anakin-skywalker-transformation-white-pupils/"
+				},
+				{
+					"num": "fig-004098",
+					"name": "Anakin Skywalker, Child, Dark Tan Hair, White Pupils",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004098/104611.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004098/anakin-skywalker-child-dark-tan-hair-white-pupils/"
+				},
+				{
+					"num": "fig-004082",
+					"name": "Anakin Skywalker, Black Robe, Dark Brown Legs (Clone Wars)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004082/69089.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004082/anakin-skywalker-black-robe-dark-brown-legs-clone-wars/"
+				}
+			]
+		},
+		"people/12": {
+			"kind": "minifigs",
+			"count": 4,
+			"search": "https://rebrickable.com/minifigs/?search=Tarkin",
+			"items": [
+				{
+					"num": "fig-016909",
+					"name": "Grand Moff Tarkin, Plain Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016909/161757.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016909/grand-moff-tarkin-plain-legs/"
+				},
+				{
+					"num": "fig-004233",
+					"name": "Grand Moff Wilhuff Tarkin, Dark Tan",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004233/109345.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004233/grand-moff-wilhuff-tarkin-dark-tan/"
+				},
+				{
+					"num": "fig-003545",
+					"name": "Grand Moff Wilhuff Tarkin, Dark Bluish Gray, Smooth Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003545/175754.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003545/grand-moff-wilhuff-tarkin-dark-bluish-gray-smooth-hair/"
+				},
+				{
+					"num": "fig-002518",
+					"name": "Grand Moff Wilhuff Tarkin, Dark Bluish Gray, Ruffled Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-002518/104636.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-002518/grand-moff-wilhuff-tarkin-dark-bluish-gray-ruffled-hair/"
+				}
+			]
+		},
+		"people/13": {
+			"kind": "minifigs",
+			"count": 7,
+			"search": "https://rebrickable.com/minifigs/?search=Chewbacca",
+			"items": [
+				{
+					"num": "fig-017500",
+					"name": "Chewbacca, Dark Brown (SMART Play)",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017500/170179.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017500/chewbacca-dark-brown-smart-play/"
+				},
+				{
+					"num": "fig-012154",
+					"name": "Chewbacca, Dark Brown Torso with Medium Nougat, Snow Print",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012154/96949.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012154/chewbacca-dark-brown-torso-with-medium-nougat-snow-print/"
+				},
+				{
+					"num": "fig-004330",
+					"name": "Chewbacca, Crossed Bandoliers",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004330/104965.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004330/chewbacca-crossed-bandoliers/"
+				},
+				{
+					"num": "fig-004321",
+					"name": "Chewbacca, Crossed Bandoliers and Goggles",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004321/124227.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004321/chewbacca-crossed-bandoliers-and-goggles/"
+				},
+				{
+					"num": "fig-001714",
+					"name": "Chewbacca, Dark Brown, Long Lines on Legs on Inside",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-001714/161722.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-001714/chewbacca-dark-brown-long-lines-on-legs-on-inside/"
+				},
+				{
+					"num": "fig-000997",
+					"name": "Chewbacca, Brown",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-000997/58562.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-000997/chewbacca-brown/"
+				},
+				{
+					"num": "fig-000124",
+					"name": "Chewbacca, Reddish Brown",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-000124/58504.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-000124/chewbacca-reddish-brown/"
+				}
+			]
+		},
+		"people/14": {
+			"kind": "minifigs",
+			"count": 44,
+			"search": "https://rebrickable.com/minifigs/?search=Han%20Solo",
+			"items": [
+				{
+					"num": "fig-017502",
+					"name": "Han Solo, Black Vest (SMART Play)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017502/170188.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017502/han-solo-black-vest-smart-play/"
+				},
+				{
+					"num": "fig-016893",
+					"name": "Han Solo, Stormtrooper Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016893/161710.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016893/han-solo-stormtrooper-outfit/"
+				},
+				{
+					"num": "fig-016892",
+					"name": "Han Solo, Smuggler Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016892/161707.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016892/han-solo-smuggler-outfit/"
+				},
+				{
+					"num": "fig-015308",
+					"name": "Han Solo, White Shirt, Dark Brown Legs, Dual Sided Head Open Mouth / Closed Eyes with Open Mouth, Ruffled Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015308/144413.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015308/han-solo-white-shirt-dark-brown-legs-dual-sided-head-open-mouth-closed-eyes-with-open-mouth-ruffled-hair/"
+				},
+				{
+					"num": "fig-014202",
+					"name": "Han Solo, Medal",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014202/127650.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014202/han-solo-medal/"
+				},
+				{
+					"num": "fig-012567",
+					"name": "Han Solo, Stormtrooper Disguise",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012567/101233.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012567/han-solo-stormtrooper-disguise/"
+				},
+				{
+					"num": "fig-012292",
+					"name": "Han Solo, Black Vest, Reddish Brown Legs, Black Eyes, 3626c Head",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012292/145981.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012292/han-solo-black-vest-reddish-brown-legs-black-eyes-3626c-head/"
+				},
+				{
+					"num": "fig-012291",
+					"name": "Han Solo, Stormtrooper Disguise, Black Eyes, 3626c Head",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012291/125292.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012291/han-solo-stormtrooper-disguise-black-eyes-3626c-head/"
+				}
+			]
+		},
+		"people/15": {
+			"kind": "minifigs",
+			"count": 4,
+			"search": "https://rebrickable.com/minifigs/?search=Greedo",
+			"items": [
+				{
+					"num": "fig-017507",
+					"name": "Greedo, Sand Green Skin (SMART Play)",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017507/170201.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017507/greedo-sand-green-skin-smart-play/"
+				},
+				{
+					"num": "fig-004311",
+					"name": "Greedo, Sand Green Skin, Knee Strap",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004311/156680.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004311/greedo-sand-green-skin-knee-strap/"
+				},
+				{
+					"num": "fig-004066",
+					"name": "Greedo, Sand Green Skin, No Knee Strap",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004066/176191.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004066/greedo-sand-green-skin-no-knee-strap/"
+				},
+				{
+					"num": "fig-003530",
+					"name": "Greedo, Dark Turquoise Skin",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003530/79232.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003530/greedo-dark-turquoise-skin/"
+				}
+			]
+		},
+		"people/16": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Jabba",
+			"items": [
+				{
+					"num": "fig-015573",
+					"name": "Jabba the Hutt (Big Fig), Dark Bluish Grey Stripes",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015573/147767.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015573/jabba-the-hutt-big-fig-dark-bluish-grey-stripes/"
+				},
+				{
+					"num": "fig-003929",
+					"name": "Jabba The Hutt (Big Fig)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003929/102993.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003929/jabba-the-hutt-big-fig/"
+				},
+				{
+					"num": "fig-003519",
+					"name": "Jabba the Hutt, Unprinted",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003519/72322.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003519/jabba-the-hutt-unprinted/"
+				}
+			]
+		},
+		"people/18": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Wedge%20Antilles",
+			"items": [
+				{
+					"num": "fig-004493",
+					"name": "Wedge Antilles, Printed Legs, Black Hands",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004493/176453.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004493/wedge-antilles-printed-legs-black-hands/"
+				},
+				{
+					"num": "fig-004121",
+					"name": "Wedge Antilles, Printed Legs, White Hands",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004121/58834.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004121/wedge-antilles-printed-legs-white-hands/"
+				},
+				{
+					"num": "fig-003540",
+					"name": "Wedge Antilles, Plain Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003540/69094.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003540/wedge-antilles-plain-legs/"
+				}
+			]
+		},
+		"people/19": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Porkins",
+			"items": [
+				{
+					"num": "fig-003894",
+					"name": "Jek Porkins",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003894/176175.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003894/jek-porkins/"
+				}
+			]
+		},
+		"people/20": {
+			"kind": "minifigs",
+			"count": 12,
+			"search": "https://rebrickable.com/minifigs/?search=Yoda",
+			"items": [
+				{
+					"num": "fig-017491",
+					"name": "Yoda, Olive Green Head (SMART Play)",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017491/170131.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017491/yoda-olive-green-head-smart-play/"
+				},
+				{
+					"num": "fig-014192",
+					"name": "Yoda, Olive Green Head, Dark Tan Undershirt, Thin Creases",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014192/143864.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014192/yoda-olive-green-head-dark-tan-undershirt-thin-creases/"
+				},
+				{
+					"num": "fig-014138",
+					"name": "Yoda, Light Nougat Feet",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014138/145328.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014138/yoda-light-nougat-feet/"
+				},
+				{
+					"num": "fig-013886",
+					"name": "Yoda, White Robe, Lime Head",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-013886/135831.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-013886/yoda-white-robe-lime-head/"
+				},
+				{
+					"num": "fig-010525",
+					"name": "Grogu / The Child (Baby Yoda), 25128 Body",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-010525/75011.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-010525/grogu-the-child-baby-yoda-25128-body/"
+				},
+				{
+					"num": "fig-004483",
+					"name": "Yoda, Sand Green Head with Gray Hair, Dark Orange Sash (Clone Wars)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004483/135752.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004483/yoda-sand-green-head-with-gray-hair-dark-orange-sash-clone-wars/"
+				},
+				{
+					"num": "fig-004305",
+					"name": "Yoda, Olive Green Head, Belt and Flute",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004305/58972.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004305/yoda-olive-green-head-belt-and-flute/"
+				},
+				{
+					"num": "fig-004021",
+					"name": "Yoda, Olive Green Head, Neck Bracket",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004021/71149.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004021/yoda-olive-green-head-neck-bracket/"
+				}
+			]
+		},
+		"people/21": {
+			"kind": "minifigs",
+			"count": 13,
+			"search": "https://rebrickable.com/minifigs/?search=Palpatine",
+			"items": [
+				{
+					"num": "fig-017461",
+					"name": "Emperor Palpatine (SMART Play)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017461/173589.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017461/emperor-palpatine-smart-play/"
+				},
+				{
+					"num": "fig-014309",
+					"name": "Chancellor Palpatine, Dark Red Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014309/127888.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014309/chancellor-palpatine-dark-red-outfit/"
+				},
+				{
+					"num": "fig-013742",
+					"name": "Emperor Palpatine, Tan Head, Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-013742/122021.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-013742/emperor-palpatine-tan-head-cape/"
+				},
+				{
+					"num": "fig-010430",
+					"name": "Emperor Palpatine, Yellow Skin, Black Hands",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-010430/86893.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-010430/emperor-palpatine-yellow-skin-black-hands/"
+				},
+				{
+					"num": "fig-010302",
+					"name": "Emperor Palpatine, Tan Skin, Open Hood (19888 Cape)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-010302/70230.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-010302/emperor-palpatine-tan-skin-open-hood-19888-cape/"
+				},
+				{
+					"num": "fig-004040",
+					"name": "Chancellor Palpatine, Dark Bluish Gray Outfit (Episode 3)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004040/159950.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004040/chancellor-palpatine-dark-bluish-gray-outfit-episode-3/"
+				},
+				{
+					"num": "fig-003923",
+					"name": "Chancellor Palpatine, Dark Red Outfit (Episode 3)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003923/90514.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003923/chancellor-palpatine-dark-red-outfit-episode-3/"
+				},
+				{
+					"num": "fig-003852",
+					"name": "Emperor Palpatine, Light Bluish Gray Skin, Black Hands",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003852/145313.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003852/emperor-palpatine-light-bluish-gray-skin-black-hands/"
+				}
+			]
+		},
+		"people/22": {
+			"kind": "minifigs",
+			"count": 19,
+			"search": "https://rebrickable.com/minifigs/?search=Boba%20Fett",
+			"items": [
+				{
+					"num": "fig-018183",
+					"name": "Boba Fett, Helmet, Jetpack, Cape",
+					"parts": 7,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-018183/183602.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-018183/boba-fett-helmet-jetpack-cape/"
+				},
+				{
+					"num": "fig-017977",
+					"name": "Boba Fett, Helmet, Jetpack Neckwear, Printed Arms, Nougat Head, Pauldron",
+					"parts": 7,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017977/182201.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017977/boba-fett-helmet-jetpack-neckwear-printed-arms-nougat-head-pauldron/"
+				},
+				{
+					"num": "fig-016249",
+					"name": "Boba Fett, Child, Bright Light Blue Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016249/156383.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016249/boba-fett-child-bright-light-blue-outfit/"
+				},
+				{
+					"num": "fig-014188",
+					"name": "Boba Fett, Helmet, Jetpack Neckwear, Printed Arms, Nougat Head",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014188/126617.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014188/boba-fett-helmet-jetpack-neckwear-printed-arms-nougat-head/"
+				},
+				{
+					"num": "fig-013394",
+					"name": "Boba Fett, Pearl Dark Gray Outfit",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-013394/116186.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-013394/boba-fett-pearl-dark-gray-outfit/"
+				},
+				{
+					"num": "fig-011633",
+					"name": "Boba Fett, Pearl Dark Gray Outfit, Rangefinder",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-011633/97567.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-011633/boba-fett-pearl-dark-gray-outfit-rangefinder/"
+				},
+				{
+					"num": "fig-004345",
+					"name": "Boba Fett, Helmet, Jetpack Neckwear, Dark Tan Pauldron, Printed Arms, Stern",
+					"parts": 7,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004345/112005.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004345/boba-fett-helmet-jetpack-neckwear-dark-tan-pauldron-printed-arms-stern/"
+				},
+				{
+					"num": "fig-004288",
+					"name": "Boba Fett, Child, Medium Blue Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004288/104682.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004288/boba-fett-child-medium-blue-outfit/"
+				}
+			]
+		},
+		"people/23": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=IG-88",
+			"items": [
+				{
+					"num": "fig-004244",
+					"name": "IG-88, Printed Head, Tile with Clip and 1x1 Round Plate on Back",
+					"parts": 9,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004244/69984.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004244/ig-88-printed-head-tile-with-clip-and-1x1-round-plate-on-back/"
+				},
+				{
+					"num": "fig-003946",
+					"name": "IG-88, Printed Head",
+					"parts": 7,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003946/71478.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003946/ig-88-printed-head/"
+				},
+				{
+					"num": "fig-003556",
+					"name": "IG-88, Round Plate Head",
+					"parts": 8,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003556/175762.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003556/ig-88-round-plate-head/"
+				}
+			]
+		},
+		"people/24": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Bossk",
+			"items": [
+				{
+					"num": "fig-018188",
+					"name": "Bossk",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-018188/182601.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-018188/bossk/"
+				},
+				{
+					"num": "fig-004243",
+					"name": "Bossk, Bright Light Yellow Outfit",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004243/58911.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004243/bossk-bright-light-yellow-outfit/"
+				},
+				{
+					"num": "fig-003848",
+					"name": "Bossk, Yellow Outfit",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003848/176170.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003848/bossk-yellow-outfit/"
+				}
+			]
+		},
+		"people/25": {
+			"kind": "minifigs",
+			"count": 10,
+			"search": "https://rebrickable.com/minifigs/?search=Lando",
+			"items": [
+				{
+					"num": "fig-015306",
+					"name": "Lando Calrissian, Skiff Guard Disguise, Dark Brown Helmet and Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015306/144414.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015306/lando-calrissian-skiff-guard-disguise-dark-brown-helmet-and-legs/"
+				},
+				{
+					"num": "fig-004472",
+					"name": "Lando Calrissian, Yellow and Blue Cape (3626c Head)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004472/59138.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004472/lando-calrissian-yellow-and-blue-cape-3626c-head/"
+				},
+				{
+					"num": "fig-004451",
+					"name": "Lando Calrissian, Old, Dark Azure and Black Cape",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004451/176452.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004451/lando-calrissian-old-dark-azure-and-black-cape/"
+				},
+				{
+					"num": "fig-004347",
+					"name": "Lando Calrissian, Sand Blue and Dark Orange Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004347/112004.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004347/lando-calrissian-sand-blue-and-dark-orange-cape/"
+				},
+				{
+					"num": "fig-004332",
+					"name": "Lando Calrissian, Young, Short Cape with Collar",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004332/105512.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004332/lando-calrissian-young-short-cape-with-collar/"
+				},
+				{
+					"num": "fig-004248",
+					"name": "Lando Calrissian, Sand Blue Cape, Light Bluish Gray Legs",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004248/166113.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004248/lando-calrissian-sand-blue-cape-light-bluish-gray-legs/"
+				},
+				{
+					"num": "fig-003910",
+					"name": "Lando Calrissian, Yellow and Blue Cape (3626b Head)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003910/85715.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003910/lando-calrissian-yellow-and-blue-cape-3626b-head/"
+				},
+				{
+					"num": "fig-003886",
+					"name": "Lando Calrissian, Skiff Guard Disguise, Dark Brown Helmet, Tan Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003886/111967.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003886/lando-calrissian-skiff-guard-disguise-dark-brown-helmet-tan-legs/"
+				}
+			]
+		},
+		"people/26": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Lobot",
+			"items": [
+				{
+					"num": "fig-004348",
+					"name": "Lobot, Medium Nougat Eyebrows",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004348/112006.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004348/lobot-medium-nougat-eyebrows/"
+				},
+				{
+					"num": "fig-001529",
+					"name": "Lobot, Black Eyebrows",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-001529/174936.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-001529/lobot-black-eyebrows/"
+				},
+				{
+					"num": "fig-000330",
+					"name": "Lobot, Yellow Skin",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-000330/81091.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-000330/lobot-yellow-skin/"
+				}
+			]
+		},
+		"people/27": {
+			"kind": "minifigs",
+			"count": 2,
+			"search": "https://rebrickable.com/minifigs/?search=Ackbar",
+			"items": [
+				{
+					"num": "fig-004175",
+					"name": "Admiral Ackbar, Medium Nougat Outfit",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004175/63134.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004175/admiral-ackbar-medium-nougat-outfit/"
+				},
+				{
+					"num": "fig-003713",
+					"name": "Admiral Ackbar, White Outfit",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003713/118024.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003713/admiral-ackbar-white-outfit/"
+				}
+			]
+		},
+		"people/28": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Mon%20Mothma",
+			"items": [
+				{
+					"num": "fig-003715",
+					"name": "Mon Mothma",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003715/72485.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003715/mon-mothma/"
+				}
+			]
+		},
+		"people/30": {
+			"kind": "minifigs",
+			"count": 6,
+			"search": "https://rebrickable.com/minifigs/?search=Wicket",
+			"items": [
+				{
+					"num": "fig-017481",
+					"name": "Wicket, Ewok (SMART Play)",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017481/170196.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017481/wicket-ewok-smart-play/"
+				},
+				{
+					"num": "fig-016714",
+					"name": "Wicket, Molded Ewok, Dark Orange Hood, Tan Face, Lines on Hood",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016714/182455.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016714/wicket-molded-ewok-dark-orange-hood-tan-face-lines-on-hood/"
+				},
+				{
+					"num": "fig-012953",
+					"name": "Wicket, Ewok, Printed Dark Orange Hood, Tan Face, Lines on Hood",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012953/110722.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012953/wicket-ewok-printed-dark-orange-hood-tan-face-lines-on-hood/"
+				},
+				{
+					"num": "fig-003941",
+					"name": "Wicket, Ewok, Dark Orange Hood, Tan Face",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003941/59056.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003941/wicket-ewok-dark-orange-hood-tan-face/"
+				},
+				{
+					"num": "fig-003813",
+					"name": "Wicket, Ewok, Dark Orange Hood",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003813/102997.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003813/wicket-ewok-dark-orange-hood/"
+				},
+				{
+					"num": "fig-003628",
+					"name": "Wicket, Ewok, Plain Brown",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003628/63629.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003628/wicket-ewok-plain-brown/"
+				}
+			]
+		},
+		"people/31": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Nien%20Nunb",
+			"items": [
+				{
+					"num": "fig-015309",
+					"name": "Nien Nunb",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015309/144417.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015309/nien-nunb/"
+				}
+			]
+		},
+		"people/32": {
+			"kind": "minifigs",
+			"count": 11,
+			"search": "https://rebrickable.com/minifigs/?search=Qui-Gon%20Jinn",
+			"items": [
+				{
+					"num": "fig-016019",
+					"name": "Qui-Gon Jinn, Poncho, Dark Brown Beard",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016019/153605.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016019/qui-gon-jinn-poncho-dark-brown-beard/"
+				},
+				{
+					"num": "fig-016016",
+					"name": "Qui-Gon Jinn",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016016/153924.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016016/qui-gon-jinn/"
+				},
+				{
+					"num": "fig-014988",
+					"name": "Qui-Gon Jinn, Poncho, Reddish Brown Beard",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014988/140550.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014988/qui-gon-jinn-poncho-reddish-brown-beard/"
+				},
+				{
+					"num": "fig-004262",
+					"name": "Qui-Gon Jinn, Printed Reddish Brown Legs, No Cape",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004262/58936.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004262/qui-gon-jinn-printed-reddish-brown-legs-no-cape/"
+				},
+				{
+					"num": "fig-004135",
+					"name": "Qui-Gon Jinn, Printed Reddish Brown Legs, Poncho",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004135/69037.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004135/qui-gon-jinn-printed-reddish-brown-legs-poncho/"
+				},
+				{
+					"num": "fig-004052",
+					"name": "Qui-Gon Jinn, Printed Reddish Brown Legs, Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004052/99989.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004052/qui-gon-jinn-printed-reddish-brown-legs-cape/"
+				},
+				{
+					"num": "fig-003879",
+					"name": "Qui-Gon Jinn, Plain Reddish Brown Legs (3626c Head)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003879/69043.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003879/qui-gon-jinn-plain-reddish-brown-legs-3626c-head/"
+				},
+				{
+					"num": "fig-003775",
+					"name": "Qui-Gon Jinn, Plain Reddish Brown Legs (3626b Head)",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003775/64186.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003775/qui-gon-jinn-plain-reddish-brown-legs-3626b-head/"
+				}
+			]
+		},
+		"people/33": {
+			"kind": "minifigs",
+			"count": 2,
+			"search": "https://rebrickable.com/minifigs/?search=Nute%20Gunray",
+			"items": [
+				{
+					"num": "fig-003891",
+					"name": "Nute Gunray, Dark Orange Robe",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003891/73088.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003891/nute-gunray-dark-orange-robe/"
+				},
+				{
+					"num": "fig-000078",
+					"name": "Nute Gunray, Dark Red Robe",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-000078/59876.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-000078/nute-gunray-dark-red-robe/"
+				}
+			]
+		},
+		"people/35": {
+			"kind": "minifigs",
+			"count": 8,
+			"search": "https://rebrickable.com/minifigs/?search=Padm",
+			"items": [
+				{
+					"num": "fig-015283",
+					"name": "Padme Amidala / Queen Amidala (3626b Head)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015283/147653.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015283/padme-amidala-queen-amidala-3626b-head/"
+				},
+				{
+					"num": "fig-014306",
+					"name": "Padme Amidala / Naberrie, Dark Red Senator Outfit, Bun Hair",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014306/127893.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014306/padme-amidala-naberrie-dark-red-senator-outfit-bun-hair/"
+				},
+				{
+					"num": "fig-004480",
+					"name": "Padme Amidala / Naberrie, Dark Tan Tunic, Medium Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004480/59121.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004480/padme-amidala-naberrie-dark-tan-tunic-medium-legs/"
+				},
+				{
+					"num": "fig-004002",
+					"name": "Padme Amidala / Naberrie, White Geonosis Arena Outfit",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004002/73347.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004002/padme-amidala-naberrie-white-geonosis-arena-outfit/"
+				},
+				{
+					"num": "fig-003877",
+					"name": "Padme Amidala / Queen Amidala (3626c Head)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003877/68830.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003877/padme-amidala-queen-amidala-3626c-head/"
+				},
+				{
+					"num": "fig-003874",
+					"name": "Padme Amidala / Naberrie, Dark Red Senator Outfit, Ponytail Hair (Clone Wars)",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003874/74820.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003874/padme-amidala-naberrie-dark-red-senator-outfit-ponytail-hair-clone-wars/"
+				},
+				{
+					"num": "fig-003774",
+					"name": "Padme Amidala / Naberrie, Light Bluish Gray Tunic",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003774/64187.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003774/padme-amidala-naberrie-light-bluish-gray-tunic/"
+				},
+				{
+					"num": "fig-003636",
+					"name": "Padme Amidala / Naberrie, Yellow Skin",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003636/175772.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003636/padme-amidala-naberrie-yellow-skin/"
+				}
+			]
+		},
+		"people/36": {
+			"kind": "minifigs",
+			"count": 2,
+			"search": "https://rebrickable.com/minifigs/?search=Jar%20Jar%20Binks",
+			"items": [
+				{
+					"num": "fig-003793",
+					"name": "Jar Jar Binks, Dark Tan Torso",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003793/60082.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003793/jar-jar-binks-dark-tan-torso/"
+				},
+				{
+					"num": "fig-003613",
+					"name": "Jar Jar Binks, Plain Head, Tan Torso",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003613/143865.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003613/jar-jar-binks-plain-head-tan-torso/"
+				}
+			]
+		},
+		"people/37": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Tarpals",
+			"items": [
+				{
+					"num": "fig-004102",
+					"name": "Captain Tarpals",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004102/90862.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004102/captain-tarpals/"
+				}
+			]
+		},
+		"people/40": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Watto",
+			"items": [
+				{
+					"num": "fig-004134",
+					"name": "Watto, Printed Head, Tan Hands",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004134/104612.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004134/watto-printed-head-tan-hands/"
+				},
+				{
+					"num": "fig-003767",
+					"name": "Watto, Printed Head, Dark Bluish Gray Hands",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003767/103569.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003767/watto-printed-head-dark-bluish-gray-hands/"
+				},
+				{
+					"num": "fig-001311",
+					"name": "Watto, Plain Head",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-001311/85996.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-001311/watto-plain-head/"
+				}
+			]
+		},
+		"people/41": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Sebulba",
+			"items": [
+				{
+					"num": "fig-003769",
+					"name": "Sebulba",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003769/65467.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003769/sebulba/"
+				}
+			]
+		},
+		"people/44": {
+			"kind": "minifigs",
+			"count": 9,
+			"search": "https://rebrickable.com/minifigs/?search=Darth%20Maul",
+			"items": [
+				{
+					"num": "fig-016487",
+					"name": "Darth Maul, Pearl Titanium Body",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016487/161222.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016487/darth-maul-pearl-titanium-body/"
+				},
+				{
+					"num": "fig-014987",
+					"name": "Darth Maul, Horns, Printed Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-014987/140549.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-014987/darth-maul-horns-printed-legs/"
+				},
+				{
+					"num": "fig-011632",
+					"name": "Darth Maul, Horns, Printed Mechanical Legs, Red Chest",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-011632/91002.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-011632/darth-maul-horns-printed-mechanical-legs-red-chest/"
+				},
+				{
+					"num": "fig-004137",
+					"name": "Darth Maul, Horns, Printed Legs, Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004137/58840.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004137/darth-maul-horns-printed-legs-cape/"
+				},
+				{
+					"num": "fig-003999",
+					"name": "Darth Maul, Horns, Mechanical Legs",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003999/64218.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003999/darth-maul-horns-mechanical-legs/"
+				},
+				{
+					"num": "fig-003772",
+					"name": "Darth Maul, Horns, Plain Legs",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003772/64189.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003772/darth-maul-horns-plain-legs/"
+				},
+				{
+					"num": "fig-003516",
+					"name": "Darth Maul, Black Hood and Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003516/67648.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003516/darth-maul-black-hood-and-cape/"
+				},
+				{
+					"num": "fig-001912",
+					"name": "Darth Maul, Horns, Printed Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-001912/57767.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-001912/darth-maul-horns-printed-legs/"
+				}
+			]
+		},
+		"people/45": {
+			"kind": "minifigs",
+			"count": 4,
+			"search": "https://rebrickable.com/minifigs/?search=Bib%20Fortuna",
+			"items": [
+				{
+					"num": "fig-015574",
+					"name": "Bib Fortuna, Black Suit, Blue Hands",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-015574/147760.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-015574/bib-fortuna-black-suit-blue-hands/"
+				},
+				{
+					"num": "fig-012360",
+					"name": "Bib Fortuna, Clenched Teeth, No Cape",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012360/100872.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012360/bib-fortuna-clenched-teeth-no-cape/"
+				},
+				{
+					"num": "fig-003933",
+					"name": "Bib Fortuna, Clenched Teeth, Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003933/102992.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003933/bib-fortuna-clenched-teeth-cape/"
+				},
+				{
+					"num": "fig-003510",
+					"name": "Bib Fortuna, Closed Mouth",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003510/72483.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003510/bib-fortuna-closed-mouth/"
+				}
+			]
+		},
+		"people/46": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Aayla%20Secura",
+			"items": [
+				{
+					"num": "fig-016602",
+					"name": "Aayla Secura, Dark Azure",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016602/168570.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016602/aayla-secura-dark-azure/"
+				},
+				{
+					"num": "fig-004267",
+					"name": "Aayla Secura, Dark Azure",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004267/176438.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004267/aayla-secura-dark-azure/"
+				},
+				{
+					"num": "fig-003843",
+					"name": "Aayla Secura, Medium Blue",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003843/60088.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003843/aayla-secura-medium-blue/"
+				}
+			]
+		},
+		"people/49": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Gasgano",
+			"items": [
+				{
+					"num": "fig-003638",
+					"name": "Gasgano",
+					"parts": 8,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003638/59407.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003638/gasgano/"
+				}
+			]
+		},
+		"people/51": {
+			"kind": "minifigs",
+			"count": 8,
+			"search": "https://rebrickable.com/minifigs/?search=Mace%20Windu",
+			"items": [
+				{
+					"num": "fig-012578",
+					"name": "Mace Windu, White Arm Print",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012578/101250.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012578/mace-windu-white-arm-print/"
+				},
+				{
+					"num": "fig-011631",
+					"name": "Mace Windu, Dark Tan Printed Legs, Open Mouth",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-011631/110937.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-011631/mace-windu-dark-tan-printed-legs-open-mouth/"
+				},
+				{
+					"num": "fig-007679",
+					"name": "Mace Windu, Light-up Lightsaber",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-007679/101137.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-007679/mace-windu-light-up-lightsaber/"
+				},
+				{
+					"num": "fig-004162",
+					"name": "Mace Windu, Dark Tan Printed Legs, Closed Mouth",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004162/105278.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004162/mace-windu-dark-tan-printed-legs-closed-mouth/"
+				},
+				{
+					"num": "fig-004013",
+					"name": "Mace Windu, White Legs",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004013/78664.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004013/mace-windu-white-legs/"
+				},
+				{
+					"num": "fig-003916",
+					"name": "Mace Windu, Dark Tan Plain Legs, Cape",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003916/90515.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003916/mace-windu-dark-tan-plain-legs-cape/"
+				},
+				{
+					"num": "fig-003711",
+					"name": "Mace Windu, Dark Tan Plain Legs (Clone Wars)",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003711/64972.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003711/mace-windu-dark-tan-plain-legs-clone-wars/"
+				},
+				{
+					"num": "fig-003664",
+					"name": "Mace Windu, Tan Legs, Cape",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003664/67791.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003664/mace-windu-tan-legs-cape/"
+				}
+			]
+		},
+		"people/52": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Ki-Adi-Mundi",
+			"items": [
+				{
+					"num": "fig-016592",
+					"name": "Ki-Adi-Mundi, Printed Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016592/167338.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016592/ki-adi-mundi-printed-legs/"
+				},
+				{
+					"num": "fig-004505",
+					"name": "Ki-Adi-Mundi, Printed Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004505/59200.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004505/ki-adi-mundi-printed-legs/"
+				},
+				{
+					"num": "fig-003776",
+					"name": "Ki-Adi-Mundi, Plain Legs",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003776/68656.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003776/ki-adi-mundi-plain-legs/"
+				}
+			]
+		},
+		"people/53": {
+			"kind": "minifigs",
+			"count": 2,
+			"search": "https://rebrickable.com/minifigs/?search=Kit%20Fisto",
+			"items": [
+				{
+					"num": "fig-003913",
+					"name": "Kit Fisto, Cape",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003913/66440.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003913/kit-fisto-cape/"
+				},
+				{
+					"num": "fig-003690",
+					"name": "Kit Fisto",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003690/65324.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003690/kit-fisto/"
+				}
+			]
+		},
+		"people/54": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Eeth%20Koth",
+			"items": [
+				{
+					"num": "fig-003763",
+					"name": "Eeth Koth",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003763/81877.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003763/eeth-koth/"
+				}
+			]
+		},
+		"people/56": {
+			"kind": "minifigs",
+			"count": 2,
+			"search": "https://rebrickable.com/minifigs/?search=Saesee%20Tiin",
+			"items": [
+				{
+					"num": "fig-003919",
+					"name": "Saesee Tiin, Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003919/73792.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003919/saesee-tiin-cape/"
+				},
+				{
+					"num": "fig-003787",
+					"name": "Saesee Tiin, No Cape",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003787/106093.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003787/saesee-tiin-no-cape/"
+				}
+			]
+		},
+		"people/58": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Plo%20Koon",
+			"items": [
+				{
+					"num": "fig-016445",
+					"name": "Plo Koon, Printed Legs",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016445/157457.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016445/plo-koon-printed-legs/"
+				},
+				{
+					"num": "fig-004036",
+					"name": "Plo Koon, Dark Tan Undershirt",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004036/84249.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004036/plo-koon-dark-tan-undershirt/"
+				},
+				{
+					"num": "fig-003736",
+					"name": "Plo Koon, White Undershirt",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003736/72628.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003736/plo-koon-white-undershirt/"
+				}
+			]
+		},
+		"people/63": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Poggle%20the%20Lesser",
+			"items": [
+				{
+					"num": "fig-004022",
+					"name": "Poggle the Lesser",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004022/68811.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004022/poggle-the-lesser/"
+				}
+			]
+		},
+		"people/64": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Luminara%20Unduli",
+			"items": [
+				{
+					"num": "fig-004227",
+					"name": "Luminara Unduli, Dark Brown Hat and Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004227/122152.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004227/luminara-unduli-dark-brown-hat-and-cape/"
+				},
+				{
+					"num": "fig-003707",
+					"name": "Luminara Unduli, Black Hat",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003707/61375.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003707/luminara-unduli-black-hat/"
+				},
+				{
+					"num": "fig-003649",
+					"name": "Luminara Unduli, Light-Up Lightsaber",
+					"parts": 2,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003649/141039.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003649/luminara-unduli-light-up-lightsaber/"
+				}
+			]
+		},
+		"people/65": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Barriss%20Offee",
+			"items": [
+				{
+					"num": "fig-004506",
+					"name": "Barriss Offee, Dark Blue Hood and Cape, Skirt",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004506/59142.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004506/barriss-offee-dark-blue-hood-and-cape-skirt/"
+				},
+				{
+					"num": "fig-003898",
+					"name": "Barriss Offee, Dark Blue Hood and Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003898/68584.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003898/barriss-offee-dark-blue-hood-and-cape/"
+				},
+				{
+					"num": "fig-003834",
+					"name": "Barriss Offee, Black Hood and Cape",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003834/90508.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003834/barriss-offee-black-hood-and-cape/"
+				}
+			]
+		},
+		"people/67": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=Dooku",
+			"items": [
+				{
+					"num": "fig-004023",
+					"name": "Count Dooku, White Hair",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004023/69090.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004023/count-dooku-white-hair/"
+				},
+				{
+					"num": "fig-003621",
+					"name": "Count Dooku, Yellow Skin",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003621/65193.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003621/count-dooku-yellow-skin/"
+				},
+				{
+					"num": "fig-002047",
+					"name": "Count Dooku, Light Bluish Gray Hair",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-002047/73791.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-002047/count-dooku-light-bluish-gray-hair/"
+				}
+			]
+		},
+		"people/68": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Bail%20Organa",
+			"items": [
+				{
+					"num": "fig-004419",
+					"name": "Bail Organa",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004419/104678.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004419/bail-organa/"
+				}
+			]
+		},
+		"people/69": {
+			"kind": "minifigs",
+			"count": 6,
+			"search": "https://rebrickable.com/minifigs/?search=Jango%20Fett",
+			"items": [
+				{
+					"num": "fig-017888",
+					"name": "Jango Fett, Pearl Titanium Torso with Plain Arms, Black Helmet Print on Left-hand Site",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-017888/182004.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-017888/jango-fett-pearl-titanium-torso-with-plain-arms-black-helmet-print-on-left-hand-site/"
+				},
+				{
+					"num": "fig-016670",
+					"name": "Jango Fett, Pearl Titanium Torso with Plain Arms, Black Helmet Print on Right-hand Site",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016670/162106.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016670/jango-fett-pearl-titanium-torso-with-plain-arms-black-helmet-print-on-right-hand-site/"
+				},
+				{
+					"num": "fig-016251",
+					"name": "Jango Fett, Pearl Titanium Torso with Printed Arms",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016251/156362.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016251/jango-fett-pearl-titanium-torso-with-printed-arms/"
+				},
+				{
+					"num": "fig-004289",
+					"name": "Jango Fett, Pearl Dark Gray Torso",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004289/104659.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004289/jango-fett-pearl-dark-gray-torso/"
+				},
+				{
+					"num": "fig-003979",
+					"name": "Jango Fett, Dark Bluish Gray Torso",
+					"parts": 6,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003979/145307.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003979/jango-fett-dark-bluish-gray-torso/"
+				},
+				{
+					"num": "fig-003646",
+					"name": "Jango Fett, Black Head",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003646/175773.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003646/jango-fett-black-head/"
+				}
+			]
+		},
+		"people/70": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Zam%20Wesell",
+			"items": [
+				{
+					"num": "fig-003632",
+					"name": "Zam Wesell",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003632/68582.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003632/zam-wesell/"
+				}
+			]
+		},
+		"people/72": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Lama%20Su",
+			"items": [
+				{
+					"num": "fig-016669",
+					"name": "Lama Su",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-016669/166717.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-016669/lama-su/"
+				}
+			]
+		},
+		"people/73": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Taun%20We",
+			"items": [
+				{
+					"num": "fig-012922",
+					"name": "Taun We",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012922/107028.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012922/taun-we/"
+				}
+			]
+		},
+		"people/75": {
+			"kind": "minifigs",
+			"count": 3,
+			"search": "https://rebrickable.com/minifigs/?search=R4-P17",
+			"items": [
+				{
+					"num": "fig-012921",
+					"name": "Astromech Droid, R4-P17, Light Blue Rectangles",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-012921/107029.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-012921/astromech-droid-r4-p17-light-blue-rectangles/"
+				},
+				{
+					"num": "fig-004184",
+					"name": "Astromech Droid, R4-P17, Yellow/Orange Rectangles",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004184/104694.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004184/astromech-droid-r4-p17-yelloworange-rectangles/"
+				},
+				{
+					"num": "fig-003828",
+					"name": "Astromech Droid, R4-P17, Blue Rectangles",
+					"parts": 4,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003828/58727.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003828/astromech-droid-r4-p17-blue-rectangles/"
+				}
+			]
+		},
+		"people/78": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Shaak%20Ti",
+			"items": [
+				{
+					"num": "fig-003786",
+					"name": "Shaak Ti",
+					"parts": 5,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003786/171745.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003786/shaak-ti/"
+				}
+			]
+		},
+		"people/79": {
+			"kind": "minifigs",
+			"count": 4,
+			"search": "https://rebrickable.com/minifigs/?search=Grievous",
+			"items": [
+				{
+					"num": "fig-004027",
+					"name": "General Grievous, Printed, White",
+					"parts": 8,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004027/105019.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004027/general-grievous-printed-white/"
+				},
+				{
+					"num": "fig-003855",
+					"name": "General Grievous, Printed, Tan",
+					"parts": 8,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003855/69983.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003855/general-grievous-printed-tan/"
+				},
+				{
+					"num": "fig-003669",
+					"name": "General Grievous, Plain",
+					"parts": 7,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003669/161371.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003669/general-grievous-plain/"
+				},
+				{
+					"num": "fig-003650",
+					"name": "General Grievous, Plain, Cape",
+					"parts": 8,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-003650/77446.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-003650/general-grievous-plain-cape/"
+				}
+			]
+		},
+		"people/80": {
+			"kind": "minifigs",
+			"count": 1,
+			"search": "https://rebrickable.com/minifigs/?search=Tarfful",
+			"items": [
+				{
+					"num": "fig-004042",
+					"name": "Chief Tarfful",
+					"parts": 3,
+					"img": "https://cdn.rebrickable.com/media/sets/fig-004042/58806.jpg",
+					"url": "https://rebrickable.com/minifigs/fig-004042/chief-tarfful/"
+				}
+			]
+		}
+	}
+}

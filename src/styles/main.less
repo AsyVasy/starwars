@@ -1930,3 +1930,49 @@ select {
 		white-space: nowrap;
 	}
 }
+
+/* ---------- LEGO ---------- */
+
+.lego-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 10px;
+}
+.lego-item {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 10px;
+	border: 1px solid @line;
+	border-radius: 10px;
+	color: inherit;
+	text-decoration: none;
+	background: rgba(255, 255, 255, 0.02);
+	transition: border-color 0.2s, transform 0.2s;
+	&:hover {
+		border-color: var(--accent);
+		transform: translateY(-2px);
+	}
+}
+.lego-img {
+	display: grid;
+	place-items: center;
+	height: 110px;
+	border-radius: 6px;
+	background: #fff;
+	overflow: hidden;
+	img {
+		max-width: 100%;
+		max-height: 100%;
+		object-fit: contain;
+	}
+}
+.lego-name {
+	font-size: 13.5px;
+	line-height: 1.3;
+}
+.lego-meta {
+	font-family: @mono;
+	font-size: 11.5px;
+	color: @muted;
+}
