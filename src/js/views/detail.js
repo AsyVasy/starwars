@@ -4,7 +4,6 @@ import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr, r
 import GALAXY from '../../data/galaxy.json';
 import { visual, hydrate, chip, href, card, imageOf, imageSource } from '../components';
 
-const DUEL_TYPES = ['people', 'starships', 'vehicles', 'planets', 'species'];
 
 function statBlock(db, e) {
 	const stats = STATS[e._type];
@@ -145,8 +144,8 @@ export default function detail(root, db, { type, id }) {
 				<h1 class="display">${esc(nameOf(e))}</h1>
 				<p class="lead">${esc(subtitle)}</p>
 				<div class="hero-cta">
-					${DUEL_TYPES.includes(type) ? `<a class="btn primary" href="#/duel/${type}/${e._id}">Lancer un duel</a>` : ''}
-					${type === 'planets' && GALAXY.planets[e._name] ? `<a class="btn" href="#/galaxie/${e._id}">Voir sur la carte</a>` : ''}
+					${type === 'starships' || type === 'vehicles' ? `<a class="btn primary" href="#/echelle">Comparer les tailles</a>` : ''}
+					${type === 'planets' && GALAXY.planets[e._name] ? `<a class="btn primary" href="#/galaxie/${e._id}">Voir sur la carte</a>` : ''}
 				</div>
 			</div>
 		</div>

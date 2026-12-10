@@ -8,7 +8,6 @@ import explorer from './views/explorer';
 import detail from './views/detail';
 import galaxy from './views/galaxy';
 import scale from './views/scale';
-import duel from './views/duel';
 import timeline from './views/timeline';
 
 const view = $('#view');
@@ -57,7 +56,6 @@ function match(hash) {
 	if (a === 'galaxie') return [galaxy, { a: b }];
 	if (a === 'echelle') return [scale, {}];
 	if (a === 'chronologie') return [timeline, {}];
-	if (a === 'duel') return [duel, { type: b, a: c, b: d }];
 	if (TYPES[a] && b) return [detail, { type: a, id: b }];
 	if (TYPES[a]) return [explorer, { type: a }];
 	return [notFound, {}];

@@ -13,7 +13,6 @@ Au départ, c'était un exercice de formation : afficher les personnages, planè
 - **Données brutes** : les valeurs SWAPI (climats, classes, dates de naissance…) sont affichées telles quelles, sans traduction ni arrondi. Les vaisseaux et véhicules sont représentés par une jauge de leur longueur réelle.
 - **Carte galactique** : chaque planète à sa position officielle sur la grille de la galaxie, au milieu des 5 444 systèmes répertoriés, avec le trajet de chaque film.
 - **À l'échelle** : la flotte entière comparée en échelle logarithmique ou réelle, deux engins côte à côte, et la toise de tous les personnages.
-- **Duel** : deux adversaires, statistique par statistique.
 - **Chronologie** : ordre de sortie contre ordre de l'histoire, et la grille de présence des personnages par épisode.
 - **Recherche globale** : touche `/` ou `Ctrl/Cmd + K`.
 

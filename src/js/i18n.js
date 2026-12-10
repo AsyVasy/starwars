@@ -21,7 +21,7 @@ export const birthYear = (v) => tr(v);
 const dateFr = (v) =>
 	new Date(v).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 
-// Champs numériques : servent aux fiches, aux tris, aux duels et aux records.
+// Champs numériques : servent aux fiches, aux tris et aux records.
 // `better: -1` = une valeur plus basse est meilleure (ex. classe d'hyperdrive).
 export const STATS = {
 	people: [

@@ -609,7 +609,7 @@ kbd {
 
 .modules {
 	display: grid;
-	grid-template-columns: repeat(4, 1fr);
+	grid-template-columns: repeat(3, 1fr);
 	gap: 12px;
 }
 .module {
@@ -1330,122 +1330,6 @@ select {
 	}
 }
 
-/* ---------- duel ---------- */
-
-.duel {
-	display: grid;
-	grid-template-columns: 1fr auto 1fr;
-	gap: 24px;
-	align-items: start;
-	margin-bottom: 24px;
-}
-.duel-side {
-	display: flex;
-	flex-direction: column;
-	gap: 12px;
-	select {
-		width: 100%;
-	}
-}
-.duel-card {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	text-align: center;
-	padding: 24px;
-	border: 1px solid @line;
-	border-radius: @radius;
-	background: @panel;
-	min-height: 300px;
-	justify-content: center;
-	transition: border-color 0.3s, box-shadow 0.3s;
-	h3 {
-		font-family: @display;
-		font-size: 22px;
-		margin: 14px 0 2px;
-	}
-	p {
-		margin: 0;
-	}
-	&.winner {
-		border-color: @amber;
-		box-shadow: 0 0 40px -12px @amber;
-		h3::after {
-			content: ' ★';
-			color: @amber;
-		}
-	}
-}
-.duel-vs {
-	align-self: center;
-	text-align: center;
-	span {
-		display: block;
-		font-family: @display;
-		font-weight: 900;
-		font-size: 44px;
-		color: transparent;
-		-webkit-text-stroke: 1px @cyan;
-	}
-	strong {
-		font-family: @mono;
-		font-size: 22px;
-		color: @amber;
-	}
-}
-.duel-rows {
-	display: grid;
-	gap: 6px;
-	margin-bottom: 24px;
-}
-.duel-row {
-	display: grid;
-	grid-template-columns: 130px 1fr 190px 1fr 130px;
-	gap: 12px;
-	align-items: center;
-	padding: 10px 14px;
-	border-radius: 10px;
-	background: rgba(255, 255, 255, 0.025);
-}
-.dv {
-	font-family: @mono;
-	font-size: 14px;
-	color: @muted;
-	&:last-child {
-		text-align: right;
-	}
-	&.win {
-		color: @amber;
-		font-weight: 600;
-	}
-}
-.dlabel {
-	text-align: center;
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 0.06em;
-	font-size: 14px;
-}
-.dbar {
-	display: flex;
-	height: 10px;
-	&.left {
-		justify-content: flex-end;
-	}
-	i {
-		display: block;
-		height: 100%;
-		width: var(--w);
-		border-radius: 6px;
-		background: fade(@cyan, 45%);
-		transition: width 0.7s @ease;
-	}
-	&.win i {
-		background: @amber;
-		box-shadow: 0 0 12px @amber;
-	}
-}
-
 /* ---------- chronologie ---------- */
 
 .tl {
@@ -1734,12 +1618,6 @@ select {
 	.records {
 		grid-template-columns: repeat(2, 1fr);
 	}
-	.modules {
-		grid-template-columns: repeat(2, 1fr);
-	}
-	.duel-row {
-		grid-template-columns: 100px 1fr 140px 1fr 100px;
-	}
 }
 
 @media (max-width: 860px) {
@@ -1813,35 +1691,6 @@ select {
 		.bar-track {
 			grid-column: 1 / -1;
 			grid-row: 2;
-		}
-	}
-	.duel {
-		grid-template-columns: 1fr 1fr;
-		gap: 10px;
-		.duel-vs {
-			grid-column: 1 / -1;
-			grid-row: 1;
-			span {
-				font-size: 28px;
-			}
-		}
-	}
-	.duel-card {
-		min-height: 220px;
-		padding: 14px;
-		canvas {
-			width: 120px !important;
-			height: 120px !important;
-		}
-	}
-	.duel-row {
-		grid-template-columns: 1fr 1fr;
-		.dlabel {
-			grid-column: 1 / -1;
-			grid-row: 1;
-		}
-		.dbar {
-			display: none;
 		}
 	}
 	.info div {
@@ -1941,11 +1790,6 @@ select {
 .detail-hero.wide-visual .detail-visual .gauge {
 	width: 100%;
 }
-.duel-card .gauge {
-	width: 100%;
-	max-width: 320px;
-}
-
 /* ---------- photos Wookieepedia ---------- */
 
 .photo {
@@ -2040,14 +1884,6 @@ select {
 			color: var(--accent);
 		}
 	}
-}
-.duel-visual .photo {
-	width: 220px;
-	height: 220px;
-	border-radius: @radius;
-	border: 1px solid @line;
-	background: #000;
-	margin: 0 auto;
 }
 @media (max-width: 860px) {
 	.detail-hero:not(.wide-visual) .detail-visual.has-photo {
