@@ -9,6 +9,7 @@ Au départ, c'était un exercice de formation : afficher les personnages, planè
 - **Archives** : 82 personnages, 60 planètes, 36 vaisseaux, 39 véhicules, 37 espèces et 6 films, avec filtres, tris et recherche.
 - **Fiches détaillées** : chaque statistique est située par rapport au reste des archives, et chaque lien de l'API (planète natale, pilotes, films…) devient une pastille cliquable.
 - **Planètes en 3D** : rendues à partir de leur climat, de leur terrain et de leur pourcentage d'eau. La forme des continents et les nuages sont générés : c'est une illustration, pas une carte réelle de la planète.
+- **Images** : les personnages, espèces, vaisseaux et véhicules sont illustrés par l'image principale de leur page [Wookieepedia](https://starwars.fandom.com), affichée depuis sa source avec un lien de crédit. La correspondance est générée par `node scripts/build-images.js`.
 - **Données brutes** : les valeurs SWAPI (climats, classes, dates de naissance…) sont affichées telles quelles, sans traduction ni arrondi. Les vaisseaux et véhicules sont représentés par une jauge de leur longueur réelle.
 - **Carte galactique** : chaque planète à sa position officielle sur la grille de la galaxie, au milieu des 5 444 systèmes répertoriés, avec le trajet de chaque film.
 - **À l'échelle** : la flotte entière comparée en échelle logarithmique ou réelle, deux engins côte à côte, et la toise de tous les personnages.

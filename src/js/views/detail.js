@@ -2,7 +2,7 @@ import { esc, fmt, percentile, num } from '../util';
 import { resolve, get, keyOf } from '../data';
 import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr, regionFr, unknown } from '../i18n';
 import GALAXY from '../../data/galaxy.json';
-import { visual, hydrate, chip, href, card } from '../components';
+import { visual, hydrate, chip, href, card, imageOf, imageSource } from '../components';
 
 const DUEL_TYPES = ['people', 'starships', 'vehicles', 'planets', 'species'];
 
@@ -136,7 +136,10 @@ export default function detail(root, db, { type, id }) {
 	<section class="page detail t-${type}">
 		<nav class="crumbs"><a href="#/explorer/${type}">${TYPES[type].label}</a><span>›</span><span>${esc(nameOf(e))}</span></nav>
 		<div class="detail-hero ${type === 'starships' || type === 'vehicles' ? 'wide-visual' : ''}">
-			<div class="detail-visual">${visual(e, big, { spin: true })}</div>
+			<figure class="detail-visual${imageOf(e) ? ' has-photo' : ''}">
+				${visual(e, big, { spin: true })}
+				${imageOf(e) ? `<figcaption class="photo-credit">Image : <a href="${imageSource(e)}" target="_blank" rel="noopener">Wookieepedia ↗</a></figcaption>` : ''}
+			</figure>
 			<div class="detail-head">
 				<span class="kicker">${TYPES[type].glyph} ${TYPES[type].single} · n° ${e._id}</span>
 				<h1 class="display">${esc(nameOf(e))}</h1>

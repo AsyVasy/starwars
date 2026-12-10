@@ -3,11 +3,27 @@ import { esc, $$ } from './util';
 import { TYPES, nameOf } from './i18n';
 import { monogram, gauge, filmGlyph } from './glyphs';
 import { drawPlanet, lazyPlanet, planetColor } from './planet';
+import IMAGES from '../data/images.json';
+
+/** Image Wookieepedia d'une entité, si elle existe. */
+export const imageOf = (e) => IMAGES.images[e._key] || null;
+export const imageSource = (e) => {
+	const im = imageOf(e);
+	return im ? `https://starwars.fandom.com/wiki/${encodeURIComponent(im.page.replace(/ /g, '_'))}` : null;
+};
+
+// Photo affichée depuis Wookieepedia ; si elle ne charge pas, on retombe sur le visuel neutre.
+function photo(e, fallback) {
+	const im = imageOf(e);
+	const kind = e._type === 'people' || e._type === 'species' ? 'portrait' : 'craft';
+	return `<span class="photo ${kind}"><img src="${esc(im.src)}" alt="${esc(nameOf(e))}" loading="lazy" decoding="async" referrerpolicy="origin" onerror="this.parentNode.classList.add('broken')"><span class="photo-fallback">${fallback}</span></span>`;
+}
 
 export const href = (e) => `#/${e._type}/${e._id}`;
 
 /** Visuel d'une entité. Les planètes sont des canvas dessinés ensuite par `hydrate`. */
-export function visual(e, size = 96, { spin = false, eager = false } = {}) {
+export function visual(e, size = 96, { spin = false, eager = false, plain = false } = {}) {
+	if (!plain && e._type !== 'planets' && e._type !== 'films' && imageOf(e)) return photo(e, visual(e, size, { plain: true }));
 	switch (e._type) {
 		case 'planets':
 			return `<canvas class="planet-cv" data-key="${e._key}" data-size="${size}" ${spin ? 'data-spin' : ''} ${eager ? 'data-eager' : ''} style="width:${size}px;height:${size}px" role="img" aria-label="${esc(nameOf(e))}"></canvas>`;
@@ -49,7 +65,7 @@ export function chip(e) {
 /** Carte d'entité pour les grilles. */
 export function card(e, extra = '') {
 	return `<a class="card t-${e._type}" href="${href(e)}" data-key="${e._key}">
-		<div class="card-visual">${visual(e, e._type === 'starships' || e._type === 'vehicles' ? 64 : 88)}</div>
+		<div class="card-visual${imageOf(e) ? ' has-photo' : ''}">${visual(e, e._type === 'starships' || e._type === 'vehicles' ? 64 : 88)}</div>
 		<div class="card-body">
 			<span class="card-type">${TYPES[e._type].single}</span>
 			<strong class="card-name">${esc(nameOf(e))}</strong>

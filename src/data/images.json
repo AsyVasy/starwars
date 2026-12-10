@@ -1,0 +1,781 @@
+{
+	"source": "Wookieepedia (starwars.fandom.com), CC BY-SA ; images © Lucasfilm",
+	"images": {
+		"people/1": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/3/3d/LukeSkywalker.png/revision/latest/scale-to-width-down/450?cb=20241221010122",
+			"page": "Luke Skywalker"
+		},
+		"people/2": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a2/C-3PO-TROSTGG.png/revision/latest/scale-to-width-down/450?cb=20230706042830",
+			"page": "C-3PO"
+		},
+		"people/3": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/95/R2-D2-TROSOCE.png/revision/latest/scale-to-width-down/396?cb=20240104043013",
+			"page": "R2-D2"
+		},
+		"people/4": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/0/0a/Battlefront_Vader.jpg/revision/latest/scale-to-width-down/600?cb=20181211045721",
+			"page": "Anakin Skywalker"
+		},
+		"people/5": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f1/Leia_Organa_TROS.png/revision/latest/scale-to-width-down/450?cb=20200102034101",
+			"page": "Leia Skywalker Organa Solo"
+		},
+		"people/6": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/eb/OwenCardTrader.png/revision/latest/scale-to-width-down/450?cb=20241208055940",
+			"page": "Owen Lars"
+		},
+		"people/7": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/cc/BeruCardTrader.png/revision/latest/scale-to-width-down/450?cb=20241224004045",
+			"page": "Beru Whitesun Lars"
+		},
+		"people/8": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/3/3f/R5D4-AG.png/revision/latest/scale-to-width-down/353?cb=20260117204314",
+			"page": "R5-D4"
+		},
+		"people/9": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/0/00/BiggsHS-ANH.png/revision/latest/scale-to-width-down/450?cb=20130305010406",
+			"page": "Biggs Darklighter"
+		},
+		"people/10": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/4e/ObiWanHS-SWE.jpg/revision/latest/scale-to-width-down/450?cb=20111115052816",
+			"page": "Obi-Wan Kenobi"
+		},
+		"people/11": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6f/Anakin_Skywalker_RotS.png/revision/latest/scale-to-width-down/480?cb=20130621175844",
+			"page": "Anakin Skywalker"
+		},
+		"people/12": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c1/Tarkininfobox.jpg/revision/latest/scale-to-width-down/450?cb=20100620213033",
+			"page": "Wilhuff Tarkin"
+		},
+		"people/13": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/25/Chewbacca-SWBC5cvr.png/revision/latest/scale-to-width-down/450?cb=20260426033709",
+			"page": "Chewbacca"
+		},
+		"people/14": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/e2/TFAHanSolo.png/revision/latest/scale-to-width-down/450?cb=20160208055002",
+			"page": "Han Solo"
+		},
+		"people/15": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f9/Greedo-SWBC32.png/revision/latest/scale-to-width-down/450?cb=20231230042137",
+			"page": "Greedo"
+		},
+		"people/16": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/fe/Jabba_MMSWCA.png/revision/latest/scale-to-width-down/492?cb=20231031040818",
+			"page": "Jabba Desilijic Tiure"
+		},
+		"people/18": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b2/WedgeAntilles-Masterwork2020.png/revision/latest/scale-to-width-down/471?cb=20241228034128",
+			"page": "Wedge Antilles"
+		},
+		"people/19": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/eb/JekPorkins-DB.png/revision/latest/scale-to-width-down/451?cb=20150920215118",
+			"page": "Jek Tono Porkins"
+		},
+		"people/20": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d6/Yoda_SWSB.png/revision/latest/scale-to-width-down/500?cb=20150206140125",
+			"page": "Yoda"
+		},
+		"people/21": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/e2/Palpatine-CEUEEd.png/revision/latest/scale-to-width-down/500?cb=20250105171652",
+			"page": "Darth Sidious"
+		},
+		"people/22": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/62/BobaFettHS-SWI213.png/revision/latest/scale-to-width-down/473?cb=20250317160100",
+			"page": "Boba Fett"
+		},
+		"people/23": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/fe/IG-88B-TESB40.png/revision/latest/scale-to-width-down/450?cb=20211224193425",
+			"page": "IG-88B"
+		},
+		"people/24": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/1d/Bossk.png/revision/latest/scale-to-width-down/540?cb=20130219044712",
+			"page": "Bossk'wassak'Cradossk"
+		},
+		"people/25": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/29/LandoCalrissian-TROSOCE.png/revision/latest/scale-to-width-down/450?cb=20200101050952",
+			"page": "Landonis Balthazar Calrissian"
+		},
+		"people/26": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/72/Lobot-SWE.png/revision/latest/scale-to-width-down/513?cb=20211214014446",
+			"page": "Lobot"
+		},
+		"people/27": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/29/Admiral_Ackbar_RH.png/revision/latest/scale-to-width-down/452?cb=20221224032123",
+			"page": "Gial Ackbar"
+		},
+		"people/28": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/22/Mon_Mothma_Ahsoka_poster.png/revision/latest/scale-to-width-down/450?cb=20230904071259",
+			"page": "Mon Mothma"
+		},
+		"people/29": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/de/Arvel-crynyd.jpg/revision/latest/scale-to-width-down/600?cb=20120113223349",
+			"page": "Arvel Crynyd"
+		},
+		"people/30": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/aa/Wicket-2024Base.png/revision/latest/scale-to-width-down/450?cb=20251026210916",
+			"page": "Wicket Wystri Warrick"
+		},
+		"people/31": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/ec/NienNunbHeadshot-SWBC62-alpha.png/revision/latest/scale-to-width-down/523?cb=20240218060701",
+			"page": "Nien Nunb"
+		},
+		"people/32": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f6/Qui-Gon_Jinn_Headshot_TPM.jpg/revision/latest/scale-to-width-down/439?cb=20180430174809",
+			"page": "Qui-Gon Jinn"
+		},
+		"people/33": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/ed/NuteGunray-ALTA.png/revision/latest/scale-to-width-down/427?cb=20251107045823",
+			"page": "Nute Gunray"
+		},
+		"people/34": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/51/ValorumPortrait-SWE.png/revision/latest/scale-to-width-down/450?cb=20220910225030",
+			"page": "Finis Valorum"
+		},
+		"people/35": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b2/Padmegreenscrshot.jpg/revision/latest/scale-to-width-down/412?cb=20100423143631",
+			"page": "Padmé Amidala Naberrie"
+		},
+		"people/36": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/ed/Binks22BBY.png/revision/latest/scale-to-width-down/480?cb=20241220222900",
+			"page": "Jar Jar Binks"
+		},
+		"people/37": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c8/Tarpals-FFp47.png/revision/latest/scale-to-width-down/565?cb=20251027033148",
+			"page": "Roos Tarpals"
+		},
+		"people/38": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/63/BossNass-SWCT.png/revision/latest/scale-to-width-down/459?cb=20251026010551",
+			"page": "Rugor Nass"
+		},
+		"people/39": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/e0/RicOlie-2024SWHyperspace.png/revision/latest/scale-to-width-down/450?cb=20251121055104",
+			"page": "Ric Olié"
+		},
+		"people/40": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/eb/WattoHS.jpg/revision/latest/scale-to-width-down/457?cb=20081222024729",
+			"page": "Watto"
+		},
+		"people/41": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a6/Sebulba-StarWarsGalacticRacer.png/revision/latest/scale-to-width-down/600?cb=20261127172244",
+			"page": "Sebulba"
+		},
+		"people/42": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a3/MoffPanaka-FFp34.png/revision/latest/scale-to-width-down/420?cb=20220815001633",
+			"page": "Quarsh Panaka"
+		},
+		"people/43": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6c/ShmiSkywalkerLars-Databank.jpg/revision/latest/scale-to-width-down/438?cb=20171114023541",
+			"page": "Shmi Skywalker Lars"
+		},
+		"people/44": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/89/MaulHS_SWI185.png/revision/latest/scale-to-width-down/450?cb=20181108061212",
+			"page": "Maul"
+		},
+		"people/45": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/12/BibFortuna-CEUEEd.png/revision/latest/scale-to-width-down/450?cb=20250527014854",
+			"page": "Bib Fortuna"
+		},
+		"people/46": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/59/AaylaSecura-SWYBYNE.png/revision/latest/scale-to-width-down/400?cb=20240313002805",
+			"page": "Aayla Secura"
+		},
+		"people/47": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a5/RattsHS-SWE.png/revision/latest?cb=20220910224708",
+			"page": "Ratts Tyerell"
+		},
+		"people/48": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/73/Dud_Bolt_Podracer_Cockpit.png/revision/latest/scale-to-width-down/600?cb=20141214155313",
+			"page": "Dud Bolt"
+		},
+		"people/49": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a4/GasganoHS-SWE.png/revision/latest/scale-to-width-down/453?cb=20211212055452",
+			"page": "Gasgano"
+		},
+		"people/50": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/77/BenQuadinaros-CGSWG.png/revision/latest/scale-to-width-down/480?cb=20241124183127",
+			"page": "Ben Quadinaros"
+		},
+		"people/51": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/27/MaceWindu_-WoSW.png/revision/latest/scale-to-width-down/473?cb=20220914013358",
+			"page": "Mace Windu"
+		},
+		"people/52": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6d/KiAdiMundi-SWCT.png/revision/latest/scale-to-width-down/517?cb=20251125061737",
+			"page": "Ki-Adi-Mundi"
+		},
+		"people/53": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/25/KitFisto-USWNE.png/revision/latest/scale-to-width-down/460?cb=20241201061011",
+			"page": "Kit Fisto"
+		},
+		"people/54": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/57/EethKoth-TheJediCouncil.png/revision/latest/scale-to-width-down/517?cb=20260105023333",
+			"page": "Eeth Koth"
+		},
+		"people/55": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f2/AdiGallia2-SWE.png/revision/latest/scale-to-width-down/521?cb=20240922163922",
+			"page": "Adi Gallia"
+		},
+		"people/56": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a3/SaeseeTiin-SWCT.png/revision/latest/scale-to-width-down/450?cb=20251129194602",
+			"page": "Saesee Tiin"
+		},
+		"people/57": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b2/YaraelPoof-SWCT.png/revision/latest/scale-to-width-down/451?cb=20251107071536",
+			"page": "Yarael Poof"
+		},
+		"people/58": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/bf/PloKoonCardTrader.png/revision/latest?cb=20251218183946",
+			"page": "Plo Koon"
+		},
+		"people/59": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/3/37/Mas_Amedda_SWCT.png/revision/latest/scale-to-width-down/532?cb=20240803045307",
+			"page": "Mas Amedda"
+		},
+		"people/60": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/26/CaptainTypho-2024ToppsSWHyperspace.png/revision/latest/scale-to-width-down/450?cb=20251027042728",
+			"page": "Gregar Typho"
+		},
+		"people/61": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/e5/Corde-SWCT.png/revision/latest/scale-to-width-down/543?cb=20251107042546",
+			"page": "Cordé"
+		},
+		"people/62": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/3/36/ClieggLarsHS-SWE.jpg/revision/latest?cb=20180513065414",
+			"page": "Cliegg Lars"
+		},
+		"people/63": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/93/Poggle_the_lesser_-_sw_card_trader.png/revision/latest/scale-to-width-down/450?cb=20241210145245",
+			"page": "Poggle the Lesser"
+		},
+		"people/64": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/91/LuminaraUnduli-Encyclopedia.png/revision/latest/scale-to-width-down/600?cb=20180206232118",
+			"page": "Luminara Unduli"
+		},
+		"people/65": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/43/BarrissOffee-Heroes2024.png/revision/latest?cb=20251117042741",
+			"page": "Barriss Offee"
+		},
+		"people/66": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/93/Dorme-CGSWG.png/revision/latest/scale-to-width-down/500?cb=20250106045359",
+			"page": "Dormé"
+		},
+		"people/67": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/5f/Dooku-SWBC61.png/revision/latest/scale-to-width-down/450?cb=20241118020049",
+			"page": "Dooku"
+		},
+		"people/68": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b0/Bailrogueone.jpg/revision/latest/scale-to-width-down/435?cb=20241219201015",
+			"page": "Bail Prestor Organa"
+		},
+		"people/69": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/ad/JangoFett-SWBC20.png/revision/latest/scale-to-width-down/450?cb=20231230051139",
+			"page": "Jango Fett"
+		},
+		"people/70": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/9a/ZamWesell-FF.png/revision/latest/scale-to-width-down/450?cb=20240218200905",
+			"page": "Zam Wesell"
+		},
+		"people/71": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/1c/DexterHS-SWE.png/revision/latest/scale-to-width-down/450?cb=20241126014343",
+			"page": "Dexter Jettster"
+		},
+		"people/72": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/73/Lama_Su.jpg/revision/latest/scale-to-width-down/381?cb=20080117165735",
+			"page": "Lama Su"
+		},
+		"people/73": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/9c/TaunWe.jpg/revision/latest/scale-to-width-down/378?cb=20080117164920",
+			"page": "Taun We"
+		},
+		"people/74": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/17/JocastaNu-Db.png/revision/latest/scale-to-width-down/481?cb=20230812014243",
+			"page": "Jocasta Nu"
+		},
+		"people/75": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/52/R4-P17_USWNE.png/revision/latest/scale-to-width-down/449?cb=20250321133504",
+			"page": "R4-P17"
+		},
+		"people/76": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a5/Wat_Tambor.png/revision/latest/scale-to-width-down/450?cb=20241219050852",
+			"page": "Wat Tambor"
+		},
+		"people/77": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/63/SanHill-BaseSeries5.png/revision/latest/scale-to-width-down/418?cb=20251107064755",
+			"page": "San Hill"
+		},
+		"people/78": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/84/Shaak_Ti_Card_Trader.png/revision/latest/scale-to-width-down/412?cb=20251109005332",
+			"page": "Shaak Ti"
+		},
+		"people/79": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/45/GrievousStand-SWHC821.png/revision/latest/scale-to-width-down/450?cb=20241118020627",
+			"page": "Grievous"
+		},
+		"people/80": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/81/Tarfful-WiaW2015.png/revision/latest/scale-to-width-down/467?cb=20231204020927",
+			"page": "Tarfful"
+		},
+		"people/81": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/80/Raymus_card_trader.png/revision/latest/scale-to-width-down/474?cb=20251107052511",
+			"page": "Raymus Antilles"
+		},
+		"people/82": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b7/SlyMooreStare-OP.png/revision/latest/scale-to-width-down/476?cb=20211214041804",
+			"page": "Sly Moore"
+		},
+		"people/83": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/16/TionMedon-SWI90.png/revision/latest/scale-to-width-down/473?cb=20230915013119",
+			"page": "Tion Medon"
+		},
+		"starships/2": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/66/CR90corvette-BTMF18.png/revision/latest/scale-to-width-down/600?cb=20240908033909",
+			"page": "CR90 corvette"
+		},
+		"starships/3": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f9/ExecutorEscort-BTMF27.png/revision/latest/scale-to-width-down/600?cb=20240908214123",
+			"page": "Star Destroyer"
+		},
+		"starships/5": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/1f/SentinelClassLandingCraft-CGSWG.png/revision/latest/scale-to-width-down/501?cb=20241226012032",
+			"page": "Sentinel-class landing craft"
+		},
+		"starships/9": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/70/DSI-HDapproach.png/revision/latest/scale-to-width-down/600?cb=20130221005853",
+			"page": "Death Star"
+		},
+		"starships/10": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/52/Millennium_Falcon_Fathead_TROS.png/revision/latest/scale-to-width-down/600?cb=20221029015218",
+			"page": "Millennium Falcon"
+		},
+		"starships/11": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/9f/YWing-JtRSaV.png/revision/latest/scale-to-width-down/600?cb=20251225190608",
+			"page": "BTL Y-wing starfighter"
+		},
+		"starships/12": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/77/Xwing-SWB.png/revision/latest/scale-to-width-down/600?cb=20260201070752",
+			"page": "T-65B X-wing starfighter"
+		},
+		"starships/13": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/e4/TIEAdvancedx1-MF78.png/revision/latest/scale-to-width-down/600?cb=20260312035020",
+			"page": "TIE Advanced x1"
+		},
+		"starships/15": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/3/30/Executor_BF2.png/revision/latest/scale-to-width-down/600?cb=20230405071103",
+			"page": "Executor"
+		},
+		"starships/17": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/44/RebelTransport-CGSWG.png/revision/latest/scale-to-width-down/600?cb=20250407140245",
+			"page": "GR-75 medium transport"
+		},
+		"starships/21": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/21/BobaFettsStarship-CGSWG.png/revision/latest/scale-to-width-down/486?cb=20241226014039",
+			"page": "Slave I"
+		},
+		"starships/22": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6d/LambdaShuttle-Fathead.png/revision/latest/scale-to-width-down/484?cb=20230802043430",
+			"page": "Lambda-class T-4a shuttle"
+		},
+		"starships/23": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/77/EF76NebulonBEscortFrigate-CGSWG.png/revision/latest/scale-to-width-down/600?cb=20241213054232",
+			"page": "EF76 Nebulon-B escort frigate"
+		},
+		"starships/27": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/42/HomeOne-Chron.png/revision/latest/scale-to-width-down/600?cb=20240908183802",
+			"page": "MC80A Home One Type Heavy Star Cruiser/Legends"
+		},
+		"starships/28": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/8d/A-wing_DICE.png/revision/latest/scale-to-width-down/600?cb=20161021230115",
+			"page": "RZ-1 A-wing interceptor"
+		},
+		"starships/29": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/85/BwingStarfighter-CGSWG.png/revision/latest/scale-to-width-down/443?cb=20250210071035",
+			"page": "A/SF-01 B-wing starfighter"
+		},
+		"starships/31": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/5f/Republic_Cruiser.png/revision/latest/scale-to-width-down/600?cb=20230311200333",
+			"page": "Consular-class light cruiser"
+		},
+		"starships/32": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/0/0a/Lucrehulk-Battlefront-2-Render.png/revision/latest/scale-to-width-down/600?cb=20221114195931",
+			"page": "Lucrehulk-class battleship"
+		},
+		"starships/39": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d3/N-1_BF2.png/revision/latest/scale-to-width-down/600?cb=20170825000654",
+			"page": "N-1 starfighter"
+		},
+		"starships/40": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/9/9a/Naboo_Royal_Starship_SWE.png/revision/latest/scale-to-width-down/600?cb=20260223073019",
+			"page": "Naboo Royal Starship"
+		},
+		"starships/41": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/1c/Scimitar-USC.png/revision/latest/scale-to-width-down/600?cb=20190604143506",
+			"page": "Scimitar"
+		},
+		"starships/43": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6e/JtypeDiplomaticBarge-MF55.png/revision/latest/scale-to-width-down/600?cb=20260307201047",
+			"page": "J-type diplomatic barge"
+		},
+		"starships/47": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/68/BotajefFreighterLiner-MF50.png/revision/latest/scale-to-width-down/600?cb=20260224013312",
+			"page": "AA-9 Freighter-Liner"
+		},
+		"starships/48": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c1/OWKDelta7Starfighter-Platinum2022.png/revision/latest/scale-to-width-down/600?cb=20241019013821",
+			"page": "Delta-7 Aethersprite-class light interceptor"
+		},
+		"starships/49": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/87/H-Type_Nubian_yacht_USW.png/revision/latest/scale-to-width-down/600?cb=20241019020944",
+			"page": "H-type Nubian yacht"
+		},
+		"starships/52": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/70/Acclamator-TCWIV.png/revision/latest/scale-to-width-down/600?cb=20241129023841",
+			"page": "Acclamator-class transgalactic military assault ship"
+		},
+		"starships/58": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/10/CountDookusSolarSailer-WotF.png/revision/latest/scale-to-width-down/600?cb=20200518063614",
+			"page": "Solar sailer"
+		},
+		"starships/59": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f1/Invincible-TCWs2BR3.png/revision/latest/scale-to-width-down/600?cb=20250404002141",
+			"page": "Providence-class Dreadnought"
+		},
+		"starships/61": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/0/01/Theta-classT2-cShuttle-2024ToppsSWHyperspace.png/revision/latest/scale-to-width-down/600?cb=20251027035959",
+			"page": "Theta-class T-2c shuttle"
+		},
+		"starships/63": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c8/Imperialattackcruisers.png/revision/latest/scale-to-width-down/600?cb=20140317112248",
+			"page": "Venator-class Star Destroyer"
+		},
+		"starships/64": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a6/JtypeStarSkiff-MF95.png/revision/latest/scale-to-width-down/372?cb=20260312224806",
+			"page": "J-type Naboo star skiff"
+		},
+		"starships/65": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/0/04/Eta-2JediInterceptor-USC.png/revision/latest/scale-to-width-down/600?cb=20231105182911",
+			"page": "Eta-2 Actis-class light interceptor"
+		},
+		"starships/66": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/ba/ARC170starfighter.jpg/revision/latest/scale-to-width-down/600?cb=20111112062600",
+			"page": "Aggressive ReConnaissance-170 starfighter"
+		},
+		"starships/68": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a7/CISMunificent-TCW.png/revision/latest/scale-to-width-down/600?cb=20231010233644",
+			"page": "Munificent-class star frigate"
+		},
+		"starships/74": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/8c/SoullessOne-TCWIV.png/revision/latest/scale-to-width-down/600?cb=20221105045811",
+			"page": "Belbullab-22 heavy starfighter"
+		},
+		"starships/75": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a9/V-wing_BF2.png/revision/latest/scale-to-width-down/600?cb=20170825000555",
+			"page": "Alpha-3 Nimbus-class V-wing starfighter"
+		},
+		"vehicles/4": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/4a/Sandcrawler-Platinum2025.png/revision/latest/scale-to-width-down/600?cb=20251228052305",
+			"page": "Sandcrawler"
+		},
+		"vehicles/6": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/5a/T16Skyhopper-2015StarWars20.png/revision/latest/scale-to-width-down/600?cb=20160805002611",
+			"page": "T-16 skyhopper"
+		},
+		"vehicles/7": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/be/X-34-TGTB.png/revision/latest/scale-to-width-down/600?cb=20251217194807",
+			"page": "X-34 landspeeder"
+		},
+		"vehicles/8": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d1/TIE_Fighter_DICE.png/revision/latest/scale-to-width-down/515?cb=20161021230639",
+			"page": "TIE/ln space superiority starfighter"
+		},
+		"vehicles/14": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/27/Rebel_snowspeeder_SWL.png/revision/latest/scale-to-width-down/600?cb=20250620134430",
+			"page": "Snowspeeder"
+		},
+		"vehicles/16": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b3/TIEbomber-CGSWG.png/revision/latest/scale-to-width-down/600?cb=20250421044843",
+			"page": "TIE/sa tactical bomber"
+		},
+		"vehicles/18": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/16/AT-AT_2_Fathead.png/revision/latest/scale-to-width-down/418?cb=20161108042721",
+			"page": "All Terrain Armored Transport"
+		},
+		"vehicles/19": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/ff/ATST-SWBdice.png/revision/latest/scale-to-width-down/363?cb=20230723050455",
+			"page": "All Terrain Scout Transport"
+		},
+		"vehicles/20": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/3/3b/Cloud-car-v2.png/revision/latest/scale-to-width-down/600?cb=20160617064429",
+			"page": "Storm IV Twin-Pod cloud car"
+		},
+		"vehicles/24": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/8c/Sail_Barge.png/revision/latest/scale-to-width-down/600?cb=20130331043828",
+			"page": "Sail barge"
+		},
+		"vehicles/25": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/84/BanthaIICargoSkiff-CGSWG.png/revision/latest/scale-to-width-down/600?cb=20241213010601",
+			"page": "Bantha-II cargo skiff"
+		},
+		"vehicles/26": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f5/TIE_Interceptor_BF.png/revision/latest/scale-to-width-down/600?cb=20170501054325",
+			"page": "TIE/IN interceptor"
+		},
+		"vehicles/30": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/47/Speeder_Bike_DICE.png/revision/latest/scale-to-width-down/600?cb=20230723010519",
+			"page": "74-Z speeder bike"
+		},
+		"vehicles/33": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a4/CISVultureDroidWalk-TCW.png/revision/latest/scale-to-width-down/600?cb=20231010234254",
+			"page": "Vulture-class starfighter"
+		},
+		"vehicles/34": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/ab/MTT_BF2.png/revision/latest/scale-to-width-down/600?cb=20170825000638",
+			"page": "Multi-Troop Transport"
+		},
+		"vehicles/35": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c9/AAT_BF2.png/revision/latest/scale-to-width-down/600?cb=20170825000512",
+			"page": "Armored Assault Tank Mk I"
+		},
+		"vehicles/36": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/68/STAP-SWCT.png/revision/latest?cb=20251027031455",
+			"page": "Single Trooper Aerial Platform"
+		},
+		"vehicles/37": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/f0/C9979_ep1ig.jpg/revision/latest/scale-to-width-down/600?cb=20120226042037",
+			"page": "C-9979 landing craft"
+		},
+		"vehicles/38": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/0/04/GunganBongo-SWESOV.png/revision/latest/scale-to-width-down/600?cb=20200401144438",
+			"page": "Tribubble bongo"
+		},
+		"vehicles/42": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c1/FC-20_Speeder.png/revision/latest?cb=20231227024449",
+			"page": "FC-20 speeder bike"
+		},
+		"vehicles/44": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/21/Anakin_looking_dramatic.png/revision/latest/scale-to-width-down/600?cb=20250322114637",
+			"page": "Zephyr-G swoop"
+		},
+		"vehicles/45": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/22/Koro2_uvg.jpg/revision/latest/scale-to-width-down/600?cb=20130519005132",
+			"page": "Koro-2 all-environment exodrive airspeeder"
+		},
+		"vehicles/46": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6a/XJ6Airspeeder-MF38.png/revision/latest/scale-to-width-down/600?cb=20260307001756",
+			"page": "XJ-6 airspeeder"
+		},
+		"vehicles/50": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c5/Low_Altitude_Assault_Transport.png/revision/latest/scale-to-width-down/600?cb=20240907154021",
+			"page": "Low Altitude Assault Transport/infantry"
+		},
+		"vehicles/51": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/63/LAATc_USW.png/revision/latest/scale-to-width-down/600?cb=20241201080310",
+			"page": "Low Altitude Assault Transport/carrier"
+		},
+		"vehicles/53": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/60/ATTE-CGSWG.png/revision/latest/scale-to-width-down/600?cb=20250404044201",
+			"page": "All Terrain Tactical Enforcer"
+		},
+		"vehicles/54": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/79/SPHA-Timelines.png/revision/latest/scale-to-width-down/600?cb=20240914012658",
+			"page": "Self-Propelled Heavy Artillery"
+		},
+		"vehicles/55": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/82/Separatist_speeder.jpg/revision/latest/scale-to-width-down/600?cb=20160118062514",
+			"page": "Flitknot Speeder Bike"
+		},
+		"vehicles/56": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/13/NeimoidianShuttleSecretWeapons.png/revision/latest?cb=20131021234654",
+			"page": "Maxillipede shuttle"
+		},
+		"vehicles/57": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/82/Nantex-class_fighters.png/revision/latest/scale-to-width-down/600?cb=20200120054757",
+			"page": "Nantex-class territorial defense starfighter"
+		},
+		"vehicles/60": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d7/GrievousWheelBike-WSMI.png/revision/latest/scale-to-width-down/600?cb=20221008170103",
+			"page": "Tsmeu-6 personal wheel bike"
+		},
+		"vehicles/62": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c5/Firespeeder-SWHC28.png/revision/latest/scale-to-width-down/600?cb=20251001135409",
+			"page": "F-143 emergency speeder"
+		},
+		"vehicles/67": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b8/DroidTrifighter-MF53.png/revision/latest/scale-to-width-down/515?cb=20260224061221",
+			"page": "Droid tri-fighter"
+		},
+		"vehicles/69": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/e2/WookieeCatamaran-2024ToppsSWHyperspace.png/revision/latest/scale-to-width-down/600?cb=20251027041811",
+			"page": "Oevvaor jet catamaran"
+		},
+		"vehicles/70": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/61/RaddaughGnaspFluttercraft-SWL84.png/revision/latest/scale-to-width-down/600?cb=20250514011004",
+			"page": "Raddaugh Gnasp fluttercraft"
+		},
+		"vehicles/71": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/81/HAVwA6Juggernauts-SWBoL.png/revision/latest/scale-to-width-down/600?cb=20230806162213",
+			"page": "HAVw A6 Juggernaut"
+		},
+		"vehicles/72": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6a/NR-N99Persuader-BTCG.png/revision/latest/scale-to-width-down/600?cb=20230226191359",
+			"page": "NR-N99 Persuader-class droid enforcer"
+		},
+		"vehicles/73": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6d/DroidGunship-DB.png/revision/latest/scale-to-width-down/600?cb=20241003001621",
+			"page": "HMP droid gunship"
+		},
+		"vehicles/76": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/5c/AT-RT_BF2.png/revision/latest/scale-to-width-down/335?cb=20250627024220",
+			"page": "All Terrain Reconnaissance Transport"
+		},
+		"species/1": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/3/3f/HumansInTheResistance-TROS.jpg/revision/latest/scale-to-width-down/600?cb=20200305153027",
+			"page": "Human"
+		},
+		"species/2": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/e/e9/DroidTrio-SWED.png/revision/latest/scale-to-width-down/600?cb=20221105222741",
+			"page": "Droid"
+		},
+		"species/3": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/1e/Chewbacca-Fathead.png/revision/latest/scale-to-width-down/329?cb=20161108052810",
+			"page": "Wookiee"
+		},
+		"species/4": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d3/Rodian_DICE.png/revision/latest/scale-to-width-down/235?cb=20260227044626",
+			"page": "Rodian"
+		},
+		"species/5": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/cc/Jabba-USCVV.png/revision/latest/scale-to-width-down/600?cb=20230513042612",
+			"page": "Hutt"
+		},
+		"species/6": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/c/c3/Yoda_TPM_RotS.png/revision/latest/scale-to-width-down/450?cb=20130810185858",
+			"page": "Yoda's species"
+		},
+		"species/7": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/72/Bossk_full_body.png/revision/latest/scale-to-width-down/285?cb=20221008024202",
+			"page": "Trandoshan"
+		},
+		"species/8": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/23/The_Mon_Calamari.png/revision/latest/scale-to-width-down/419?cb=20150801202537",
+			"page": "Mon Calamari"
+		},
+		"species/9": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a8/Ewoks_Encyclopedia.png/revision/latest?cb=20210904221240",
+			"page": "Ewok"
+		},
+		"species/10": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/0/04/NienNunbFull-SWBC62.png/revision/latest/scale-to-width-down/326?cb=20240218062248",
+			"page": "Sullustan"
+		},
+		"species/11": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b0/NeimoidiansSWE.png/revision/latest/scale-to-width-down/372?cb=20140909101500",
+			"page": "Neimoidian"
+		},
+		"species/12": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d5/Gungan_warrior.png/revision/latest/scale-to-width-down/372?cb=20160911012903",
+			"page": "Gungan"
+		},
+		"species/13": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/6e/Wattoep2promotionalfull.jpg/revision/latest/scale-to-width-down/488?cb=20081222024850",
+			"page": "Toydarian"
+		},
+		"species/14": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/2c/Dug_full_body.png/revision/latest/scale-to-width-down/366?cb=20241215184350",
+			"page": "Dug"
+		},
+		"species/15": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/54/Twileks.png/revision/latest/scale-to-width-down/347?cb=20151229035344",
+			"page": "Twi'lek"
+		},
+		"species/16": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/82/RattsTyerell-EpIVD.png/revision/latest/scale-to-width-down/198?cb=20260406235030",
+			"page": "Aleena"
+		},
+		"species/17": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/73/Dud_Bolt_Podracer_Cockpit.png/revision/latest/scale-to-width-down/600?cb=20141214155313",
+			"page": "Vulptereen"
+		},
+		"species/18": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d9/Gasgano-USW.png/revision/latest/scale-to-width-down/288?cb=20241128010636",
+			"page": "Xexto"
+		},
+		"species/19": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/18/BenQuadinarosFull-SWE.png/revision/latest/scale-to-width-down/299?cb=20160910192602",
+			"page": "Toong"
+		},
+		"species/20": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/be/Mundi_bodyshot.png/revision/latest/scale-to-width-down/244?cb=20140603153008",
+			"page": "Cerean"
+		},
+		"species/21": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/8/81/Kitfisto_detail.png/revision/latest/scale-to-width-down/357?cb=20170608230157",
+			"page": "Nautolan"
+		},
+		"species/22": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a4/Zabrak_DICE.png/revision/latest/scale-to-width-down/337?cb=20230723013313",
+			"page": "Zabrak"
+		},
+		"species/23": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/6/66/Tholothian-UP.png/revision/latest?cb=20190415010812",
+			"page": "Tholothian"
+		},
+		"species/24": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/7/78/SaeseeTiin-USWNE.png/revision/latest/scale-to-width-down/229?cb=20241215072448",
+			"page": "Iktotchi"
+		},
+		"species/25": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/4/4f/Yarael_Poof_USW.png/revision/latest/scale-to-width-down/368?cb=20241228220647",
+			"page": "Quermian"
+		},
+		"species/26": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/f/fd/Plokoon_detail.png/revision/latest/scale-to-width-down/300?cb=20241210055804",
+			"page": "Kel Dor"
+		},
+		"species/27": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/a5/MasAmeddaEpIFull-SWBC66.png/revision/latest/scale-to-width-down/257?cb=20240220005729",
+			"page": "Chagrian"
+		},
+		"species/28": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/ae/SunFac-SWCTP.png/revision/latest/scale-to-width-down/305?cb=20221030230749",
+			"page": "Geonosian"
+		},
+		"species/29": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/b/b7/Mirialan_Diplomat.png/revision/latest/scale-to-width-down/316?cb=20160207064156",
+			"page": "Mirialan"
+		},
+		"species/30": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/29/ZamClawdite-SWCTP.png/revision/latest/scale-to-width-down/316?cb=20240218201441",
+			"page": "Clawdite"
+		},
+		"species/31": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/1/1b/PongKrell-TCWs4BR2.png/revision/latest/scale-to-width-down/434?cb=20220909201732",
+			"page": "Besalisk"
+		},
+		"species/32": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/5/5f/Kaminoans-SWHC31.png/revision/latest/scale-to-width-down/256?cb=20241114001128",
+			"page": "Kaminoan"
+		},
+		"species/33": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d2/Wat_Tambor_SWE.png/revision/latest/scale-to-width-down/252?cb=20260225043345",
+			"page": "Skakoan"
+		},
+		"species/34": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/2/2c/Muun_FDEV_Arden_Beckwith.png/revision/latest/scale-to-width-down/233?cb=20211218053459",
+			"page": "Muun"
+		},
+		"species/35": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/a/af/ShaakTi-TCWs3BR1.png/revision/latest/scale-to-width-down/266?cb=20220909175007",
+			"page": "Togruta"
+		},
+		"species/36": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/d0/Kaleesh-Alien_Archive.jpg/revision/latest/scale-to-width-down/393?cb=20181011072919",
+			"page": "Kaleesh"
+		},
+		"species/37": {
+			"src": "https://static.wikia.nocookie.net/starwars/images/d/da/LampayFayFull-SWBC68.png/revision/latest/scale-to-width-down/240?cb=20240221041519",
+			"page": "Pau'an"
+		}
+	}
+}

@@ -1945,3 +1945,118 @@ select {
 	width: 100%;
 	max-width: 320px;
 }
+
+/* ---------- photos Wookieepedia ---------- */
+
+.photo {
+	display: block;
+	position: relative;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+	img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+	&.portrait img {
+		object-position: 50% 18%;
+	}
+	&.craft img {
+		object-fit: contain;
+	}
+	.photo-fallback {
+		display: none;
+	}
+	&.broken {
+		display: grid;
+		place-items: center;
+		img {
+			display: none;
+		}
+		.photo-fallback {
+			display: contents;
+		}
+	}
+}
+.card-visual.has-photo {
+	height: 190px;
+	padding: 0;
+	background: #000;
+	.photo img {
+		transition: transform 0.4s ease;
+	}
+	.photo.craft img {
+		object-fit: cover;
+	}
+}
+.card:hover .card-visual.has-photo .photo img {
+	transform: scale(1.05);
+}
+.record-visual .photo {
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	border: 1px solid var(--accent);
+	img {
+		object-fit: cover;
+	}
+}
+.detail-visual {
+	margin: 0;
+	&.has-photo {
+		padding: 0;
+		border-radius: @radius;
+		overflow: hidden;
+		border: 1px solid @line;
+		background: #000;
+		position: relative;
+		.photo {
+			width: 100%;
+			height: 400px;
+		}
+		.photo.craft {
+			height: 320px;
+		}
+	}
+}
+.detail-hero:not(.wide-visual) .detail-visual.has-photo {
+	width: 320px;
+	justify-self: center;
+}
+.photo-credit {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	padding: 4px 10px;
+	font-size: 11px;
+	color: @muted;
+	background: rgba(0, 0, 0, 0.65);
+	border-top-left-radius: 6px;
+	a {
+		color: inherit;
+		&:hover {
+			color: var(--accent);
+		}
+	}
+}
+.duel-visual .photo {
+	width: 220px;
+	height: 220px;
+	border-radius: @radius;
+	border: 1px solid @line;
+	background: #000;
+	margin: 0 auto;
+}
+@media (max-width: 860px) {
+	.detail-hero:not(.wide-visual) .detail-visual.has-photo {
+		width: 240px;
+		.photo {
+			height: 300px;
+		}
+	}
+	.detail-visual.has-photo .photo.craft {
+		height: 220px;
+	}
+}
