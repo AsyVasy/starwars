@@ -45,3 +45,13 @@ La première version, réalisée pendant la formation :
 ---
 
 Projet de fan non officiel. Star Wars et les noms associés appartiennent à leurs ayants droit.
+
+## Déploiement
+
+Le site est en ligne sur https://holonet.louben.pro (VPS, nginx dans Docker derrière Caddy).
+
+```bash
+npm run build
+rsync -az --delete --exclude '*.map' dist/ deploy@178.16.131.249:apps/holonet/site/
+ssh deploy@178.16.131.249 'chmod -R a+rX ~/apps/holonet/site'
+```
