@@ -58,7 +58,7 @@ function getInfo(truc) {
 }
 
 function fetchApi(who, section) {
-	fetch('https://swapi.co/api/' + who)
+	fetch('https://swapi.dev/api/' + who)
 		.then(function(response) {
 			return response.json();
 		})
