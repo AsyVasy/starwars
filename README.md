@@ -9,7 +9,7 @@ Au départ, c'était un exercice de formation : afficher les personnages, planè
 - **Archives** : 82 personnages, 60 planètes, 36 vaisseaux, 39 véhicules, 37 espèces et 6 films, avec filtres, tris et recherche.
 - **Fiches détaillées** : chaque statistique est située par rapport au reste des archives, et chaque lien de l'API (planète natale, pilotes, films…) devient une pastille cliquable.
 - **Visuels générés par le code** : les planètes sont rendues en 3D à partir de leur climat et de leur terrain, les vaisseaux ont un plan technique, les personnages un insigne unique.
-- **Carte galactique** : toutes les planètes sur une carte zoomable, avec le trajet de chaque film.
+- **Carte galactique** : chaque planète à sa position officielle sur la grille de la galaxie, au milieu des 5 444 systèmes répertoriés, avec le trajet de chaque film.
 - **À l'échelle** : la flotte entière comparée en échelle logarithmique ou réelle, deux engins côte à côte, et la toise de tous les personnages.
 - **Duel** : deux adversaires, statistique par statistique.
 - **Chronologie** : ordre de sortie contre ordre de l'histoire, et la grille de présence des personnages par épisode.
@@ -32,6 +32,7 @@ Le site s'ouvre sur http://localhost:1234. Pour une version de production : `npm
 
 - JavaScript sans framework, modules ES, [Parcel 2](https://parceljs.org) et LESS.
 - Les données viennent de `swapi.info` (avec `swapi.dev` en secours) et sont gardées 7 jours dans le `localStorage`.
+- Les coordonnées de la carte viennent du [Star Wars Galactic Map Project](https://github.com/parzivail/SWGalacticMap), qui reprend la grille de l'atlas de référence à partir de Wookieepedia. `scripts/build-galaxy.js` régénère `src/data/galaxy.json` à partir de ce jeu de données.
 - Aucun visuel officiel : les planètes, plans et insignes sont tous générés par le code.
 
 ## Avant / après

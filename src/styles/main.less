@@ -1164,6 +1164,61 @@ select {
 	color: @muted;
 	cursor: pointer;
 }
+.gx-legend {
+	position: absolute;
+	left: 14px;
+	bottom: 40px;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	list-style: none;
+	margin: 0;
+	padding: 6px;
+	border: 1px solid @line;
+	border-radius: 12px;
+	background: rgba(4, 6, 12, 0.72);
+	button {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		width: 100%;
+		padding: 2px 8px;
+		border: 0;
+		border-radius: 6px;
+		background: none;
+		font-size: 12.5px;
+		font-weight: 600;
+		color: @muted;
+		cursor: pointer;
+		text-align: left;
+		&:hover,
+		&.active {
+			color: @text;
+			background: rgba(255, 255, 255, 0.06);
+		}
+	}
+	i {
+		width: 9px;
+		height: 9px;
+		border-radius: 50%;
+	}
+}
+.gx-coord {
+	margin: 4px 0 0;
+	font-size: 15px;
+	b {
+		font-family: @mono;
+		color: var(--accent);
+		margin-right: 4px;
+	}
+}
+.source {
+	margin: 10px 0 0;
+	font-size: 14px;
+	color: @muted;
+	a {
+		color: @cyan;
+	}
+}
 .gx-help {
 	position: absolute;
 	left: 14px;
@@ -1864,5 +1919,11 @@ select {
 	*::after {
 		animation: none !important;
 		transition: none !important;
+	}
+}
+
+@media (max-width: 860px) {
+	.gx-legend {
+		display: none;
 	}
 }

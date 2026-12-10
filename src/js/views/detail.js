@@ -1,6 +1,7 @@
 import { esc, fmt, percentile, num } from '../util';
 import { resolve, get, keyOf } from '../data';
-import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr } from '../i18n';
+import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr, regionFr } from '../i18n';
+import GALAXY from '../../data/galaxy.json';
 import { visual, hydrate, chip, href, card } from '../components';
 
 const DUEL_TYPES = ['people', 'starships', 'vehicles', 'planets', 'species'];
@@ -35,6 +36,12 @@ function statBlock(db, e) {
 
 function infoBlock(e) {
 	const rows = (INFO[e._type] || []).map(([k, label, f]) => `<div><dt>${label}</dt><dd>${esc(f ? f(e[k]) : e[k] || '—')}</dd></div>`);
+	const g = e._type === 'planets' && GALAXY.planets[e._name];
+	if (g) {
+		rows.push(`<div><dt>Région</dt><dd>${esc(regionFr(g.region))}</dd></div>`);
+		if (g.sector) rows.push(`<div><dt>Secteur</dt><dd>${esc(g.sector.replace(/ Sector$/, ''))}</dd></div>`);
+		rows.push(`<div><dt>Coordonnées</dt><dd><a class="link" href="#/galaxie/${e._id}">${g.coord}</a></dd></div>`);
+	}
 	return rows.length ? `<section class="panel"><h2 class="panel-title">Fiche</h2><dl class="info">${rows.join('')}</dl></section>` : '';
 }
 
@@ -134,7 +141,7 @@ export default function detail(root, db, { type, id }) {
 				<p class="lead">${esc(subtitle)}</p>
 				<div class="hero-cta">
 					${DUEL_TYPES.includes(type) ? `<a class="btn primary" href="#/duel/${type}/${e._id}">Lancer un duel</a>` : ''}
-					${type === 'planets' ? `<a class="btn" href="#/galaxie/${e._id}">Voir sur la carte</a>` : ''}
+					${type === 'planets' && GALAXY.planets[e._name] ? `<a class="btn" href="#/galaxie/${e._id}">Voir sur la carte</a>` : ''}
 				</div>
 			</div>
 		</div>

@@ -249,3 +249,20 @@ export const FILTER = {
 export const nameOf = (e) => (e._name === 'unknown' ? 'Planète inconnue' : e._name);
 
 export const filmLabel = (f) => `Épisode ${['', 'I', 'II', 'III', 'IV', 'V', 'VI'][f.episode_id]}`;
+
+const REGIONS = {
+	'Deep Core': 'Noyau profond',
+	Core: 'Mondes du Noyau',
+	Colonies: 'Colonies',
+	'Inner Rim Territories': 'Bordure Intérieure',
+	'Expansion Region': 'Région d’Expansion',
+	'Mid Rim Territories': 'Bordure Médiane',
+	'Outer Rim Territories': 'Bordure Extérieure',
+	'Wild Space': 'Espace Sauvage',
+	'Hutt Space': 'Espace Hutt',
+	Extragalactic: 'Hors de la galaxie',
+	'Tingel Arm': 'Bras de Tingel',
+	'Talcene Sector': 'Secteur Talcene',
+	'The Centrality': 'La Centralité',
+};
+export const regionFr = (r) => REGIONS[r] || r;

@@ -1,55 +1,53 @@
-import { $, $$, esc, hash, rng, clamp, compact, num, fmt } from '../util';
+import { $, $$, esc, clamp, compact, num, fmt } from '../util';
 import { resolve, get } from '../data';
-import { tr, nameOf, filmLabel } from '../i18n';
+import { tr, nameOf, filmLabel, regionFr } from '../i18n';
 import { planetColor, drawPlanet } from '../planet';
 import { chip, href, sectionTitle } from '../components';
+import GALAXY from '../../data/galaxy.json';
 
-const WORLD = 1000;
-const ARMS = 4;
-const TWIST = 3.4;
+// Couleur de chaque région galactique (du centre vers la périphérie).
+const REGION_COLORS = {
+	'Deep Core': '255,214,140',
+	Core: '255,190,120',
+	Colonies: '255,150,120',
+	'Inner Rim Territories': '240,130,180',
+	'Expansion Region': '190,140,255',
+	'Mid Rim Territories': '120,160,255',
+	'Outer Rim Territories': '100,220,230',
+	'Wild Space': '150,165,190',
+	'Hutt Space': '200,220,110',
+};
+const regionColor = (r) => REGION_COLORS[r] || '150,160,180';
 
-function gauss(r) {
-	return (r() + r() + r() - 1.5) / 1.5;
-}
-
-/** Position déterministe d'une planète sur un bras spiral. */
-function place(p) {
-	const r = rng(hash(p._name + 'orbit'));
-	const arm = Math.floor(r() * ARMS);
-	const t = 0.16 + r() * 0.8;
-	const a = (arm / ARMS) * Math.PI * 2 + t * TWIST + gauss(r) * 0.22;
-	const d = t * WORLD + gauss(r) * 30;
-	return { x: Math.cos(a) * d, y: Math.sin(a) * d };
-}
-
-function makeDust() {
-	const r = rng(7);
-	const dust = [];
-	for (let i = 0; i < 7000; i++) {
-		const arm = i % ARMS;
-		const t = Math.pow(r(), 0.75);
-		const spread = 0.38 * (1 - t * 0.45);
-		const a = (arm / ARMS) * Math.PI * 2 + t * TWIST + gauss(r) * spread;
-		const d = t * WORLD * 1.08 + gauss(r) * 50;
-		const warm = 1 - t;
-		dust.push({
-			x: Math.cos(a) * d,
-			y: Math.sin(a) * d,
-			s: r() * 1.4 + 0.3,
-			c: warm > 0.55 ? `255,${200 + r() * 40 | 0},${150 + r() * 60 | 0}` : `${150 + r() * 60 | 0},${180 + r() * 50 | 0},255`,
-			a: 0.15 + r() * 0.5 * (0.4 + warm * 0.6),
-		});
-	}
-	return dust;
-}
+// Emprise de la grille officielle (colonne C = 0).
+const SYS = GALAXY.systems;
+const MIN_X = Math.floor(Math.min(...SYS.map((s) => s[0])));
+const MAX_X = Math.ceil(Math.max(...SYS.map((s) => s[0])));
+const MIN_Y = Math.floor(Math.min(...SYS.map((s) => s[1])));
+const MAX_Y = Math.ceil(Math.max(...SYS.map((s) => s[1])));
+const CENTER = (() => {
+	const deep = SYS.filter((s) => GALAXY.regions[s[2]] === 'Deep Core');
+	return [deep.reduce((a, s) => a + s[0], 0) / deep.length, deep.reduce((a, s) => a + s[1], 0) / deep.length];
+})();
+const colLetter = (x) => String.fromCharCode(67 + x);
 
 export default function galaxy(root, db, { a: focusId }) {
 	root.dataset.title = 'Carte galactique';
-	const planets = db.planets.filter((p) => p._name !== 'unknown').map((p) => ({ p, ...place(p), color: planetColor(p), d: num(p.diameter) || 0 }));
+	const planets = [];
+	for (const p of db.planets) {
+		const g = GALAXY.planets[p._name];
+		if (!g) continue;
+		let [x, y] = g.pos;
+		// deux planètes du même système (Kashyyyk et Trandosha) : on les écarte un peu
+		while (planets.some((o) => Math.abs(o.x - x) < 0.02 && Math.abs(o.y - y) < 0.02)) x += 0.12;
+		planets.push({ p, x, y, g, color: planetColor(p), d: num(p.diameter) || 0 });
+	}
+	const regionsShown = Object.keys(REGION_COLORS);
+	let focusRegion = null;
 
 	root.innerHTML = `
 	<section class="page">
-		${sectionTitle('Carte interactive', 'La galaxie, planète par planète', 'Chaque monde est placé sur un bras spiral et coloré selon son climat. Choisis un film pour suivre son trajet.')}
+		${sectionTitle('Carte interactive', 'La galaxie, planète par planète', `Chaque planète est à sa position officielle sur la grille de la galaxie. Les ${SYS.length.toLocaleString('fr-FR')} points sont tous les systèmes répertoriés, colorés par région. Choisis un film pour suivre son trajet.`)}
 		<div class="galaxy">
 			<canvas id="gx" aria-label="Carte galactique interactive"></canvas>
 			<div class="gx-films" role="group" aria-label="Filtrer par film">
@@ -62,16 +60,20 @@ export default function galaxy(root, db, { a: focusId }) {
 				<button data-z="reset" aria-label="Recentrer">⟲</button>
 			</div>
 			<aside class="gx-card" id="gx-card" hidden></aside>
+			<ul class="gx-legend" aria-label="Régions">
+				${regionsShown.map((r) => `<li><button data-region="${r}"><i style="background:rgb(${regionColor(r)})"></i>${regionFr(r)}</button></li>`).join('')}
+			</ul>
 			<p class="gx-help">Glisser pour se déplacer · molette ou boutons pour zoomer · clic sur une planète pour l’inspecter</p>
 		</div>
+		<p class="source">Coordonnées : grille de l’atlas de référence de la galaxie, compilée par le <a href="https://github.com/parzivail/SWGalacticMap" target="_blank" rel="noopener">Star Wars Galactic Map Project</a> à partir de Wookieepedia.</p>
 	</section>`;
 
 	const wrap = $('.galaxy', root);
 	const cv = $('#gx', root);
 	const ctx = cv.getContext('2d');
 	const cardEl = $('#gx-card', root);
-	const dust = makeDust();
-	const cam = { x: 0, y: 0, z: 1 };
+	const HOME = { x: (MIN_X + MAX_X) / 2, y: (MIN_Y + MAX_Y) / 2 };
+	const cam = { x: HOME.x, y: HOME.y, z: 1 };
 	let W = 0, H = 0, dpr = 1, base = 1, hover = null, selected = null, film = null, path = [], raf, alive = true;
 
 	const resize = () => {
@@ -82,11 +84,11 @@ export default function galaxy(root, db, { a: focusId }) {
 		cv.height = H * dpr;
 		cv.style.width = W + 'px';
 		cv.style.height = H + 'px';
-		base = Math.min(W, H) / (WORLD * 2.25);
+		base = Math.min(W / (MAX_X - MIN_X + 1.2), H / (MAX_Y - MIN_Y + 1.2));
 	};
 	const toScreen = (x, y) => [W / 2 + (x - cam.x) * base * cam.z, H / 2 + (y - cam.y) * base * cam.z];
 	const toWorld = (sx, sy) => [(sx - W / 2) / (base * cam.z) + cam.x, (sy - H / 2) / (base * cam.z) + cam.y];
-	const radius = (pl) => (3 + clamp(pl.d / 16000, 0, 1) * 5) * Math.sqrt(cam.z);
+	const radius = (pl) => (2.5 + clamp(pl.d / 16000, 0, 1) * 4) * Math.min(2.2, Math.sqrt(cam.z));
 
 	const inFilm = (pl) => !film || pl.p.films.includes(film.url);
 
@@ -94,20 +96,52 @@ export default function galaxy(root, db, { a: focusId }) {
 		ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 		ctx.clearRect(0, 0, W, H);
 
-		const [cx, cy] = toScreen(0, 0);
-		const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, WORLD * 0.45 * base * cam.z);
-		g.addColorStop(0, 'rgba(255,220,170,0.55)');
-		g.addColorStop(0.25, 'rgba(255,170,120,0.18)');
+		const [cx, cy] = toScreen(CENTER[0], CENTER[1]);
+		const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, 6 * base * cam.z);
+		g.addColorStop(0, 'rgba(255,220,170,0.35)');
+		g.addColorStop(0.35, 'rgba(255,170,120,0.1)');
 		g.addColorStop(1, 'rgba(80,100,255,0)');
 		ctx.fillStyle = g;
 		ctx.fillRect(0, 0, W, H);
 
-		for (const s of dust) {
-			const [x, y] = toScreen(s.x, s.y);
+		// grille officielle
+		ctx.strokeStyle = 'rgba(140,200,255,0.07)';
+		ctx.lineWidth = 1;
+		ctx.beginPath();
+		for (let x = MIN_X; x <= MAX_X; x++) {
+			const [sx] = toScreen(x, 0);
+			ctx.moveTo(sx, 0);
+			ctx.lineTo(sx, H);
+		}
+		for (let y = MIN_Y; y <= MAX_Y; y++) {
+			const [, sy] = toScreen(0, y);
+			ctx.moveTo(0, sy);
+			ctx.lineTo(W, sy);
+		}
+		ctx.stroke();
+		ctx.font = '500 11px JetBrains Mono, monospace';
+		ctx.fillStyle = 'rgba(160,190,230,0.45)';
+		ctx.textAlign = 'center';
+		ctx.textBaseline = 'alphabetic';
+		for (let x = MIN_X; x < MAX_X; x++) {
+			const [sx] = toScreen(x + 0.5, 0);
+			if (sx > 0 && sx < W) ctx.fillText(colLetter(x), sx, H - 30);
+		}
+		ctx.textAlign = 'right';
+		ctx.textBaseline = 'middle';
+		for (let y = MIN_Y; y < MAX_Y; y++) {
+			const [, sy] = toScreen(0, y + 0.5);
+			if (sy > 150 && sy < H - 40) ctx.fillText(String(y), W - 62, sy);
+		}
+
+		// tous les systèmes connus, colorés par région
+		const dot = Math.max(1.5, Math.min(3, cam.z * 1.1));
+		for (const s of SYS) {
+			const [x, y] = toScreen(s[0], s[1]);
 			if (x < -2 || y < -2 || x > W + 2 || y > H + 2) continue;
-			ctx.fillStyle = `rgba(${s.c},${s.a})`;
-			const sz = s.s * Math.min(2, Math.sqrt(cam.z));
-			ctx.fillRect(x, y, sz, sz);
+			const r = GALAXY.regions[s[2]];
+			ctx.fillStyle = `rgba(${regionColor(r)},${focusRegion && focusRegion !== r ? 0.06 : 0.55})`;
+			ctx.fillRect(x - dot / 2, y - dot / 2, dot, dot);
 		}
 
 		// trajet du film sélectionné
@@ -200,6 +234,7 @@ export default function galaxy(root, db, { a: focusId }) {
 			<canvas class="gx-mini"></canvas>
 			<h3>${esc(nameOf(p))}</h3>
 			<p class="muted">${esc(tr(p.climate))} · ${esc(tr(p.terrain))}</p>
+			<p class="gx-coord"><b>${pl.g.coord}</b> ${regionFr(pl.g.region)}${pl.g.sector ? ` · secteur ${esc(pl.g.sector.replace(/ Sector$/, ''))}` : ''}</p>
 			<dl class="info compact">
 				<div><dt>Diamètre</dt><dd>${pl.d ? fmt(pl.d) + " km" : 'Inconnu'}</dd></div>
 				<div><dt>Population</dt><dd>${num(p.population) ? compact(num(p.population)) : 'Inconnue'}</dd></div>
@@ -262,7 +297,7 @@ export default function galaxy(root, db, { a: focusId }) {
 			const rect = cv.getBoundingClientRect();
 			const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
 			const [wx, wy] = toWorld(sx, sy);
-			cam.z = clamp(cam.z * Math.exp(-e.deltaY * 0.0015), 0.6, 9);
+			cam.z = clamp(cam.z * Math.exp(-e.deltaY * 0.0015), 0.6, 24);
 			const [nx, ny] = toWorld(sx, sy);
 			cam.x += wx - nx;
 			cam.y += wy - ny;
@@ -272,8 +307,8 @@ export default function galaxy(root, db, { a: focusId }) {
 	$$('.gx-zoom button', root).forEach((b) =>
 		b.addEventListener('click', () => {
 			const z = b.dataset.z;
-			if (z === 'reset') animateTo(0, 0, 1);
-			else animateTo(cam.x, cam.y, clamp(cam.z * (z === 'in' ? 1.6 : 1 / 1.6), 0.6, 9));
+			if (z === 'reset') animateTo(HOME.x, HOME.y, 1);
+			else animateTo(cam.x, cam.y, clamp(cam.z * (z === 'in' ? 1.6 : 1 / 1.6), 0.6, 24));
 		})
 	);
 	$$('.gx-films .pill', root).forEach((b) =>
@@ -285,9 +320,16 @@ export default function galaxy(root, db, { a: focusId }) {
 			if (path.length) {
 				const xs = path.map((p) => p.x), ys = path.map((p) => p.y);
 				const spanX = Math.max(...xs) - Math.min(...xs), spanY = Math.max(...ys) - Math.min(...ys);
-				const z = clamp(Math.min((W * 0.5) / (spanX * base || 1), (H * 0.55) / (spanY * base || 1)), 0.8, 4);
+				const z = clamp(Math.min((W * 0.5) / (spanX * base || 1), (H * 0.55) / (spanY * base || 1)), 0.8, 8);
 				animateTo((Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2, z);
 			}
+		})
+	);
+
+	$$('.gx-legend button', root).forEach((b) =>
+		b.addEventListener('click', () => {
+			focusRegion = focusRegion === b.dataset.region ? null : b.dataset.region;
+			$$('.gx-legend button', root).forEach((x) => x.classList.toggle('active', x.dataset.region === focusRegion));
 		})
 	);
 
@@ -301,7 +343,7 @@ export default function galaxy(root, db, { a: focusId }) {
 		const pl = planets.find((x) => x.p === target);
 		if (pl) {
 			select(pl);
-			animateTo(pl.x, pl.y, 3);
+			animateTo(pl.x, pl.y, 4);
 		}
 	}
 

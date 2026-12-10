@@ -29,7 +29,7 @@ const RECORDS = [
 ];
 
 const MODULES = [
-	['#/galaxie', 'Carte galactique', 'Toutes les planètes sur une carte interactive. Suis le trajet de chaque film d’un monde à l’autre.', '<circle cx="24" cy="24" r="4"/><path d="M24 6c10 0 18 8 18 18M24 42C14 42 6 34 6 24M10 12c6-4 16-4 22 2M38 36c-6 4-16 4-22-2"/>'],
+	['#/galaxie', 'Carte galactique', 'Les planètes à leur position officielle, parmi plus de 5 000 systèmes. Suis le trajet de chaque film d’un monde à l’autre.', '<circle cx="24" cy="24" r="4"/><path d="M24 6c10 0 18 8 18 18M24 42C14 42 6 34 6 24M10 12c6-4 16-4 22 2M38 36c-6 4-16 4-22-2"/>'],
 	['#/echelle', 'À l’échelle', 'Des 66 cm de Yoda aux 120 km d’une station de combat : tous les gabarits, comparés.', '<path d="M4 34h40M8 34V24M16 34V18M24 34V10M32 34V20M40 34V28"/>'],
 	['#/duel', 'Duel', 'Oppose deux personnages, vaisseaux ou planètes et compare-les statistique par statistique.', '<path d="M8 40 30 18M30 18l4-10 6-2-2 6-10 4M40 40 18 18M18 18l-4-10-6-2 2 6 10 4"/>'],
 	['#/chronologie', 'Chronologie', 'Ordre de sortie contre ordre de l’histoire, et qui apparaît dans quel épisode.', '<circle cx="8" cy="24" r="3"/><circle cx="24" cy="24" r="3"/><circle cx="40" cy="24" r="3"/><path d="M11 24h10M27 24h10M8 12v6M24 30v6M40 12v6"/>'],
