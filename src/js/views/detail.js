@@ -1,6 +1,6 @@
 import { esc, fmt, percentile, num } from '../util';
 import { resolve, get, keyOf } from '../data';
-import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr, regionFr } from '../i18n';
+import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr, regionFr, unknown } from '../i18n';
 import GALAXY from '../../data/galaxy.json';
 import { visual, hydrate, chip, href, card } from '../components';
 
@@ -17,7 +17,9 @@ function statBlock(db, e) {
 		const pct = p == null ? 0 : Math.round(p * 100);
 		const note =
 			v == null
-				? 'Donnée absente des archives'
+				? unknown(e[s.k]) || s.count
+					? 'Donnée absente des archives'
+					: 'Valeur non comparable aux autres'
 				: all.length > 1 && pct === 100
 				? 'Record : la meilleure valeur des archives'
 				: all.length > 1 && pct === 0

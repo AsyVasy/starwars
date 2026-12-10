@@ -44,7 +44,7 @@ export default function timeline(root, db) {
 
 	root.innerHTML = `
 	<section class="page">
-		${sectionTitle('Chronologie', 'Deux façons de compter jusqu’à six', 'En haut, l’ordre de sortie au cinéma. En bas, l’ordre de l’histoire. La prélogie (en ambre) est sortie vingt ans après la trilogie originale (en bleu), mais se déroule avant.')}
+		${sectionTitle('Chronologie', 'Deux façons de compter jusqu’à six', 'En haut, l’ordre de sortie au cinéma. En bas, l’ordre de l’histoire. La prélogie (en ambre) est sortie 22 ans après le premier film de la trilogie originale (en bleu), de 1977 à 1999, mais se déroule avant.')}
 		<div class="tl panel">
 			<svg viewBox="0 0 ${VW} 340" role="img" aria-label="Ordre de sortie et ordre chronologique des films">
 				<line x1="40" x2="${VW - 40}" y1="${top}" y2="${top}" class="tl-axis"/>

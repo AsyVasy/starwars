@@ -39,7 +39,7 @@ function update() {
 	const q = norm(input.value.trim());
 	if (!q) {
 		items = [];
-		list.innerHTML = `<li class="hint">Tape un nom : <em>Yoda</em>, <em>Hoth</em>, <em>Faucon</em>… ou une classe : <em>chasseur</em>, <em>marcheur</em>.</li>`;
+		list.innerHTML = `<li class="hint">Tape un nom : <em>Yoda</em>, <em>Hoth</em>, <em>Millennium</em>… ou une classe : <em>starfighter</em>, <em>walker</em>.</li>`;
 		return;
 	}
 	const scored = [];

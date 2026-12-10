@@ -9,8 +9,10 @@ export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
 /** Convertit une valeur SWAPI ("1,600", "unknown", "30-165"…) en nombre, ou null. */
 export function num(v) {
 	if (v == null) return null;
-	const n = parseFloat(String(v).replace(/,/g, ''));
-	return Number.isFinite(n) ? n : null;
+	// Seuls les nombres simples comptent : une fourchette comme « 30-165 »
+	// n'est pas réduite à l'une de ses bornes.
+	const s = String(v).replace(/,/g, '').trim();
+	return /^-?\d+(\.\d+)?$/.test(s) ? parseFloat(s) : null;
 }
 
 /** Hash FNV-1a 32 bits : sert de graine pour tout ce qui est procédural. */

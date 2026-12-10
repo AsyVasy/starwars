@@ -593,9 +593,6 @@ kbd {
 	display: grid;
 	place-items: center;
 	height: 64px;
-	.blueprint {
-		width: 72px;
-	}
 }
 .record-label {
 	display: block;
@@ -776,10 +773,6 @@ select {
 	background: radial-gradient(circle at 50% 60%, rgba(255, 255, 255, 0.05), transparent 65%);
 	border-bottom: 1px solid @line;
 	transition: background-color 0.25s;
-	.blueprint {
-		width: 82%;
-		height: 90px;
-	}
 }
 .card-body {
 	display: flex;
@@ -803,39 +796,7 @@ select {
 	color: @muted;
 }
 
-/* ---------- visuels ---------- */
-
-.emblem {
-	filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.12));
-}
-.blueprint {
-	display: block;
-	.bp-hull {
-		fill: fade(@cyan, 9%);
-		stroke: var(--accent);
-		stroke-width: 1.4;
-		stroke-linejoin: round;
-		vector-effect: non-scaling-stroke;
-	}
-	.bp-detail {
-		fill: none;
-		stroke: var(--accent);
-		stroke-opacity: 0.5;
-		stroke-dasharray: 3 3;
-		vector-effect: non-scaling-stroke;
-	}
-	.bp-dim {
-		stroke: @muted;
-		stroke-width: 1;
-		text {
-			stroke: none;
-			fill: @text;
-			font-family: @mono;
-			font-size: 12px;
-		}
-	}
-}
-.film-glyph {
+/* ---------- visuels ---------- */.film-glyph {
 	.fg-ring {
 		stroke: var(--c-films);
 		stroke-width: 2;
@@ -876,10 +837,6 @@ select {
 		grid-template-columns: minmax(0, 1.1fr) 1fr;
 		.detail-visual {
 			width: 100%;
-			.blueprint {
-				width: 100%;
-				height: auto;
-			}
 		}
 	}
 	.display {
@@ -1311,10 +1268,6 @@ select {
 .side-shape {
 	width: var(--w);
 	transition: width 0.8s @ease;
-	.blueprint {
-		width: 100%;
-		height: auto;
-	}
 }
 .side-cap {
 	display: flex;
@@ -1413,11 +1366,6 @@ select {
 	}
 	p {
 		margin: 0;
-	}
-	.blueprint {
-		width: 100%;
-		max-width: 300px;
-		height: auto;
 	}
 	&.winner {
 		border-color: @amber;
@@ -1885,10 +1833,6 @@ select {
 			width: 120px !important;
 			height: 120px !important;
 		}
-		.emblem {
-			width: 100px;
-			height: 100px;
-		}
 	}
 	.duel-row {
 		grid-template-columns: 1fr 1fr;
@@ -1926,4 +1870,78 @@ select {
 	.gx-legend {
 		display: none;
 	}
+}
+
+.small-note {
+	font-size: 13px;
+	margin: 6px 0 0;
+}
+
+/* ---------- initiales et jauges (remplacent les visuels inventés) ---------- */
+
+.monogram {
+	.mg-ring {
+		fill: rgba(255, 255, 255, 0.03);
+		stroke: var(--accent);
+		stroke-width: 2;
+	}
+	.mg-text {
+		font-family: @display;
+		font-weight: 700;
+		font-size: 30px;
+		fill: @text;
+		letter-spacing: 1px;
+	}
+}
+.gauge {
+	display: block;
+	width: 100%;
+	height: auto;
+	overflow: visible;
+	.gg-axis {
+		stroke: @line-strong;
+		stroke-width: 1;
+		vector-effect: non-scaling-stroke;
+	}
+	.gg-tick {
+		stroke: @line-strong;
+		vector-effect: non-scaling-stroke;
+	}
+	.gg-lbl {
+		fill: @muted;
+		font-family: @mono;
+	}
+	.gg-bar {
+		fill: var(--accent);
+		opacity: 0.85;
+	}
+	.gg-dot {
+		fill: @text;
+		stroke: var(--accent);
+		stroke-width: 2;
+		vector-effect: non-scaling-stroke;
+	}
+	.gg-val {
+		fill: var(--accent);
+		font-family: @mono;
+		font-weight: 600;
+	}
+}
+.card-visual .gauge,
+.record-visual .gauge {
+	width: 88%;
+}
+.side-bar {
+	display: block;
+	height: 18px;
+	border-radius: 4px 10px 10px 4px;
+	background: linear-gradient(90deg, fade(@amber, 30%), @amber);
+	box-shadow: 0 0 16px -2px @amber;
+}
+.detail-hero.wide-visual .detail-visual .gauge {
+	width: 100%;
+}
+.duel-card .gauge {
+	width: 100%;
+	max-width: 320px;
 }

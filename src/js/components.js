@@ -1,7 +1,7 @@
 // Fragments d'interface réutilisés par plusieurs vues.
 import { esc, $$ } from './util';
 import { TYPES, nameOf } from './i18n';
-import { emblem, blueprint, filmGlyph } from './glyphs';
+import { monogram, gauge, filmGlyph } from './glyphs';
 import { drawPlanet, lazyPlanet, planetColor } from './planet';
 
 export const href = (e) => `#/${e._type}/${e._id}`;
@@ -13,11 +13,11 @@ export function visual(e, size = 96, { spin = false, eager = false } = {}) {
 			return `<canvas class="planet-cv" data-key="${e._key}" data-size="${size}" ${spin ? 'data-spin' : ''} ${eager ? 'data-eager' : ''} style="width:${size}px;height:${size}px" role="img" aria-label="${esc(nameOf(e))}"></canvas>`;
 		case 'starships':
 		case 'vehicles':
-			return blueprint(e, { w: size * 2, h: size, label: size >= 120 });
+			return gauge(e, { w: size * 2.6, h: size });
 		case 'films':
 			return filmGlyph(e, size);
 		default:
-			return emblem(e, size);
+			return monogram(e, size);
 	}
 }
 

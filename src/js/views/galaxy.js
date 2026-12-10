@@ -37,11 +37,13 @@ export default function galaxy(root, db, { a: focusId }) {
 	for (const p of db.planets) {
 		const g = GALAXY.planets[p._name];
 		if (!g) continue;
-		let [x, y] = g.pos;
-		// deux planètes du même système (Kashyyyk et Trandosha) : on les écarte un peu
-		while (planets.some((o) => Math.abs(o.x - x) < 0.02 && Math.abs(o.y - y) < 0.02)) x += 0.12;
+		const [x, y] = g.pos;
 		planets.push({ p, x, y, g, color: planetColor(p), d: num(p.diameter) || 0 });
 	}
+	// Planètes aux coordonnées identiques dans la source (ex. Kashyyyk et Trandosha) :
+	// elles restent superposées, avec une étiquette commune.
+	for (const pl of planets) pl.group = planets.filter((o) => o.x === pl.x && o.y === pl.y);
+	const labelOf = (pl) => pl.group.map((o) => nameOf(o.p)).join(' / ');
 	const regionsShown = Object.keys(REGION_COLORS);
 	let focusRegion = null;
 
@@ -192,12 +194,13 @@ export default function galaxy(root, db, { a: focusId }) {
 				ctx.arc(x, y, r + 5 + (pl === selected ? Math.sin(now / 300) * 2 : 0), 0, Math.PI * 2);
 				ctx.stroke();
 			}
-			const showLabel = pl === hover || pl === selected || (film && on) || cam.z > 1.7 || (cam.z >= 0.99 && pl.p.films.length > 1);
-			if (showLabel && on) {
+			const showLabel = pl.group.some((o) => o === hover || o === selected) || (film && on) || cam.z > 1.7 || (cam.z >= 0.99 && pl.p.films.length > 1);
+			if (showLabel && on && pl.group[0] === pl) {
+				const txt = labelOf(pl);
 				ctx.fillStyle = 'rgba(0,0,0,0.6)';
-				ctx.fillText(nameOf(pl.p), x + r + 7, y + 1);
-				ctx.fillStyle = pl === selected ? '#6fe3ff' : 'rgba(225,235,255,0.92)';
-				ctx.fillText(nameOf(pl.p), x + r + 6, y);
+				ctx.fillText(txt, x + r + 7, y + 1);
+				ctx.fillStyle = pl.group.includes(selected) ? '#6fe3ff' : 'rgba(225,235,255,0.92)';
+				ctx.fillText(txt, x + r + 6, y);
 			}
 		}
 		ctx.globalAlpha = 1;
@@ -234,6 +237,7 @@ export default function galaxy(root, db, { a: focusId }) {
 			<canvas class="gx-mini"></canvas>
 			<h3>${esc(nameOf(p))}</h3>
 			<p class="muted">${esc(tr(p.climate))} · ${esc(tr(p.terrain))}</p>
+			${pl.group.length > 1 ? `<p class="muted small-note">Même position que ${pl.group.filter((o) => o !== pl).map((o) => esc(nameOf(o.p))).join(', ')} dans la source. Clique à nouveau sur le point pour passer de l’une à l’autre.</p>` : ''}
 			<p class="gx-coord"><b>${pl.g.coord}</b> ${regionFr(pl.g.region)}${pl.g.sector ? ` · secteur ${esc(pl.g.sector.replace(/ Sector$/, ''))}` : ''}</p>
 			<dl class="info compact">
 				<div><dt>Diamètre</dt><dd>${pl.d ? fmt(pl.d) + " km" : 'Inconnu'}</dd></div>
@@ -282,7 +286,14 @@ export default function galaxy(root, db, { a: focusId }) {
 	});
 	cv.addEventListener('pointerup', (e) => {
 		const rect = cv.getBoundingClientRect();
-		if (drag && drag.moved < 5) select(pick(e.clientX - rect.left, e.clientY - rect.top));
+		if (drag && drag.moved < 5) {
+			let pl = pick(e.clientX - rect.left, e.clientY - rect.top);
+			// un second clic sur un point partagé passe à la planète suivante
+			if (pl && selected && pl.group.length > 1 && pl.group.includes(selected)) {
+				pl = pl.group[(pl.group.indexOf(selected) + 1) % pl.group.length];
+			}
+			select(pl);
+		}
 		drag = null;
 	});
 	cv.addEventListener('dblclick', (e) => {

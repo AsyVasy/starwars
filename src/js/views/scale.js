@@ -1,7 +1,6 @@
 import { $, $$, esc, fmt, num } from '../util';
 import { tr, nameOf } from '../i18n';
 import { href, sectionTitle } from '../components';
-import { blueprint } from '../glyphs';
 
 export default function scale(root, db) {
 	root.dataset.title = 'À l’échelle';
@@ -31,7 +30,7 @@ export default function scale(root, db) {
 	</section>
 
 	<section class="page">
-		${sectionTitle('Côte à côte', 'Deux engins, la même règle', 'Les deux silhouettes sont dessinées à la même échelle.')}
+		${sectionTitle('Côte à côte', 'Deux engins, la même règle', 'Les deux barres sont tracées à la même échelle : leur longueur est proportionnelle à celle des engins.')}
 		<div class="toolbar">
 			<label class="field"><span>Engin A</span><select id="sc-a">${sorted.map((e) => `<option value="${e._key}" ${e === pickA ? 'selected' : ''}>${esc(e._name)} (${fmt(num(e.length))} m)</option>`).join('')}</select></label>
 			<label class="field"><span>Engin B</span><select id="sc-b">${sorted.map((e) => `<option value="${e._key}" ${e === pickB ? 'selected' : ''}>${esc(e._name)} (${fmt(num(e.length))} m)</option>`).join('')}</select></label>
@@ -87,7 +86,7 @@ export default function scale(root, db) {
 		const one = (e, l) => {
 			const pct = (l / max) * 100;
 			return `<div class="side-item">
-				<div class="side-shape" style="--w:${Math.max(pct, 0.4)}%">${blueprint(e, { w: 400, h: 120, label: false }).replace('xMidYMid', 'xMinYMid')}</div>
+				<div class="side-shape" style="--w:${Math.max(pct, 0.4)}%"><i class="side-bar"></i></div>
 				<div class="side-cap"><a href="${href(e)}">${esc(e._name)}</a><span>${fmt(l)} m</span></div>
 				${pct < 2 ? `<small class="muted">Trop petit pour être visible : ${fmt(Math.round((l / max) * 10000) / 100)} % de la longueur de l’autre.</small>` : ''}
 			</div>`;
