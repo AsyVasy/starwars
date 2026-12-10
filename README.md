@@ -1,14 +1,45 @@
-![](./src/static/img/Capture.PNG)
+# HoloNet · Archives galactiques
 
-A STAR WARS API...
+![Accueil](./docs/accueil.png)
 
-https://swapi.co/
+Au départ, c'était un exercice de formation : afficher les personnages, planètes et vaisseaux renvoyés par [SWAPI](https://swapi.info). Cette version reprend la même idée et la pousse plus loin : toutes les données de l'API sont chargées, reliées entre elles et présentées comme un terminal d'archives.
 
-Afficher la liste des Personnages (people), des planètes (planets) et des vaisseaux (starships) dans chacun des écrans.
+## Ce qu'on peut faire
 
+- **Archives** : 82 personnages, 60 planètes, 36 vaisseaux, 39 véhicules, 37 espèces et 6 films, avec filtres, tris et recherche.
+- **Fiches détaillées** : chaque statistique est située par rapport au reste des archives, et chaque lien de l'API (planète natale, pilotes, films…) devient une pastille cliquable.
+- **Visuels générés par le code** : les planètes sont rendues en 3D à partir de leur climat et de leur terrain, les vaisseaux ont un plan technique, les personnages un insigne unique.
+- **Carte galactique** : toutes les planètes sur une carte zoomable, avec le trajet de chaque film.
+- **À l'échelle** : la flotte entière comparée en échelle logarithmique ou réelle, deux engins côte à côte, et la toise de tous les personnages.
+- **Duel** : deux adversaires, statistique par statistique.
+- **Chronologie** : ordre de sortie contre ordre de l'histoire, et la grille de présence des personnages par épisode.
+- **Recherche globale** : touche `/` ou `Ctrl/Cmd + K`.
 
-➜ npm i
+| Carte galactique | Fiche vaisseau |
+| --- | --- |
+| ![Carte](./docs/galaxie.png) | ![Fiche](./docs/fiche.png) |
 
-➜ parcel src/templates/index.html
+## Lancer le projet
 
-Enjoy ;)
+```bash
+npm install
+npm start
+```
+
+Le site s'ouvre sur http://localhost:1234. Pour une version de production : `npm run build`.
+
+## Technique
+
+- JavaScript sans framework, modules ES, [Parcel 2](https://parceljs.org) et LESS.
+- Les données viennent de `swapi.info` (avec `swapi.dev` en secours) et sont gardées 7 jours dans le `localStorage`.
+- Aucun visuel officiel : les planètes, plans et insignes sont tous générés par le code.
+
+## Avant / après
+
+La première version, réalisée pendant la formation :
+
+![Ancienne version](./docs/ancienne-version.png)
+
+---
+
+Projet de fan non officiel. Star Wars et les noms associés appartiennent à leurs ayants droit.

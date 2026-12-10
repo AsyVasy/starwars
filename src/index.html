@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>HoloNet · Archives galactiques</title>
+		<meta name="description" content="Explorez les personnages, planètes, vaisseaux et films de la saga à partir des données SWAPI : carte galactique, comparateurs de taille, duels et chronologie." />
+		<meta name="theme-color" content="#04060c" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="./styles/main.less" />
+	</head>
+
+	<body>
+		<canvas id="sky" aria-hidden="true"></canvas>
+
+		<div id="boot" role="status" aria-live="polite">
+			<div class="boot-box">
+				<div class="boot-title">HOLONET<span>archives galactiques</span></div>
+				<div class="boot-track"><div id="boot-bar"></div></div>
+				<ul id="boot-log"></ul>
+			</div>
+		</div>
+
+		<header class="topbar">
+			<a class="brand" href="#/" aria-label="Accueil HoloNet">
+				<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" /><circle cx="20" cy="20" r="9" /><path d="M20 1v8M20 31v8M1 20h8M31 20h8" /></svg>
+				<span>HOLO<b>NET</b></span>
+			</a>
+			<nav class="nav" aria-label="Navigation principale">
+				<a href="#/explorer/people">Archives</a>
+				<a href="#/galaxie">Galaxie</a>
+				<a href="#/echelle">Échelle</a>
+				<a href="#/duel">Duel</a>
+				<a href="#/chronologie">Chronologie</a>
+			</nav>
+			<button id="search-btn" class="search-btn" type="button">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
+				<span>Rechercher</span><kbd>/</kbd>
+			</button>
+			<button id="menu-btn" class="menu-btn" type="button" aria-label="Menu"><span></span><span></span></button>
+		</header>
+
+		<main id="view"></main>
+
+		<footer class="footer">
+			<p>Projet de fan non officiel, réalisé pour apprendre à utiliser une API. Données : <a href="https://swapi.info" target="_blank" rel="noopener">SWAPI</a>. Star Wars et les noms associés appartiennent à leurs ayants droit.</p>
+			<p class="muted">© <span id="year"></span> · Projet de formation, refondu en HoloNet</p>
+		</footer>
+
+		<div id="search" class="search" hidden>
+			<div class="search-box" role="dialog" aria-modal="true" aria-label="Recherche dans les archives">
+				<input id="search-input" type="search" placeholder="Rechercher un personnage, une planète, un vaisseau…" autocomplete="off" spellcheck="false" />
+				<ul id="search-results"></ul>
+				<p class="search-help"><kbd>↑</kbd><kbd>↓</kbd> naviguer · <kbd>Entrée</kbd> ouvrir · <kbd>Échap</kbd> fermer</p>
+			</div>
+		</div>
+
+		<script type="module" src="./js/main.js"></script>
+	</body>
+</html>
