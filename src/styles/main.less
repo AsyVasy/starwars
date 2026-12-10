@@ -295,7 +295,7 @@ kbd {
 /* ---------- mise en page ---------- */
 
 #view {
-	min-height: 70vh;
+	min-height: 100vh; // le pied de page reste sous la ligne de flottaison pendant le chargement
 	&.enter {
 		animation: viewIn 0.55s @ease both;
 	}
@@ -1606,6 +1606,8 @@ select {
 	}
 	a {
 		color: @cyan;
+		text-decoration: underline;
+		text-underline-offset: 2px;
 	}
 }
 
@@ -1975,4 +1977,49 @@ select {
 	font-family: @mono;
 	font-size: 11.5px;
 	color: @muted;
+}
+
+/* ---------- recherche de l'accueil ---------- */
+
+.hero-search {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	max-width: 520px;
+	margin: 0 0 22px;
+	padding: 0 14px;
+	height: 52px;
+	border: 1px solid @line;
+	border-radius: 12px;
+	background: rgba(8, 12, 22, 0.75);
+	transition: border-color 0.2s;
+	&:focus-within {
+		border-color: var(--accent);
+	}
+	svg {
+		width: 20px;
+		height: 20px;
+		fill: none;
+		stroke: @muted;
+		stroke-width: 2;
+		flex: none;
+	}
+	input {
+		flex: 1;
+		min-width: 0;
+		background: none;
+		border: 0;
+		outline: 0;
+		color: inherit;
+		font: inherit;
+		font-size: 17px;
+	}
+	kbd {
+		font-family: @mono;
+		font-size: 12px;
+		padding: 2px 7px;
+		border: 1px solid @line;
+		border-radius: 5px;
+		color: @muted;
+	}
 }

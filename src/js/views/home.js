@@ -45,6 +45,11 @@ export default function home(root, db) {
 			<p class="kicker">Terminal d’archives · accès public</p>
 			<h1 class="display">Toute une galaxie,<br/><span class="grad">en données.</span></h1>
 			<p class="lead">${db.people.length} personnages, ${db.planets.length} planètes, ${db.starships.length} vaisseaux et ${db.films.length} films, reliés entre eux. Explore les fiches, survole la carte galactique, ou compare les vaisseaux à l’échelle.</p>
+			<form class="hero-search" role="search" onsubmit="return false">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
+				<input id="hero-search" type="search" placeholder="Chercher un personnage, une planète, un vaisseau…" aria-label="Rechercher dans les archives" autocomplete="off" />
+				<kbd>/</kbd>
+			</form>
 			<div class="hero-cta">
 				<a class="btn primary" href="#/explorer/people">Ouvrir les archives</a>
 				<a class="btn" href="#/galaxie">Voir la carte galactique</a>

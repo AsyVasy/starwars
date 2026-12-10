@@ -106,6 +106,13 @@ addEventListener('hashchange', route);
 /* ---------- en-tête ---------- */
 
 $('#search-btn').addEventListener('click', () => openSearch());
+// Champ de l'accueil : la saisie ouvre la recherche globale avec le texte tapé.
+document.addEventListener('input', (e) => {
+	if (e.target.id !== 'hero-search') return;
+	const v = e.target.value;
+	e.target.value = '';
+	openSearch(v);
+});
 $('#menu-btn').addEventListener('click', () => $('.nav').classList.toggle('open'));
 addEventListener('keydown', (e) => {
 	const typing = /input|textarea|select/i.test(document.activeElement?.tagName || '');

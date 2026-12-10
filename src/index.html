@@ -8,7 +8,21 @@
 		<meta name="theme-color" content="#04060c" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+		<!-- Polices chargées sans bloquer le premier affichage -->
+		<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+		<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" /></noscript>
+		<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+		<link rel="canonical" href="https://holonet.louben.pro/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="HoloNet" />
+		<meta property="og:title" content="HoloNet · Archives galactiques" />
+		<meta property="og:description" content="Personnages, planètes, vaisseaux et films de Star Wars, reliés entre eux : fiches, carte galactique aux positions officielles, comparateur de tailles et chronologie." />
+		<meta property="og:url" content="https://holonet.louben.pro/" />
+		<meta property="og:image" content="./og.png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:locale" content="fr_FR" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="stylesheet" href="./styles/main.less" />
 	</head>
 
@@ -34,7 +48,7 @@
 				<a href="#/echelle">Échelle</a>
 				<a href="#/chronologie">Chronologie</a>
 			</nav>
-			<button id="search-btn" class="search-btn" type="button">
+			<button id="search-btn" class="search-btn" type="button" aria-label="Rechercher (touche /)">
 				<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
 				<span>Rechercher</span><kbd>/</kbd>
 			</button>
