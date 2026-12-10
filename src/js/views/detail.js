@@ -2,8 +2,40 @@ import { esc, fmt, percentile, num } from '../util';
 import { resolve, get, keyOf } from '../data';
 import { TYPES, STATS, INFO, RELS, statValue, statText, nameOf, filmLabel, tr, regionFr, unknown } from '../i18n';
 import GALAXY from '../../data/galaxy.json';
+import LINKS from '../../data/links.json';
 import { visual, hydrate, chip, href, card, imageOf, imageSource } from '../components';
 
+
+// Titres originaux des films absents de SWAPI (VII à IX, Rogue One, Solo).
+const FILM_TITLES = {
+	VII: 'The Force Awakens',
+	VIII: 'The Last Jedi',
+	IX: 'The Rise of Skywalker',
+	RO: 'Rogue One',
+	Solo: 'Solo',
+};
+const ROMAN_EP = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6 };
+const wikiUrl = (page) => `https://starwars.fandom.com/wiki/${encodeURIComponent(page.replace(/ /g, '_'))}`;
+
+/** Apparitions à l'écran, d'après Wookieepedia (films de toute la saga et séries). */
+function screenBlock(db, e) {
+	const l = LINKS.links[e._key];
+	if (!l || (!l.films.length && !l.series.length)) return '';
+	const films = l.films.map((f) => {
+		const swapi = ROMAN_EP[f] && db.films.find((x) => x.episode_id === ROMAN_EP[f]);
+		if (swapi) return chip(swapi);
+		const label = f === 'RO' || f === 'Solo' ? FILM_TITLES[f] : `Épisode ${f} · ${FILM_TITLES[f]}`;
+		return `<span class="chip t-films static"><i class="glyph">▶</i>${label}</span>`;
+	});
+	const series = l.series.map(
+		(s) => `<li><strong>${esc(s.name)}</strong><span>${s.episodes} épisode${s.episodes > 1 ? 's' : ''}</span></li>`
+	);
+	return `<section class="panel wide"><h2 class="panel-title">À l’écran</h2>
+		${films.length ? `<div class="rel"><h3>Films <small>${films.length}</small></h3><div class="chips">${films.join('')}</div></div>` : ''}
+		${series.length ? `<div class="rel"><h3>Séries <small>${series.length}</small></h3><ul class="series-list">${series.join('')}</ul></div>` : ''}
+		<p class="source">Source : <a href="${wikiUrl(l.wiki)}" target="_blank" rel="noopener">Wookieepedia, « ${esc(l.wiki)} » ↗</a>. Apparitions directes, y compris hologrammes, visions et flash-back ; les simples mentions ne sont pas comptées.</p>
+	</section>`;
+}
 
 function statBlock(db, e) {
 	const stats = STATS[e._type];
@@ -145,6 +177,7 @@ export default function detail(root, db, { type, id }) {
 				<p class="lead">${esc(subtitle)}</p>
 				<div class="hero-cta">
 					${type === 'starships' || type === 'vehicles' ? `<a class="btn primary" href="#/echelle">Comparer les tailles</a>` : ''}
+					${LINKS.links[e._key]?.databank ? `<a class="btn" href="https://www.starwars.com/databank/${LINKS.links[e._key].databank}" target="_blank" rel="noopener">Fiche officielle StarWars.com ↗</a>` : ''}
 					${type === 'planets' && GALAXY.planets[e._name] ? `<a class="btn primary" href="#/galaxie/${e._id}">Voir sur la carte</a>` : ''}
 				</div>
 			</div>
@@ -155,6 +188,7 @@ export default function detail(root, db, { type, id }) {
 			${type === 'starships' || type === 'vehicles' ? sizeFacts(db, e) : ''}
 			${relBlock(db, e)}
 			${type === 'people' ? companions(db, e) : ''}
+			${screenBlock(db, e)}
 			${type === 'films' ? newcomers(db, e) : ''}
 		</div>
 		<nav class="pager">

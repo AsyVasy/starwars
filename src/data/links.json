@@ -1,0 +1,4808 @@
+{
+	"sources": {
+		"databank": "StarWars.com Databank",
+		"appearances": "Wookieepedia, section « Appearances » (mentions exclues)"
+	},
+	"links": {
+		"people/1": {
+			"wiki": "Luke Skywalker",
+			"films": [
+				"III",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 2
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 3
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				}
+			],
+			"databank": "luke-skywalker"
+		},
+		"people/2": {
+			"wiki": "C-3PO",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 21
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Resistance",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 2
+				}
+			],
+			"databank": "c-3po"
+		},
+		"people/3": {
+			"wiki": "R2-D2",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 52
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				}
+			],
+			"databank": "r2-d2"
+		},
+		"people/4": {
+			"wiki": "Anakin Skywalker",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 110
+				},
+				{
+					"name": "Rebels",
+					"episodes": 6
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 6
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 4
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 2
+				}
+			],
+			"databank": "darth-vader"
+		},
+		"people/5": {
+			"wiki": "Leia Skywalker Organa Solo",
+			"films": [
+				"III",
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "Resistance",
+					"episodes": 3
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 6
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				}
+			],
+			"databank": "leia-organa"
+		},
+		"people/6": {
+			"wiki": "Owen Lars",
+			"films": [
+				"II",
+				"III",
+				"IV"
+			],
+			"series": [
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				}
+			],
+			"databank": "owen-lars"
+		},
+		"people/7": {
+			"wiki": "Beru Whitesun Lars",
+			"films": [
+				"II",
+				"III",
+				"IV"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				}
+			],
+			"databank": "beru-lars"
+		},
+		"people/8": {
+			"wiki": "R5-D4",
+			"films": [
+				"II",
+				"IV"
+			],
+			"series": [
+				{
+					"name": "The Mandalorian",
+					"episodes": 9
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				}
+			],
+			"databank": "r5-d4"
+		},
+		"people/9": {
+			"wiki": "Biggs Darklighter",
+			"films": [
+				"IV"
+			],
+			"series": [],
+			"databank": "biggs-darklighter"
+		},
+		"people/10": {
+			"wiki": "Obi-Wan Kenobi",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 92
+				},
+				{
+					"name": "Rebels",
+					"episodes": 3
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 6
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 1
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 1
+				}
+			],
+			"databank": "obi-wan-kenobi"
+		},
+		"people/11": {
+			"wiki": "Anakin Skywalker",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 110
+				},
+				{
+					"name": "Rebels",
+					"episodes": 6
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 6
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 4
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 2
+				}
+			],
+			"databank": "anakin-skywalker"
+		},
+		"people/12": {
+			"wiki": "Wilhuff Tarkin",
+			"films": [
+				"III",
+				"RO",
+				"IV",
+				"VIII"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				},
+				{
+					"name": "Rebels",
+					"episodes": 6
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 8
+				}
+			],
+			"databank": "grand-moff-tarkin"
+		},
+		"people/13": {
+			"wiki": "Chewbacca",
+			"films": [
+				"III",
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				}
+			],
+			"databank": "chewbacca"
+		},
+		"people/14": {
+			"wiki": "Han Solo",
+			"films": [
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				}
+			],
+			"databank": "han-solo"
+		},
+		"people/15": {
+			"wiki": "Greedo",
+			"films": [
+				"I",
+				"IV"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				}
+			],
+			"databank": "greedo"
+		},
+		"people/16": {
+			"wiki": "Jabba Desilijic Tiure",
+			"films": [
+				"I",
+				"IV",
+				"VI",
+				"VII"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 6
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 1
+				}
+			],
+			"databank": "jabba-the-hutt"
+		},
+		"people/18": {
+			"wiki": "Wedge Antilles",
+			"films": [
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 5
+				}
+			],
+			"databank": "wedge-antilles"
+		},
+		"people/19": {
+			"wiki": "Jek Tono Porkins",
+			"films": [
+				"RO",
+				"IV"
+			],
+			"series": [],
+			"databank": "jek-porkins"
+		},
+		"people/20": {
+			"wiki": "Yoda",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 65
+				},
+				{
+					"name": "Rebels",
+					"episodes": 3
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 2
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 12
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 1
+				}
+			],
+			"databank": "yoda"
+		},
+		"people/21": {
+			"wiki": "Darth Sidious",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"V",
+				"VI",
+				"VII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 47
+				},
+				{
+					"name": "Rebels",
+					"episodes": 5
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 3
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 1
+				}
+			],
+			"databank": "emperor-palpatine-darth-sidious"
+		},
+		"people/22": {
+			"wiki": "Boba Fett",
+			"films": [
+				"II",
+				"IV",
+				"V",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 5
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 6
+				}
+			],
+			"databank": "boba-fett"
+		},
+		"people/23": {
+			"wiki": "IG-88B",
+			"films": [
+				"V"
+			],
+			"series": [],
+			"databank": "ig-88"
+		},
+		"people/24": {
+			"wiki": "Bossk'wassak'Cradossk",
+			"films": [
+				"V",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				}
+			],
+			"databank": "bossk"
+		},
+		"people/25": {
+			"wiki": "Landonis Balthazar Calrissian",
+			"films": [
+				"Solo",
+				"V",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 3
+				}
+			],
+			"databank": "lando-calrissian"
+		},
+		"people/26": {
+			"wiki": "Lobot",
+			"films": [
+				"V"
+			],
+			"series": [],
+			"databank": "lobot"
+		},
+		"people/27": {
+			"wiki": "Gial Ackbar",
+			"films": [
+				"VI",
+				"VII",
+				"VIII"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 2
+				}
+			],
+			"databank": "admiral-ackbar"
+		},
+		"people/28": {
+			"wiki": "Mon Mothma",
+			"films": [
+				"III",
+				"RO",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 15
+				},
+				{
+					"name": "Rebels",
+					"episodes": 6
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 17
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 3
+				}
+			],
+			"databank": "mon-mothma"
+		},
+		"people/29": {
+			"wiki": "Arvel Crynyd",
+			"films": [
+				"VI"
+			],
+			"series": []
+		},
+		"people/30": {
+			"wiki": "Wicket Wystri Warrick",
+			"films": [
+				"VI",
+				"IX"
+			],
+			"series": [],
+			"databank": "wicket-w-warrick"
+		},
+		"people/31": {
+			"wiki": "Nien Nunb",
+			"films": [
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [],
+			"databank": "nien-nunb"
+		},
+		"people/32": {
+			"wiki": "Qui-Gon Jinn",
+			"films": [
+				"I",
+				"II",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 3
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 2
+				}
+			],
+			"databank": "qui-gon-jinn"
+		},
+		"people/33": {
+			"wiki": "Nute Gunray",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 8
+				}
+			],
+			"databank": "nute-gunray"
+		},
+		"people/34": {
+			"wiki": "Finis Valorum",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				}
+			],
+			"databank": "supreme-chancellor-valorum"
+		},
+		"people/35": {
+			"wiki": "Padmé Amidala Naberrie",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 39
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				}
+			],
+			"databank": "padme-amidala"
+		},
+		"people/36": {
+			"wiki": "Jar Jar Binks",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 14
+				}
+			],
+			"databank": "jar-jar-binks"
+		},
+		"people/37": {
+			"wiki": "Roos Tarpals",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				}
+			],
+			"databank": "general-tarpals"
+		},
+		"people/38": {
+			"wiki": "Rugor Nass",
+			"films": [
+				"I",
+				"III"
+			],
+			"series": [],
+			"databank": "boss-nass"
+		},
+		"people/39": {
+			"wiki": "Ric Olié",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "ric-olie"
+		},
+		"people/40": {
+			"wiki": "Watto",
+			"films": [
+				"I",
+				"II"
+			],
+			"series": [],
+			"databank": "watto"
+		},
+		"people/41": {
+			"wiki": "Sebulba",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				}
+			],
+			"databank": "sebulba"
+		},
+		"people/42": {
+			"wiki": "Quarsh Panaka",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "captain-panaka"
+		},
+		"people/43": {
+			"wiki": "Shmi Skywalker Lars",
+			"films": [
+				"I",
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				}
+			],
+			"databank": "shmi-skywalker-lars"
+		},
+		"people/44": {
+			"wiki": "Maul",
+			"films": [
+				"I",
+				"Solo"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 12
+				},
+				{
+					"name": "Rebels",
+					"episodes": 4
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 10
+				}
+			],
+			"databank": "maul"
+		},
+		"people/45": {
+			"wiki": "Bib Fortuna",
+			"films": [
+				"I",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				}
+			],
+			"databank": "bib-fortuna"
+		},
+		"people/46": {
+			"wiki": "Aayla Secura",
+			"films": [
+				"II",
+				"III",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 12
+				}
+			],
+			"databank": "aayla-secura"
+		},
+		"people/47": {
+			"wiki": "Ratts Tyerell",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "ratts-tyerell"
+		},
+		"people/48": {
+			"wiki": "Dud Bolt",
+			"films": [
+				"I",
+				"II"
+			],
+			"series": []
+		},
+		"people/49": {
+			"wiki": "Gasgano",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "gasgano"
+		},
+		"people/50": {
+			"wiki": "Ben Quadinaros",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				}
+			],
+			"databank": "ben-quadinaros"
+		},
+		"people/51": {
+			"wiki": "Mace Windu",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 65
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 2
+				}
+			],
+			"databank": "mace-windu"
+		},
+		"people/52": {
+			"wiki": "Ki-Adi-Mundi",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 28
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 1
+				}
+			],
+			"databank": "ki-adi-mundi"
+		},
+		"people/53": {
+			"wiki": "Kit Fisto",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 30
+				}
+			],
+			"databank": "kit-fisto"
+		},
+		"people/54": {
+			"wiki": "Eeth Koth",
+			"films": [
+				"I",
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 15
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				}
+			],
+			"databank": "eeth-koth"
+		},
+		"people/55": {
+			"wiki": "Adi Gallia",
+			"films": [
+				"I",
+				"II",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 16
+				}
+			],
+			"databank": "adi-gallia"
+		},
+		"people/56": {
+			"wiki": "Saesee Tiin",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 21
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 2
+				}
+			],
+			"databank": "saesee-tiin"
+		},
+		"people/57": {
+			"wiki": "Yarael Poof",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "yarael-poof"
+		},
+		"people/58": {
+			"wiki": "Plo Koon",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 46
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 2
+				}
+			],
+			"databank": "plo-koon"
+		},
+		"people/59": {
+			"wiki": "Mas Amedda",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 16
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				}
+			],
+			"databank": "mas-amedda"
+		},
+		"people/60": {
+			"wiki": "Gregar Typho",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				}
+			],
+			"databank": "captain-typho"
+		},
+		"people/61": {
+			"wiki": "Cordé",
+			"films": [
+				"II"
+			],
+			"series": []
+		},
+		"people/62": {
+			"wiki": "Cliegg Lars",
+			"films": [
+				"II"
+			],
+			"series": [],
+			"databank": "cliegg-lars"
+		},
+		"people/63": {
+			"wiki": "Poggle the Lesser",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				}
+			],
+			"databank": "poggle-the-lesser"
+		},
+		"people/64": {
+			"wiki": "Luminara Unduli",
+			"films": [
+				"II",
+				"III",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 16
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				}
+			],
+			"databank": "luminara-unduli"
+		},
+		"people/65": {
+			"wiki": "Barriss Offee",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 13
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 3
+				}
+			],
+			"databank": "barriss-offee"
+		},
+		"people/66": {
+			"wiki": "Dormé",
+			"films": [
+				"II"
+			],
+			"series": [],
+			"databank": "dorme"
+		},
+		"people/67": {
+			"wiki": "Dooku",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 55
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 3
+				}
+			],
+			"databank": "count-dooku"
+		},
+		"people/68": {
+			"wiki": "Bail Prestor Organa",
+			"films": [
+				"II",
+				"III",
+				"RO"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 20
+				},
+				{
+					"name": "Rebels",
+					"episodes": 6
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 3
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 3
+				}
+			],
+			"databank": "bail-organa"
+		},
+		"people/69": {
+			"wiki": "Jango Fett",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				}
+			],
+			"databank": "jango-fett"
+		},
+		"people/70": {
+			"wiki": "Zam Wesell",
+			"films": [
+				"II"
+			],
+			"series": [],
+			"databank": "zam-wesell"
+		},
+		"people/71": {
+			"wiki": "Dexter Jettster",
+			"films": [
+				"II"
+			],
+			"series": [],
+			"databank": "dexter-jettster"
+		},
+		"people/72": {
+			"wiki": "Lama Su",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 6
+				}
+			],
+			"databank": "lama-su"
+		},
+		"people/73": {
+			"wiki": "Taun We",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				}
+			],
+			"databank": "taun-we"
+		},
+		"people/74": {
+			"wiki": "Jocasta Nu",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 5
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 2
+				}
+			],
+			"databank": "jocasta-nu"
+		},
+		"people/75": {
+			"wiki": "R4-P17",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 5
+				}
+			],
+			"databank": "r4-p17"
+		},
+		"people/76": {
+			"wiki": "Wat Tambor",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				}
+			],
+			"databank": "wat-tambor"
+		},
+		"people/77": {
+			"wiki": "San Hill",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [],
+			"databank": "san-hill"
+		},
+		"people/78": {
+			"wiki": "Shaak Ti",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 20
+				}
+			],
+			"databank": "shaak-ti"
+		},
+		"people/79": {
+			"wiki": "Grievous",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 27
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				}
+			],
+			"databank": "general-grievous"
+		},
+		"people/80": {
+			"wiki": "Tarfful",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				}
+			],
+			"databank": "tarfful"
+		},
+		"people/81": {
+			"wiki": "Raymus Antilles",
+			"films": [
+				"III",
+				"RO",
+				"IV"
+			],
+			"series": [],
+			"databank": "captain-antilles"
+		},
+		"people/82": {
+			"wiki": "Sly Moore",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [],
+			"databank": "sly-moore"
+		},
+		"people/83": {
+			"wiki": "Tion Medon",
+			"films": [
+				"III"
+			],
+			"series": [],
+			"databank": "tion-medon"
+		},
+		"planets/1": {
+			"wiki": "Tatooine",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"IV",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 12
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "Resistance",
+					"episodes": 1
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 5
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 7
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 3
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 1
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "tatooine"
+		},
+		"planets/2": {
+			"wiki": "Alderaan",
+			"films": [
+				"III",
+				"IV"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 5
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				}
+			],
+			"databank": "alderaan"
+		},
+		"planets/3": {
+			"wiki": "Yavin IV",
+			"films": [
+				"RO",
+				"IV",
+				"V"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 4
+				},
+				{
+					"name": "Andor",
+					"episodes": 6
+				}
+			],
+			"databank": "yavin-4"
+		},
+		"planets/4": {
+			"wiki": "Hoth",
+			"films": [
+				"V"
+			],
+			"series": [
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "hoth"
+		},
+		"planets/5": {
+			"wiki": "Dagobah",
+			"films": [
+				"III",
+				"V",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Resistance",
+					"episodes": 1
+				}
+			],
+			"databank": "dagobah"
+		},
+		"planets/6": {
+			"wiki": "Bespin",
+			"films": [
+				"V",
+				"VI",
+				"VII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "bespin"
+		},
+		"planets/7": {
+			"wiki": "Endor",
+			"films": [
+				"VI",
+				"VII",
+				"IX"
+			],
+			"series": [],
+			"databank": "endor"
+		},
+		"planets/8": {
+			"wiki": "Naboo",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 1
+				}
+			],
+			"databank": "naboo"
+		},
+		"planets/9": {
+			"wiki": "Coruscant",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 75
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 4
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 9
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 3
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 3
+				},
+				{
+					"name": "Andor",
+					"episodes": 20
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 2
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 4
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 2
+				}
+			],
+			"databank": "coruscant"
+		},
+		"planets/10": {
+			"wiki": "Kamino",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 8
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 3
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "kamino"
+		},
+		"planets/11": {
+			"wiki": "Geonosis",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				}
+			],
+			"databank": "geonosis"
+		},
+		"planets/12": {
+			"wiki": "Utapau",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				}
+			],
+			"databank": "utapau"
+		},
+		"planets/13": {
+			"wiki": "Mustafar",
+			"films": [
+				"III",
+				"RO",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 5
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				}
+			],
+			"databank": "mustafar"
+		},
+		"planets/14": {
+			"wiki": "Kashyyyk",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 1
+				}
+			],
+			"databank": "kashyyyk"
+		},
+		"planets/15": {
+			"wiki": "Polis Massa",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				}
+			],
+			"databank": "polis-massa"
+		},
+		"planets/16": {
+			"wiki": "Mygeeto",
+			"films": [
+				"III"
+			],
+			"series": [],
+			"databank": "mygeeto"
+		},
+		"planets/17": {
+			"wiki": "Felucia",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 6
+				}
+			],
+			"databank": "felucia"
+		},
+		"planets/18": {
+			"wiki": "Cato Neimoidia",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				}
+			],
+			"databank": "cato-neimoidia"
+		},
+		"planets/19": {
+			"wiki": "Saleucami",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				}
+			],
+			"databank": "saleucami"
+		},
+		"planets/20": {
+			"wiki": "Stewjon",
+			"films": [],
+			"series": [],
+			"databank": "stewjon"
+		},
+		"planets/21": {
+			"wiki": "Eriadu",
+			"films": [],
+			"series": [
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "eriadu"
+		},
+		"planets/22": {
+			"wiki": "Corellia",
+			"films": [
+				"Solo"
+			],
+			"series": [
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "corellia"
+		},
+		"planets/23": {
+			"wiki": "Rodia",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				}
+			],
+			"databank": "rodia"
+		},
+		"planets/24": {
+			"wiki": "Nal Hutta",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				}
+			],
+			"databank": "nal-hutta"
+		},
+		"planets/25": {
+			"wiki": "Dantooine",
+			"films": [],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Resistance",
+					"episodes": 1
+				}
+			],
+			"databank": "dantooine"
+		},
+		"planets/26": {
+			"wiki": "Bestine IV",
+			"films": [],
+			"series": []
+		},
+		"planets/27": {
+			"wiki": "Ord Mantell",
+			"films": [],
+			"series": [
+				{
+					"name": "The Bad Batch",
+					"episodes": 12
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				}
+			],
+			"databank": "ord-mantell"
+		},
+		"planets/29": {
+			"wiki": "Trandosha",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				}
+			],
+			"databank": "trandosha"
+		},
+		"planets/30": {
+			"wiki": "Socorro",
+			"films": [],
+			"series": []
+		},
+		"planets/31": {
+			"wiki": "Mon Cala",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				}
+			],
+			"databank": "mon-cala"
+		},
+		"planets/32": {
+			"wiki": "Chandrila",
+			"films": [],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 3
+				}
+			],
+			"databank": "chandrila"
+		},
+		"planets/33": {
+			"wiki": "Sullust",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				}
+			],
+			"databank": "sullust"
+		},
+		"planets/34": {
+			"wiki": "Toydaria",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				}
+			],
+			"databank": "toydaria"
+		},
+		"planets/35": {
+			"wiki": "Malastare",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "malastare"
+		},
+		"planets/36": {
+			"wiki": "Dathomir",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 1
+				}
+			],
+			"databank": "dathomir"
+		},
+		"planets/37": {
+			"wiki": "Ryloth",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 8
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 3
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				}
+			],
+			"databank": "ryloth"
+		},
+		"planets/38": {
+			"wiki": "Aleen Minor",
+			"films": [],
+			"series": []
+		},
+		"planets/39": {
+			"wiki": "Vulpter",
+			"films": [],
+			"series": []
+		},
+		"planets/40": {
+			"wiki": "Troiken",
+			"films": [],
+			"series": []
+		},
+		"planets/41": {
+			"wiki": "Tund",
+			"films": [],
+			"series": [],
+			"databank": "tund-system"
+		},
+		"planets/42": {
+			"wiki": "Haruun Kal",
+			"films": [],
+			"series": []
+		},
+		"planets/43": {
+			"wiki": "Cerea",
+			"films": [],
+			"series": [],
+			"databank": "cerea"
+		},
+		"planets/44": {
+			"wiki": "Glee Anselm",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 6
+				}
+			],
+			"databank": "glee-anselm"
+		},
+		"planets/45": {
+			"wiki": "Iridonia",
+			"films": [],
+			"series": []
+		},
+		"planets/46": {
+			"wiki": "Tholoth",
+			"films": [],
+			"series": []
+		},
+		"planets/47": {
+			"wiki": "Iktotch",
+			"films": [],
+			"series": []
+		},
+		"planets/48": {
+			"wiki": "Quermia",
+			"films": [],
+			"series": [
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 1
+				}
+			]
+		},
+		"planets/49": {
+			"wiki": "Dorin",
+			"films": [],
+			"series": [],
+			"databank": "dorin"
+		},
+		"planets/50": {
+			"wiki": "Champala",
+			"films": [],
+			"series": [
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			]
+		},
+		"planets/51": {
+			"wiki": "Mirial",
+			"films": [],
+			"series": []
+		},
+		"planets/52": {
+			"wiki": "Serenno",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 13
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				}
+			],
+			"databank": "serenno"
+		},
+		"planets/53": {
+			"wiki": "Concord Dawn",
+			"films": [],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				}
+			],
+			"databank": "concord-dawn"
+		},
+		"planets/54": {
+			"wiki": "Zolan",
+			"films": [],
+			"series": []
+		},
+		"planets/55": {
+			"wiki": "Ojom",
+			"films": [],
+			"series": []
+		},
+		"planets/56": {
+			"wiki": "Skako",
+			"films": [],
+			"series": [
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			]
+		},
+		"planets/57": {
+			"wiki": "Muunilinst",
+			"films": [],
+			"series": []
+		},
+		"planets/58": {
+			"wiki": "Shili",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				}
+			]
+		},
+		"planets/59": {
+			"wiki": "Kalee",
+			"films": [],
+			"series": []
+		},
+		"planets/60": {
+			"wiki": "Umbara",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 6
+				}
+			],
+			"databank": "umbara"
+		},
+		"starships/2": {
+			"wiki": "CR90 corvette",
+			"films": [
+				"RO",
+				"IV",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				},
+				{
+					"name": "Rebels",
+					"episodes": 24
+				},
+				{
+					"name": "Resistance",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 3
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			]
+		},
+		"starships/3": {
+			"wiki": "Star Destroyer",
+			"films": [
+				"III",
+				"RO",
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 71
+				},
+				{
+					"name": "Rebels",
+					"episodes": 33
+				},
+				{
+					"name": "Resistance",
+					"episodes": 14
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 13
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 2
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 4
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 1
+				}
+			],
+			"databank": "imperial-star-destroyer"
+		},
+		"starships/5": {
+			"wiki": "Sentinel-class landing craft",
+			"films": [
+				"IV"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 23
+				}
+			],
+			"databank": "imperial-sentinel-class-shuttle"
+		},
+		"starships/9": {
+			"wiki": "Death Star",
+			"films": [
+				"II",
+				"III",
+				"RO",
+				"IV",
+				"VI",
+				"VII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 2
+				}
+			],
+			"databank": "death-star"
+		},
+		"starships/10": {
+			"wiki": "Millennium Falcon",
+			"films": [
+				"III",
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [],
+			"databank": "millennium-falcon"
+		},
+		"starships/11": {
+			"wiki": "BTL Y-wing starfighter",
+			"films": [
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 29
+				},
+				{
+					"name": "Rebels",
+					"episodes": 10
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 2
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 3
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 7
+				}
+			],
+			"databank": "y-wing-starfighter"
+		},
+		"starships/12": {
+			"wiki": "T-65B X-wing starfighter",
+			"films": [
+				"RO",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "Resistance",
+					"episodes": 2
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 6
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 3
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 3
+				}
+			],
+			"databank": "x-wing-starfighter"
+		},
+		"starships/13": {
+			"wiki": "TIE Advanced x1",
+			"films": [
+				"IV"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 2
+				}
+			]
+		},
+		"starships/15": {
+			"wiki": "Executor",
+			"films": [
+				"V",
+				"VI"
+			],
+			"series": [],
+			"databank": "executor"
+		},
+		"starships/17": {
+			"wiki": "GR-75 medium transport",
+			"films": [
+				"RO",
+				"V",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 3
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				}
+			],
+			"databank": "gr-75-medium-transport"
+		},
+		"starships/21": {
+			"wiki": "Slave I",
+			"films": [
+				"II",
+				"V"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 5
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 3
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 5
+				}
+			],
+			"databank": "boba-fetts-starship"
+		},
+		"starships/22": {
+			"wiki": "Lambda-class T-4a shuttle",
+			"films": [
+				"RO",
+				"V",
+				"VI",
+				"VII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Resistance",
+					"episodes": 8
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 2
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 3
+				},
+				{
+					"name": "Andor",
+					"episodes": 4
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 1
+				}
+			],
+			"databank": "imperial-shuttle"
+		},
+		"starships/23": {
+			"wiki": "EF76 Nebulon-B escort frigate",
+			"films": [
+				"RO",
+				"V",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 3
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 2
+				}
+			],
+			"databank": "nebulon-b-frigate"
+		},
+		"starships/27": {
+			"wiki": "MC80A Home One Type Heavy Star Cruiser/Legends",
+			"films": [
+				"VI"
+			],
+			"series": []
+		},
+		"starships/28": {
+			"wiki": "RZ-1 A-wing interceptor",
+			"films": [
+				"VI"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 22
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 4
+				}
+			],
+			"databank": "a-wing-fighter"
+		},
+		"starships/29": {
+			"wiki": "A/SF-01 B-wing starfighter",
+			"films": [
+				"VI"
+			],
+			"series": [
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "b-wing-fighter"
+		},
+		"starships/31": {
+			"wiki": "Consular-class light cruiser",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 33
+				}
+			],
+			"databank": "republic-cruiser"
+		},
+		"starships/32": {
+			"wiki": "Lucrehulk-class battleship",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 13
+				}
+			],
+			"databank": "trade-federation-battleship"
+		},
+		"starships/39": {
+			"wiki": "N-1 starfighter",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				},
+				{
+					"name": "Resistance",
+					"episodes": 4
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 5
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 3
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				}
+			],
+			"databank": "naboo-n-1-starfighter"
+		},
+		"starships/40": {
+			"wiki": "Naboo Royal Starship",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "naboo-royal-starship"
+		},
+		"starships/41": {
+			"wiki": "Scimitar",
+			"films": [
+				"I"
+			],
+			"series": []
+		},
+		"starships/43": {
+			"wiki": "J-type diplomatic barge",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				}
+			]
+		},
+		"starships/47": {
+			"wiki": "AA-9 Freighter-Liner",
+			"films": [
+				"II"
+			],
+			"series": [],
+			"databank": "aa-9-coruscant-freighter"
+		},
+		"starships/48": {
+			"wiki": "Delta-7 Aethersprite-class light interceptor",
+			"films": [
+				"II",
+				"III",
+				"RO"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				}
+			],
+			"databank": "delta-7-jedi-starfighter"
+		},
+		"starships/49": {
+			"wiki": "H-type Nubian yacht",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				}
+			],
+			"databank": "h-type-nubian-yacht"
+		},
+		"starships/52": {
+			"wiki": "Acclamator-class transgalactic military assault ship",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 30
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				}
+			]
+		},
+		"starships/58": {
+			"wiki": "Solar sailer",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 8
+				}
+			],
+			"databank": "solar-sailer"
+		},
+		"starships/59": {
+			"wiki": "Providence-class Dreadnought",
+			"films": [
+				"III",
+				"RO"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 31
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 3
+				}
+			]
+		},
+		"starships/61": {
+			"wiki": "Theta-class T-2c shuttle",
+			"films": [
+				"III"
+			],
+			"series": []
+		},
+		"starships/63": {
+			"wiki": "Venator-class Star Destroyer",
+			"films": [
+				"III",
+				"RO"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 71
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 16
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 1
+				}
+			],
+			"databank": "venator-class-star-destroyer"
+		},
+		"starships/64": {
+			"wiki": "J-type Naboo star skiff",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				}
+			]
+		},
+		"starships/65": {
+			"wiki": "Eta-2 Actis-class light interceptor",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				}
+			],
+			"databank": "eta-2-jedi-starfighter"
+		},
+		"starships/66": {
+			"wiki": "Aggressive ReConnaissance-170 starfighter",
+			"films": [
+				"III",
+				"RO"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 18
+				},
+				{
+					"name": "Rebels",
+					"episodes": 3
+				}
+			],
+			"databank": "arc-170-starfighter"
+		},
+		"starships/68": {
+			"wiki": "Munificent-class star frigate",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 48
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				}
+			]
+		},
+		"starships/74": {
+			"wiki": "Belbullab-22 heavy starfighter",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 5
+				}
+			]
+		},
+		"starships/75": {
+			"wiki": "Alpha-3 Nimbus-class V-wing starfighter",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 20
+				}
+			],
+			"databank": "v-wing-fighter"
+		},
+		"vehicles/4": {
+			"wiki": "Sandcrawler",
+			"films": [
+				"I",
+				"II",
+				"IV",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Mandalorian",
+					"episodes": 2
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 1
+				}
+			],
+			"databank": "sandcrawler"
+		},
+		"vehicles/6": {
+			"wiki": "T-16 skyhopper",
+			"films": [
+				"II",
+				"IV",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "Resistance",
+					"episodes": 2
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				}
+			],
+			"databank": "t-16-skyhopper"
+		},
+		"vehicles/7": {
+			"wiki": "X-34 landspeeder",
+			"films": [
+				"I",
+				"IV"
+			],
+			"series": [],
+			"databank": "x-34-landspeeder"
+		},
+		"vehicles/8": {
+			"wiki": "TIE/ln space superiority starfighter",
+			"films": [
+				"II",
+				"RO",
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 42
+				},
+				{
+					"name": "Resistance",
+					"episodes": 14
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 4
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				},
+				{
+					"name": "Andor",
+					"episodes": 7
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 3
+				}
+			],
+			"databank": "tie-fighter"
+		},
+		"vehicles/14": {
+			"wiki": "Snowspeeder",
+			"films": [
+				"V"
+			],
+			"series": [],
+			"databank": "snowspeeder"
+		},
+		"vehicles/16": {
+			"wiki": "TIE/sa tactical bomber",
+			"films": [
+				"RO",
+				"V",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 7
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 3
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 1
+				}
+			],
+			"databank": "tie-bomber"
+		},
+		"vehicles/18": {
+			"wiki": "All Terrain Armored Transport",
+			"films": [
+				"V",
+				"VI",
+				"VII",
+				"VIII"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 9
+				},
+				{
+					"name": "Resistance",
+					"episodes": 7
+				}
+			],
+			"databank": "at-at-walker"
+		},
+		"vehicles/19": {
+			"wiki": "All Terrain Scout Transport",
+			"films": [
+				"RO",
+				"V",
+				"VI",
+				"VIII"
+			],
+			"series": [
+				{
+					"name": "Resistance",
+					"episodes": 1
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 2
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				}
+			],
+			"databank": "at-st-walker"
+		},
+		"vehicles/20": {
+			"wiki": "Storm IV Twin-Pod cloud car",
+			"films": [
+				"V",
+				"VI"
+			],
+			"series": [],
+			"databank": "cloud-car"
+		},
+		"vehicles/24": {
+			"wiki": "Sail barge",
+			"films": [
+				"VI"
+			],
+			"series": [
+				{
+					"name": "Resistance",
+					"episodes": 7
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 1
+				}
+			],
+			"databank": "the-khetanna-jabba-s-sail-barge"
+		},
+		"vehicles/25": {
+			"wiki": "Bantha-II cargo skiff",
+			"films": [
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				}
+			],
+			"databank": "desert-skiff"
+		},
+		"vehicles/26": {
+			"wiki": "TIE/IN interceptor",
+			"films": [
+				"RO",
+				"VI",
+				"VIII"
+			],
+			"series": [
+				{
+					"name": "Rebels",
+					"episodes": 3
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 3
+				}
+			],
+			"databank": "tie-interceptor"
+		},
+		"vehicles/30": {
+			"wiki": "74-Z speeder bike",
+			"films": [
+				"II",
+				"III",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Mandalorian",
+					"episodes": 3
+				},
+				{
+					"name": "Andor",
+					"episodes": 2
+				}
+			],
+			"databank": "speeder-bike"
+		},
+		"vehicles/33": {
+			"wiki": "Vulture-class starfighter",
+			"films": [
+				"I",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 39
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				}
+			],
+			"databank": "vulture-droid"
+		},
+		"vehicles/34": {
+			"wiki": "Multi-Troop Transport",
+			"films": [
+				"I",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 11
+				}
+			]
+		},
+		"vehicles/35": {
+			"wiki": "Armored Assault Tank Mk I",
+			"films": [
+				"I",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 29
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 4
+				}
+			],
+			"databank": "aat"
+		},
+		"vehicles/36": {
+			"wiki": "Single Trooper Aerial Platform",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				}
+			],
+			"databank": "stap"
+		},
+		"vehicles/37": {
+			"wiki": "C-9979 landing craft",
+			"films": [
+				"I",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 20
+				}
+			],
+			"databank": "trade-federation-landing-ship"
+		},
+		"vehicles/38": {
+			"wiki": "Tribubble bongo",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 1
+				}
+			],
+			"databank": "gungan-bongo-submarine"
+		},
+		"vehicles/42": {
+			"wiki": "FC-20 speeder bike",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "sith-speeder"
+		},
+		"vehicles/44": {
+			"wiki": "Zephyr-G swoop",
+			"films": [
+				"II"
+			],
+			"series": []
+		},
+		"vehicles/45": {
+			"wiki": "Koro-2 all-environment exodrive airspeeder",
+			"films": [
+				"II"
+			],
+			"series": []
+		},
+		"vehicles/46": {
+			"wiki": "XJ-6 airspeeder",
+			"films": [
+				"II"
+			],
+			"series": [],
+			"databank": "xj-6-airspeeder"
+		},
+		"vehicles/50": {
+			"wiki": "Low Altitude Assault Transport/infantry",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 72
+				},
+				{
+					"name": "Rebels",
+					"episodes": 4
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 11
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 1
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 6
+				}
+			],
+			"databank": "republic-attack-gunship"
+		},
+		"vehicles/51": {
+			"wiki": "Low Altitude Assault Transport/carrier",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 14
+				}
+			]
+		},
+		"vehicles/53": {
+			"wiki": "All Terrain Tactical Enforcer",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 38
+				},
+				{
+					"name": "Rebels",
+					"episodes": 5
+				},
+				{
+					"name": "Resistance",
+					"episodes": 3
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 4
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 1
+				}
+			],
+			"databank": "at-te-walker"
+		},
+		"vehicles/54": {
+			"wiki": "Self-Propelled Heavy Artillery",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [],
+			"databank": "self-propelled-heavy-artillery-turbolaser-spha-t"
+		},
+		"vehicles/55": {
+			"wiki": "Flitknot Speeder Bike",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 6
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 4
+				}
+			]
+		},
+		"vehicles/56": {
+			"wiki": "Maxillipede shuttle",
+			"films": [],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 6
+				}
+			]
+		},
+		"vehicles/57": {
+			"wiki": "Nantex-class territorial defense starfighter",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				}
+			],
+			"databank": "geonosian-fighter"
+		},
+		"vehicles/60": {
+			"wiki": "Tsmeu-6 personal wheel bike",
+			"films": [
+				"III"
+			],
+			"series": []
+		},
+		"vehicles/62": {
+			"wiki": "F-143 emergency speeder",
+			"films": [
+				"III"
+			],
+			"series": []
+		},
+		"vehicles/67": {
+			"wiki": "Droid tri-fighter",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				}
+			]
+		},
+		"vehicles/69": {
+			"wiki": "Oevvaor jet catamaran",
+			"films": [
+				"III"
+			],
+			"series": [],
+			"databank": "wookiee-catamaran"
+		},
+		"vehicles/70": {
+			"wiki": "Raddaugh Gnasp fluttercraft",
+			"films": [
+				"III"
+			],
+			"series": []
+		},
+		"vehicles/71": {
+			"wiki": "HAVw A6 Juggernaut",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				}
+			]
+		},
+		"vehicles/72": {
+			"wiki": "NR-N99 Persuader-class droid enforcer",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 2
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				}
+			],
+			"databank": "nr-n99-persuader-class-tank-droid"
+		},
+		"vehicles/73": {
+			"wiki": "HMP droid gunship",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 5
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				}
+			],
+			"databank": "droid-gunship"
+		},
+		"vehicles/76": {
+			"wiki": "All Terrain Reconnaissance Transport",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				}
+			]
+		},
+		"species/1": {
+			"wiki": "Human",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 137
+				},
+				{
+					"name": "Rebels",
+					"episodes": 70
+				},
+				{
+					"name": "Resistance",
+					"episodes": 45
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 24
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 35
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 7
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 6
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 5
+				},
+				{
+					"name": "Andor",
+					"episodes": 24
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 112
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 8
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 8
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 8
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 3
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 6
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 10
+				}
+			]
+		},
+		"species/2": {
+			"wiki": "Droid",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 116
+				},
+				{
+					"name": "Rebels",
+					"episodes": 49
+				},
+				{
+					"name": "Resistance",
+					"episodes": 44
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 15
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 31
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 5
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 5
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 6
+				},
+				{
+					"name": "Andor",
+					"episodes": 7
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 19
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 8
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 6
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 4
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 3
+				}
+			]
+		},
+		"species/3": {
+			"wiki": "Wookiee",
+			"films": [
+				"I",
+				"III",
+				"Solo",
+				"IV",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 6
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 4
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 5
+				}
+			],
+			"databank": "wookiee"
+		},
+		"species/4": {
+			"wiki": "Rodian",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"Solo",
+				"IV",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 42
+				},
+				{
+					"name": "Rebels",
+					"episodes": 20
+				},
+				{
+					"name": "Resistance",
+					"episodes": 31
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 10
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 12
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 4
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 4
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 32
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 2
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 5
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 3
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 1
+				}
+			],
+			"databank": "rodian"
+		},
+		"species/5": {
+			"wiki": "Hutt",
+			"films": [
+				"I",
+				"IV",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 12
+				},
+				{
+					"name": "Resistance",
+					"episodes": 1
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 4
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				}
+			],
+			"databank": "hutt"
+		},
+		"species/6": {
+			"wiki": "Yoda's species",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"V",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 65
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 23
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 2
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 3
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 10
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 1
+				}
+			]
+		},
+		"species/7": {
+			"wiki": "Trandoshan",
+			"films": [
+				"V",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 15
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "Resistance",
+					"episodes": 11
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 6
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 14
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 5
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 3
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 13
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 5
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 2
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 1
+				}
+			],
+			"databank": "trandoshan"
+		},
+		"species/8": {
+			"wiki": "Mon Calamari",
+			"films": [
+				"III",
+				"RO",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 14
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				},
+				{
+					"name": "Resistance",
+					"episodes": 20
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 8
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 23
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 5
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 3
+				}
+			],
+			"databank": "mon-calamari"
+		},
+		"species/9": {
+			"wiki": "Ewok",
+			"films": [
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Resistance",
+					"episodes": 5
+				}
+			],
+			"databank": "ewok"
+		},
+		"species/10": {
+			"wiki": "Sullustan",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"VI",
+				"VII",
+				"VIII",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 1
+				},
+				{
+					"name": "Resistance",
+					"episodes": 8
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 26
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 3
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 3
+				}
+			],
+			"databank": "sullustan"
+		},
+		"species/11": {
+			"wiki": "Neimoidian",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 16
+				},
+				{
+					"name": "Resistance",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 1
+				}
+			],
+			"databank": "neimoidian"
+		},
+		"species/12": {
+			"wiki": "Gungan",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 20
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 1
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 3
+				}
+			],
+			"databank": "gungan"
+		},
+		"species/13": {
+			"wiki": "Toydarian",
+			"films": [
+				"I",
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				}
+			],
+			"databank": "toydarian"
+		},
+		"species/14": {
+			"wiki": "Dug",
+			"films": [
+				"I",
+				"II",
+				"VI"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 8
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 1
+				}
+			],
+			"databank": "dug"
+		},
+		"species/15": {
+			"wiki": "Twi'lek",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"RO",
+				"Solo",
+				"VI",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 66
+				},
+				{
+					"name": "Rebels",
+					"episodes": 65
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 11
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 15
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 7
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 3
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 41
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 7
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 4
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 10
+				}
+			],
+			"databank": "twi-lek"
+		},
+		"species/16": {
+			"wiki": "Aleena",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 7
+				},
+				{
+					"name": "Resistance",
+					"episodes": 15
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 2
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 9
+				}
+			],
+			"databank": "aleena"
+		},
+		"species/17": {
+			"wiki": "Vulptereen",
+			"films": [
+				"I",
+				"II"
+			],
+			"series": []
+		},
+		"species/18": {
+			"wiki": "Xexto",
+			"films": [
+				"I"
+			],
+			"series": [],
+			"databank": "xexto"
+		},
+		"species/19": {
+			"wiki": "Toong",
+			"films": [
+				"I"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 5
+				}
+			],
+			"databank": "toong"
+		},
+		"species/20": {
+			"wiki": "Cerean",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 30
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 1
+				}
+			],
+			"databank": "cerean"
+		},
+		"species/21": {
+			"wiki": "Nautolan",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 37
+				},
+				{
+					"name": "Resistance",
+					"episodes": 7
+				},
+				{
+					"name": "Andor",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 29
+				}
+			],
+			"databank": "nautolan"
+		},
+		"species/22": {
+			"wiki": "Zabrak",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"Solo"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 40
+				},
+				{
+					"name": "Rebels",
+					"episodes": 4
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 4
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 3
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 2
+				},
+				{
+					"name": "Tales of the Underworld",
+					"episodes": 3
+				},
+				{
+					"name": "Maul – Shadow Lord",
+					"episodes": 10
+				}
+			],
+			"databank": "zabrak"
+		},
+		"species/23": {
+			"wiki": "Tholothian",
+			"films": [
+				"I",
+				"II",
+				"III",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 20
+				}
+			],
+			"databank": "tholothian"
+		},
+		"species/24": {
+			"wiki": "Iktotchi",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 20
+				},
+				{
+					"name": "Rebels",
+					"episodes": 2
+				},
+				{
+					"name": "Resistance",
+					"episodes": 2
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 5
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				}
+			],
+			"databank": "iktotchi"
+		},
+		"species/25": {
+			"wiki": "Quermian",
+			"films": [
+				"I"
+			],
+			"series": []
+		},
+		"species/26": {
+			"wiki": "Kel Dor",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 46
+				},
+				{
+					"name": "Resistance",
+					"episodes": 23
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 2
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 3
+				}
+			],
+			"databank": "kel-dor"
+		},
+		"species/27": {
+			"wiki": "Chagrian",
+			"films": [
+				"I",
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 16
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 2
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 8
+				}
+			],
+			"databank": "chagrian"
+		},
+		"species/28": {
+			"wiki": "Geonosian",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 8
+				},
+				{
+					"name": "Rebels",
+					"episodes": 1
+				}
+			],
+			"databank": "geonosian"
+		},
+		"species/29": {
+			"wiki": "Mirialan",
+			"films": [
+				"II",
+				"III",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 23
+				},
+				{
+					"name": "Rebels",
+					"episodes": 6
+				},
+				{
+					"name": "Resistance",
+					"episodes": 18
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 5
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 1
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 43
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 5
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 3
+				}
+			],
+			"databank": "mirialan"
+		},
+		"species/30": {
+			"wiki": "Clawdite",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 3
+				}
+			]
+		},
+		"species/31": {
+			"wiki": "Besalisk",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 4
+				},
+				{
+					"name": "Young Jedi Adventures",
+					"episodes": 5
+				}
+			],
+			"databank": "besalisk"
+		},
+		"species/32": {
+			"wiki": "Kaminoan",
+			"films": [
+				"II"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 16
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 14
+				}
+			],
+			"databank": "kaminoan"
+		},
+		"species/33": {
+			"wiki": "Skakoan",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 9
+				}
+			]
+		},
+		"species/34": {
+			"wiki": "Muun",
+			"films": [
+				"II",
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 6
+				},
+				{
+					"name": "Skeleton Crew",
+					"episodes": 1
+				},
+				{
+					"name": "The Acolyte",
+					"episodes": 1
+				}
+			]
+		},
+		"species/35": {
+			"wiki": "Togruta",
+			"films": [
+				"II",
+				"III",
+				"IX"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 84
+				},
+				{
+					"name": "Rebels",
+					"episodes": 11
+				},
+				{
+					"name": "The Mandalorian",
+					"episodes": 1
+				},
+				{
+					"name": "The Book of Boba Fett",
+					"episodes": 1
+				},
+				{
+					"name": "Tales of the Jedi",
+					"episodes": 3
+				},
+				{
+					"name": "Andor",
+					"episodes": 4
+				},
+				{
+					"name": "Ahsoka",
+					"episodes": 8
+				}
+			],
+			"databank": "togruta"
+		},
+		"species/36": {
+			"wiki": "Kaleesh",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 26
+				},
+				{
+					"name": "Resistance",
+					"episodes": 2
+				},
+				{
+					"name": "The Bad Batch",
+					"episodes": 1
+				}
+			],
+			"databank": "kaleesh"
+		},
+		"species/37": {
+			"wiki": "Pau'an",
+			"films": [
+				"III"
+			],
+			"series": [
+				{
+					"name": "The Clone Wars",
+					"episodes": 5
+				},
+				{
+					"name": "Rebels",
+					"episodes": 10
+				},
+				{
+					"name": "Obi-Wan Kenobi",
+					"episodes": 4
+				},
+				{
+					"name": "Tales of the Empire",
+					"episodes": 1
+				}
+			],
+			"databank": "pauan"
+		}
+	}
+}
